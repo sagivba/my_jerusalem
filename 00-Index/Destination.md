@@ -2,6 +2,49 @@
 type: index
 tags: [index, destination]
 ---
-# ירושלים
+# ירושלים — מקומות
 
-הוסיפו כאן קישורים לאזורים, שכונות, אתרים ונושאי רקע מרכזיים של ירושלים.
+רשימה ראשונית של מקומות ממרכז העיר ועד הר ציון וגיא בן הינום. כל ערך הוא נקודת התחלה קצרה המיועדת להרחבה. החלוקה לאזורים היא לצורכי ניווט במאגר ואינה מסלול הליכה. מרחקים, גישה ושעות פתיחה טרם נבדקו.
+
+## רחוב יפו ומרכז העיר
+
+- [[Jaffa-Street|רחוב יפו]]
+- [[Zion-Square|כיכר ציון]]
+- [[Ben-Yehuda-Street|מדרחוב בן יהודה]]
+- [[Davidka-Square|כיכר הדוידקה]]
+- [[Russian-Compound|מגרש הרוסים]]
+- [[Sergei-Courtyard|חצר סרגיי]]
+- [[Underground-Prisoners-Museum|מוזיאון אסירי המחתרות]]
+- [[Safra-Square|כיכר ספרא]]
+- [[Central-Post-Office|בניין הדואר המרכזי]]
+- [[Generali-Building|בניין ג׳נרלי והאריה המכונף]]
+- [[New-Gate|השער החדש]]
+- [[Notre-Dame-Jerusalem|נוטרדאם דה ז׳רוזלם]]
+
+## ממילא, שער יפו והעיר העתיקה
+
+- [[Mamilla-Avenue|שדרת ממילא]]
+- [[Teddy-Park|פארק טדי]]
+- [[Jaffa-Gate|שער יפו]]
+- [[Tower-of-David|מגדל דוד]]
+- [[David-Street-Market|השוק ברחוב דוד]]
+- [[Church-of-Holy-Sepulchre|כנסיית הקבר]]
+- [[Damascus-Gate|שער שכם]]
+- [[Jewish-Quarter|הרובע היהודי]]
+- [[Western-Wall|הכותל המערבי]]
+- [[Dung-Gate|שער האשפות]]
+- [[Zion-Gate|שער ציון]]
+
+## הר ציון וגיא בן הינום
+
+- [[David-Tomb|קבר דוד]]
+- [[Room-of-Last-Supper|חדר הסעודה האחרונה]]
+- [[Dormition-Abbey|כנסיית הדורמיציון]]
+- [[Hinnom-Valley|גיא בן הינום]]
+- [[Hinnom-Suspension-Bridge|הגשר התלוי בגיא בן הינום]]
+- [[Hinnom-Valley-Farm|החווה בגיא בן הינום]]
+- [[Sultans-Pool|בריכת הסולטן]]
+- [[Yemin-Moshe|ימין משה]]
+- [[Montefiore-Windmill|טחנת הרוח של מונטיפיורי]]
+- [[Wall-Builders-Garden|גן בוני החומה]]
+- [[Bible-Hill|גבעת התנ״ך]]
