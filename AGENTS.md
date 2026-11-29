@@ -44,3 +44,7 @@ Follow `90-Reference/Image-and-License-Policy.md`. Do not publish an image unles
 ## Scope discipline
 
 Make the smallest change that satisfies the task. Do not rewrite unrelated travel content during tooling work. Before broad renames or link changes, scan affected WikiLinks.
+
+## Content planning and continuity
+
+Before content work read `content-planning/WORK_STATE.md`, `CONTENT_STATUS.md`, `CONTENT_BACKLOG.csv`, `CONTENT_RULES.md`, and relevant existing templates, decisions and source policies. The vault and current repository are authoritative. Work in batches of 3–5, verify sources and each entry, then update the backlog, status and work state together; record milestones in checkpoints. Record unknown scope and unassessed maturity explicitly; never infer L3 from length. Preserve existing work, delay images until explicitly authorized, and do not add content-planning to the public content paths. Stop starting new batches when resources are low and leave a precise continuation.
