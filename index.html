@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="My Jerusalem — אתר טיולים ומאגר ידע על ירושלים, הנבנה בהדרגה.">
+  <title>My Jerusalem | לגלות את ירושלים</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Arial; font-size: 1rem; line-height: 1.7; color: #192d37; background: #f5f7f7; }
+    a { color: #145760; }
+    a:focus-visible { outline: 3px solid #b35e29; outline-offset: 4px; }
+    .wrap { width: min(100% - 2.5rem, 68rem); margin-inline: auto; }
+    header { background: #163a43; color: #fff; }
+    .top { display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; justify-content: space-between; padding-block: 1.2rem; }
+    .brand { font-size: 1.1rem; font-weight: bold; letter-spacing: .03em; }
+    nav { display: flex; gap: 1.2rem; flex-wrap: wrap; }
+    nav a { color: #fff; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .hero { background: #163a43; color: #fff; padding-block: clamp(3.5rem, 9vw, 7rem); }
+    .eyebrow { color: #e8c69e; font-weight: bold; margin: 0 0 .8rem; }
+    h1 { font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1.15; margin: 0 0 1.2rem; }
+    .intro { font-size: clamp(1.1rem, 2.5vw, 1.35rem); max-width: 43rem; margin: 0 0 2rem; }
+    .button { display: inline-block; background: #f1d3ae; color: #17343a; padding: .7rem 1.2rem; border-radius: .3rem; font-weight: bold; text-decoration: none; }
+    .button:hover { background: #fff1df; }
+    main section { padding-block: 3.5rem; }
+    h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.25; margin: 0 0 1rem; }
+    .lead { max-width: 48rem; margin: 0 0 2rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
+    article { background: #fff; border: 1px solid #d7e1e1; border-radius: .4rem; padding: 1.5rem; }
+    h3 { font-size: 1.2rem; margin: 0 0 .5rem; }
+    article p { margin: 0; }
+    .next { background: #e5eeee; }
+    .next p { max-width: 48rem; }
+    footer { background: #102e35; color: #e6eeee; padding-block: 1.5rem; }
+    footer p { margin: 0; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <div class="brand" dir="ltr">MY JERUSALEM</div>
+      <nav aria-label="ניווט ראשי">
+        <a href="#about">על הפרויקט</a>
+        <a href="#directions">מה נחקור</a>
+        <a href="#next">מה בהמשך</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <div class="wrap">
+        <p class="eyebrow">מקומות · סיפורים · מסלולים</p>
+        <h1>ירושלים, שכבה אחר שכבה</h1>
+        <p class="intro">מקום להכיר את ירושלים דרך הרחובות והשכונות, ההיסטוריה והתרבויות, ולגלות בהדרגה גם דרכים לטייל בה.</p>
+        <a class="button" href="#about">להכיר את הפרויקט</a>
+      </div>
+    </div>
+    <section id="about" class="wrap">
+      <h2>עיר של הרבה סיפורים</h2>
+      <p class="lead">My Jerusalem הוא פרויקט בהקמה: מאגר ידע ואתר טיולים שיצמחו עם הזמן. נבקש להציג את העיר בסקרנות, ברגישות למגוון קולות ובשילוב בין מחקר לחוויית הגילוי בשטח.</p>
+      <div id="directions" class="cards">
+        <article><h3>מקומות ושכונות</h3><p>היכרות עם מרחבים, רחובות ואתרים ברחבי העיר, כל אחד בהקשר שלו.</p></article>
+        <article><h3>היסטוריה ותרבות</h3><p>תקופות, קהילות, מסורות וסיפורים שמעניקים למקומות משמעות.</p></article>
+        <article><h3>טיולים ומסלולים</h3><p>בהמשך נחבר בין מקומות ותכנים לכדי הצעות לטיול ולסיור עצמאי.</p></article>
+      </div>
+    </section>
+    <section id="next" class="next">
+      <div class="wrap">
+        <h2>המסע רק מתחיל</h2>
+        <p>זהו דף פתיחה ראשוני. בשלב הבא נגדיר את מבנה מאגר הידע ואת סדרי העדיפויות למחקר; תוכן מפורט, מסלולים ותמונות יתווספו בהמשך.</p>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><p>My Jerusalem · פרויקט בהקמה</p></div></footer>
+</body>
+</html>
