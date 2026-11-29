@@ -31,3 +31,7 @@
 השלבים הם הצעה ראשונית וניתן לשנותם לאחר בחינת התוצאות.
 
 ראו גם [מסגרת המחקר](docs/RESEARCH_SCOPE.md) ו[מצב העבודה](docs/WORK_STATE.md).
+
+## תשתית האתר
+
+הפרויקט מבוסס על תבנית Vacation Travel Guide, עם Obsidian כמקור התוכן ו־Quartz לבניית האתר. הוראות מלאות נמצאות ב־[מדריך התבנית](docs/TEMPLATE_README.md). דף הבית של Quartz נמצא ב־`00-Index/Home.md`; קובץ `index.html` הוא דף שלב 0 ונשמר לצורך תיעוד.
