@@ -28,5 +28,5 @@ recheck_before_visit: [גישה, נגישות, שעות, כרטיסים]
 ## מקורות
 
 - [משרד הביטחון — תולדות המבנה, השחזור ופרטי הביקור](https://mod.gov.il/%D7%94%D7%A0%D7%A6%D7%97%D7%94-%D7%95%D7%9E%D7%95%D7%A8%D7%A9%D7%AA/%D7%9C%D7%9E%D7%95%D7%96%D7%99%D7%90%D7%95%D7%A0%D7%99%D7%9D-%D7%A9%D7%9C-%D7%9E%D7%A9%D7%A8%D7%93-%D7%94%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F/%D7%9E%D7%95%D7%96%D7%99%D7%90%D7%95%D7%9F-%D7%90%D7%A1%D7%99%D7%A8%D7%99-%D7%94%D7%9E%D7%97%D7%AA%D7%A8%D7%95%D7%AA-%D7%91%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D)
-- [משרד הביטחון — מדריך המוזיאון ומפת חדרי הכלא](https://www.mod.gov.il/Memorial_Legacy/museums/Documents/MahatarotYmMeyda.pdf)
+- [משרד הביטחון — מדריך המוזיאון ומפת חדרי הכלא, עותק ארכיוני](https://web.archive.org/web/20240627055541id_/https://www.mod.gov.il/Memorial_Legacy/museums/Documents/MahatarotYmMeyda.pdf)
 - [מוזיאון מגדל דוד — הרקע להתפתחות מתחם הצליינות הרוסית](https://www.tod.org.il/event/nova-jerusalem/)

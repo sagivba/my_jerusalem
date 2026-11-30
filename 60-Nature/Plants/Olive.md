@@ -47,6 +47,6 @@ tags: [nature, plants, jerusalem]
 ## מקורות
 
 - [רשות הטבע והגנים, טיול בגיא בן הינום](https://www.parks.org.il/new/jerusalem/) — תיעוד מקומי בגיא בן הינום.
-- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI](https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 48, תפוצה עירונית ומשמעות חקלאית. הקובץ נבדק בעותק מאונדקס; פתיחה ישירה לא הצליחה.
+- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI, עותק ארכיוני](https://web.archive.org/web/20251029143801id_/https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 48, תפוצה עירונית ומשמעות חקלאית.
 - [עמק הצבאים, רשימת צמחים (קובץ בנתיב העלאה 2019; מועד הסקר לא אומת)](https://www.gazelle-valley.com/wp-content/uploads/2019/08/%D7%A8%D7%A9%D7%99%D7%9E%D7%AA-%D7%A6%D7%9E%D7%97%D7%99%D7%9D-%D7%91%D7%A2%D7%9E%D7%A7-%D7%94%D7%A6%D7%91%D7%90%D7%99%D7%9D.pdf) — רשימת העמק.
 - [קק״ל, צמח השדה: זית אירופי](https://www.kkl.org.il/wild-flower/plants/202.aspx?id=202) — סימני זיהוי ופריחה כלליים.

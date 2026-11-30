@@ -38,6 +38,6 @@ tags: [nature, mammals, jerusalem]
 
 ## מקורות
 
-- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI](https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 35, מין באזור ירושלים בשם Erinaceus concolor. הקובץ נבדק בעותק מאונדקס; פתיחה ישירה לא הצליחה.
+- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI, עותק ארכיוני](https://web.archive.org/web/20251029143801id_/https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 35, מין באזור ירושלים בשם Erinaceus concolor.
 - [רט״ג, נשמור על חיות הבר — נשמור מרחק](https://www.parks.org.il/new/bar-yshuv/) — זיהוי בסיסי, מזון והימנעות מהאכלה.
 - [החברה להגנת הטבע: ראיתי קיפוד](https://www.teva.org.il/citizen-science/9152) — מיני הקיפודים בישראל וסקר אזרחי

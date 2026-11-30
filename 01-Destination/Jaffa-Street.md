@@ -28,4 +28,4 @@ recheck_before_visit: []
 ## מקורות
 
 - [מקור לקריאה נוספת](https://www.itraveljerusalem.com/lobby/jaffa-street)
-- [יד יצחק בן־צבי: עיצובו ופיתוחו של רחוב יפו, 1860–1948](https://files.ybz.org.il/periodicals/Cathedra/121/Article_121.5.pdf)
+- [יד יצחק בן־צבי: עיצובו ופיתוחו של רחוב יפו, 1860–1948](https://files.ybz.org.il/periodicals/Cathedra/121/Article_121.5.pdf) · [עותק ארכיוני](https://web.archive.org/web/20240221054551id_/https://files.ybz.org.il/periodicals/Cathedra/121/Article_121.5.pdf)

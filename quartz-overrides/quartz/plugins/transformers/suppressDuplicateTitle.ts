@@ -9,18 +9,19 @@ export const SuppressDuplicateTitle: QuartzTransformerPlugin = () => ({
   markdownPlugins() {
     return [
       () => (tree: Root, file) => {
-        if (file.data.slug === "index") return
-
         const firstContentIndex = tree.children.findIndex((node) => node.type !== "yaml")
         const first = tree.children[firstContentIndex] as Heading | undefined
         const frontmatter = file.data.frontmatter
-        const pageTitle = normalize(
-          String((frontmatter?.name_he as string | undefined) ?? frontmatter?.title ?? ""),
-        )
+        if (!frontmatter) return
 
-        if (first?.type !== "heading" || first.depth !== 1 || !pageTitle) return
+        const heading = first?.type === "heading" && first.depth === 1 ? normalize(toString(first)) : ""
+        const hebrewName = typeof frontmatter.name_he === "string" ? normalize(frontmatter.name_he) : ""
+        if (frontmatter.title === file.stem) {
+          frontmatter.title = hebrewName || heading || frontmatter.title
+        }
 
-        const heading = normalize(toString(first))
+        const pageTitle = normalize(frontmatter.title)
+        if (!heading || !pageTitle) return
         const suffix = heading.slice(pageTitle.length).trimStart()
         const duplicatesTitle =
           heading === pageTitle || (heading.startsWith(pageTitle) && /^(?:\(|-|\u2013|\u2014|:)/.test(suffix))

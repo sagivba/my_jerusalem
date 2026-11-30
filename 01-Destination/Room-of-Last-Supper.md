@@ -29,6 +29,6 @@ recheck_before_visit: []
 
 ## מקורות
 
-- [הקוסטודיה של ארץ הקודש — סנט פרנסיס אד קנקולום ותולדות הקנקולום](https://www.custodia.org/en/sanctuaries/st-francis-ad-coenaculum/) — המסורת, המבנה מימי הביניים והתקופה הפרנציסקנית.
+- [הקוסטודיה של ארץ הקודש — סנט פרנסיס אד קנקולום ותולדות הקנקולום](https://www.custodia.org/en/sanctuaries/st-francis-ad-coenaculum/) · [עותק ארכיוני](https://web.archive.org/web/20260414030008id_/https://www.custodia.org/en/sanctuaries/st-francis-ad-coenaculum/) — המסורת, המבנה מימי הביניים והתקופה הפרנציסקנית.
 - [משרד הפנים — סקירה על אתרים נוצריים](https://www.gov.il/BlobFolder/guide/religious-department/he/home_main_non-jewish-congregations_religious-department-006.pdf) — המסורות הקשורות לחדר.
 - [משרד התיירות — הר ציון, הדורמיציון והחדר העליון](https://land-of-the-bible-uk.goisrael.com/Posts/jerusalem/Mount_Zion_Church_of_the_Dormition_Davids_Tomb_Upper_Room) — הקשר בין אתרי הר ציון.

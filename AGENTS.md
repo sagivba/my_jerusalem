@@ -28,7 +28,7 @@ The Markdown vault is the source of truth. Publishing tooling must adapt to the 
 - Distinguish stable facts from time-sensitive operational information.
 - Every substantive note should end with `## מקורות`.
 - Tags supplement semantic WikiLinks; they do not replace them.
-- Preserve front-matter meaning: `visit_status`, `content_status`, verification dates and `recheck_before_visit` are distinct concepts.
+- Preserve front-matter meaning: `visit_status`, `content_status`, verification dates and `recheck_before_visit` are distinct concepts. The separate Quartz field `draft: true` excludes an unfinished page from publishing.
 
 ## Images
 

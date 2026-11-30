@@ -42,6 +42,6 @@ tags: [nature, birds, jerusalem]
 
 ## מקורות
 
-- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI](https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 47, זיקה לעיר העתיקה. הקובץ נבדק בעותק מאונדקס; פתיחה ישירה לא הצליחה.
+- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI, עותק ארכיוני](https://web.archive.org/web/20251029143801id_/https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 47, זיקה לעיר העתיקה.
 - [Cornell Lab of Ornithology, Birding in Jerusalem, 2020 (ביקור ב־2019)](https://www.allaboutbirds.org/news/birding-in-jerusalem-an-ancient-city-with-300-bird-species/) — הקשר לעיר העתיקה.
 - [Avibase, רשימת ציפורים אזורית Jerusalem / West Bank; לא ראיית תצפית בעיר](https://avibase.bsc-eoc.org/checklist.jsp?region=PSwbjs) — שם מדעי אזורי.
