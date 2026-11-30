@@ -151,6 +151,9 @@ tags: [index, destination]
 - [[Beit-Mahanayim|בית מחניים]]
 - [[Beit-Shmuel|בית שמואל]]
 - [[Lemel-School|בית הספר למל]]
+- [[Alliance-School|בית הספר אליאנס]]
+- [[Historic-Bezalel|בית הספר בצלאל ההיסטורי]]
+- [[Terra-Sancta-College|בניין טרה סנטה]]
 
 ## המושבות ורחביה
 
