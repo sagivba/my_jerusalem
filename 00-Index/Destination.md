@@ -63,3 +63,9 @@ tags: [index, destination]
 - [[Montefiore-Windmill|טחנת הרוח של מונטיפיורי]]
 - [[Wall-Builders-Garden|גן בוני החומה]]
 - [[Bible-Hill|גבעת התנ״ך]]
+
+## המושבות ורחביה
+
+- [[German-Colony|המושבה הגרמנית]]
+- [[Greek-Colony|המושבה היוונית]]
+- [[Rehavia|רחביה]]
