@@ -1,0 +1,111 @@
+{
+  "route_id": "JWR-11",
+  "measured_at": "2026-11-30T19:06:03.191749+00:00",
+  "distance_m": 945.5,
+  "duration_s": 756.5,
+  "ascent_m": 11.689,
+  "descent_m": 13.305,
+  "difficulty": "D1",
+  "dem_sha256": "29baca4a170117c090c2ab1f2a4ade53ed1dd085cdbbfaa005631049462221cf",
+  "request_sha256": "df541a032a5d7273fdb2fc4594465a7da588ae0f3c00c2ee5b398e845d2f906e",
+  "stop_anchors": [
+    {
+      "page": "Jaffa-Gate",
+      "label": "שער יפו",
+      "lat": 31.776628,
+      "lon": 35.227544
+    },
+    {
+      "page": "Armenian-Quarter",
+      "label": "הרובע הארמני",
+      "lat": 31.776168,
+      "lon": 35.228721
+    },
+    {
+      "page": "Saint-James-Cathedral",
+      "label": "קתדרלת יעקב הקדוש",
+      "lat": 31.774619,
+      "lon": 35.228673
+    },
+    {
+      "page": "Zion-Gate",
+      "label": "שער ציון",
+      "lat": 31.772857,
+      "lon": 35.229638
+    },
+    {
+      "page": "Dormition-Abbey",
+      "label": "כנסיית הדורמיציון",
+      "lat": 31.771918,
+      "lon": 35.228871
+    },
+    {
+      "page": "Room-of-Last-Supper",
+      "label": "חדר הסעודה האחרונה",
+      "lat": 31.771909,
+      "lon": 35.22917
+    },
+    {
+      "page": "David-Tomb",
+      "label": "קבר דוד",
+      "lat": 31.771596,
+      "lon": 35.229539
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "JWR-11-L01",
+      "distance_m": 164.1,
+      "duration_s": 131.2,
+      "snap_m": [
+        0,
+        0
+      ]
+    },
+    {
+      "segment_id": "JWR-11-L02",
+      "distance_m": 176.1,
+      "duration_s": 140.9,
+      "snap_m": [
+        0,
+        0
+      ]
+    },
+    {
+      "segment_id": "JWR-11-L03",
+      "distance_m": 320.4,
+      "duration_s": 256.2,
+      "snap_m": [
+        0,
+        0
+      ]
+    },
+    {
+      "segment_id": "JWR-11-L04",
+      "distance_m": 158.7,
+      "duration_s": 126.9,
+      "snap_m": [
+        0,
+        6.461451662
+      ]
+    },
+    {
+      "segment_id": "JWR-11-L05",
+      "distance_m": 43.9,
+      "duration_s": 35.2,
+      "snap_m": [
+        6.461451662,
+        9.550522432
+      ]
+    },
+    {
+      "segment_id": "JWR-11-L06",
+      "distance_m": 82.3,
+      "duration_s": 66.1,
+      "snap_m": [
+        9.550522432,
+        6.077658082
+      ]
+    }
+  ]
+}
