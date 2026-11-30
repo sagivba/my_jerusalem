@@ -156,6 +156,8 @@ tags: [index, destination]
 - [[Terra-Sancta-College|בניין טרה סנטה]]
 - [[Augusta-Victoria|מתחם אוגוסטה ויקטוריה]]
 - [[Hebrew-University-Mount-Scopus|הר הצופים והקמפוס ההיסטורי]]
+- [[Palace-Hotel|מלון פאלאס]]
+- [[Jerusalem-First-Power-Station|תחנת הכוח הראשונה בירושלים]]
 
 ## המושבות ורחביה
 
