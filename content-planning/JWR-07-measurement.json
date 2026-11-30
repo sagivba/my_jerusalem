@@ -1,0 +1,64 @@
+{
+  "route_id": "JWR-07",
+  "measured_at": "2026-11-30T19:12:59.934767+00:00",
+  "distance_m": 1023.9,
+  "duration_s": 819.1,
+  "ascent_m": 3.263,
+  "descent_m": 15.719,
+  "difficulty": "D1",
+  "dem_sha256": "29baca4a170117c090c2ab1f2a4ade53ed1dd085cdbbfaa005631049462221cf",
+  "request_sha256": "c5e0f01deac182a213bdb726af3819c66fea27bf1b8353d68956db8e8a3f8baf",
+  "stop_anchors": [
+    {
+      "label": "בית הקהילה הטמפלרית",
+      "lat": 31.767506,
+      "lon": 35.223505
+    },
+    {
+      "label": "בית פרנק",
+      "lat": 31.766767,
+      "lon": 35.222859
+    },
+    {
+      "page": "German-Colony",
+      "label": "המושבה הגרמנית",
+      "lat": 31.764358,
+      "lon": 35.220519
+    },
+    {
+      "page": "Greek-Colony",
+      "label": "המושבה היוונית",
+      "lat": 31.762241,
+      "lon": 35.216061
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "JWR-07-L01",
+      "distance_m": 120.9,
+      "duration_s": 96.7,
+      "snap_m": [
+        0,
+        4.034239786
+      ]
+    },
+    {
+      "segment_id": "JWR-07-L02",
+      "distance_m": 358.6,
+      "duration_s": 286.9,
+      "snap_m": [
+        4.034239786,
+        4.605718714
+      ]
+    },
+    {
+      "segment_id": "JWR-07-L03",
+      "distance_m": 544.4,
+      "duration_s": 435.5,
+      "snap_m": [
+        4.605718714,
+        8.084919309
+      ]
+    }
+  ]
+}
