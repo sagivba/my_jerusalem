@@ -168,6 +168,12 @@ tags: [index, destination]
 - [[Talbiya|טלביה]]
 - [[Katamon|קטמון]]
 
+## מוזיאונים, מוסדות תרבות ומבני ציבור
+
+- [[Israel-Museum|מוזיאון ישראל]]
+- [[Shrine-of-the-Book|היכל הספר]]
+- [[Second-Temple-Jerusalem-Model|דגם ירושלים בימי הבית השני]]
+
 ## מערב ירושלים
 
 - [[Monastery-of-the-Cross|מנזר המצלבה]]
