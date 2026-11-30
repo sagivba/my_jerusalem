@@ -1,0 +1,82 @@
+{
+  "route_id": "JWR-08",
+  "measured_at": "2026-11-30T18:32:17.664973+00:00",
+  "distance_m": 1209.6,
+  "duration_s": 977.3,
+  "ascent_m": 11.377,
+  "descent_m": 35.198,
+  "difficulty": "D1",
+  "dem_sha256": "29baca4a170117c090c2ab1f2a4ade53ed1dd085cdbbfaa005631049462221cf",
+  "request_sha256": "43a1fd06b1b1c95e4812b7bcc6474255d806cd85c8c784926f19c9c3f4df5124",
+  "stop_anchors": [
+    {
+      "page": "Shaarei-Hesed",
+      "label": "שערי חסד",
+      "lat": 31.77741,
+      "lon": 35.211625
+    },
+    {
+      "label": "הגימנסיה רחביה",
+      "lat": 31.776766,
+      "lon": 35.21349
+    },
+    {
+      "page": "Rehavia",
+      "label": "רחביה",
+      "lat": 31.774351,
+      "lon": 35.212003
+    },
+    {
+      "label": "קבר יאסון",
+      "lat": 31.773141,
+      "lon": 35.213094
+    },
+    {
+      "label": "רחוב עזה",
+      "lat": 31.772139,
+      "lon": 35.213667
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "JWR-08-L01",
+      "distance_m": 242.8,
+      "duration_s": 196.1,
+      "snap_m": [
+        1.420847493,
+        22.03639446
+      ]
+    },
+    {
+      "segment_id": "JWR-08-L02",
+      "distance_m": 442.9,
+      "duration_s": 358.2,
+      "snap_m": [
+        22.03639446,
+        13.7612183
+      ]
+    },
+    {
+      "segment_id": "JWR-08-L03",
+      "distance_m": 251.8,
+      "duration_s": 203.3,
+      "snap_m": [
+        13.7612183,
+        5.397553866
+      ]
+    },
+    {
+      "segment_id": "JWR-08-L04",
+      "distance_m": 272.1,
+      "duration_s": 219.7,
+      "snap_m": [
+        5.397553866,
+        0
+      ]
+    }
+  ],
+  "reverse": {
+    "distance_m": 1209.6,
+    "duration_s": 977.3
+  }
+}
