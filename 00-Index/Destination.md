@@ -154,6 +154,8 @@ tags: [index, destination]
 - [[Alliance-School|בית הספר אליאנס]]
 - [[Historic-Bezalel|בית הספר בצלאל ההיסטורי]]
 - [[Terra-Sancta-College|בניין טרה סנטה]]
+- [[Augusta-Victoria|מתחם אוגוסטה ויקטוריה]]
+- [[Hebrew-University-Mount-Scopus|הר הצופים והקמפוס ההיסטורי]]
 
 ## המושבות ורחביה
 
