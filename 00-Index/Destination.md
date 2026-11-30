@@ -95,6 +95,9 @@ tags: [index, destination]
 - [[Ancient-Jerusalem-Fortifications|מערכות הביצורים של ירושלים הקדומה]]
 - [[Davidson-Center-Archaeological-Park|מרכז דוידסון והגן הארכאולוגי]]
 - [[Western-Wall-Tunnels|מנהרות הכותל]]
+- [[Ancient-Jerusalem-Aqueducts|אמות המים הקדומות לירושלים]]
+- [[Solomons-Pools|בריכות שלמה ומערכת אספקת המים האזורית]]
+- [[Zedekiah-Cave|מערת צדקיהו]]
 
 ## הר הזיתים ונחל קדרון
 
