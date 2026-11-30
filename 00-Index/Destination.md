@@ -76,6 +76,16 @@ tags: [index, destination]
 - [[Mamluk-Architecture|מדרסות ומבני ציבור ממלוכיים]]
 - [[Goldsmiths-Market|שוק הצורפים]]
 - [[Mughrabi-Quarter|שכונת המוגרבים]]
+- [[Via-Dolorosa|ויה דולורוזה]]
+- [[Saint-Anne-Church|כנסיית סנט אנה ובריכות בית חסדא]]
+- [[Church-of-the-Redeemer|כנסיית הגואל]]
+- [[Saint-James-Cathedral|קתדרלת שני הקדושים יעקב]]
+- [[Western-Wall|הכותל המערבי]]
+- [[Dung-Gate|שער האשפות]]
+- [[Zion-Gate|שער ציון]]
+
+## הר הזיתים ונחל קדרון
+
 - [[Mount-of-Olives|הר הזיתים]]
 - [[Mount-of-Olives-Jewish-Cemetery|בית הקברות היהודי בהר הזיתים]]
 - [[Garden-of-Gethsemane|גת שמנים]]
@@ -85,17 +95,11 @@ tags: [index, destination]
 - [[Tomb-of-the-Virgin-Mary|כנסיית קבר מרים]]
 - [[Pater-Noster-Church|כנסיית פטר נוסטר]]
 - [[Chapel-of-the-Ascension|קפלת העלייה לשמים]]
-- [[Via-Dolorosa|ויה דולורוזה]]
-- [[Saint-Anne-Church|כנסיית סנט אנה ובריכות בית חסדא]]
-- [[Church-of-the-Redeemer|כנסיית הגואל]]
-- [[Saint-James-Cathedral|קתדרלת שני הקדושים יעקב]]
-- [[Monastery-of-the-Cross|מנזר המצלבה]]
-- [[Western-Wall|הכותל המערבי]]
-- [[Dung-Gate|שער האשפות]]
-- [[Zion-Gate|שער ציון]]
+- [[Bethphage|בית פאגי]]
 
 ## הר ציון וגיא בן הינום
 
+- [[Saint-Peter-in-Gallicantu|כנסיית פטרוס אין גליקנטו]]
 - [[David-Tomb|קבר דוד]]
 - [[Room-of-Last-Supper|חדר הסעודה האחרונה]]
 - [[Dormition-Abbey|כנסיית הדורמיציון]]
@@ -120,4 +124,5 @@ tags: [index, destination]
 
 ## מערב ירושלים
 
+- [[Monastery-of-the-Cross|מנזר המצלבה]]
 - [[Ein-Karem|עין כרם]]
