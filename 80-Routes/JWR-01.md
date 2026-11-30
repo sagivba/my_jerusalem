@@ -14,6 +14,7 @@ estimated_duration_minutes: null
 physical_effort: null
 route_map:
   verified: false
+  preview: true
   source: https://github.com/sagivba/my_jerusalem/blob/main/content-planning/JWR-01-verification.md
   stops:
   - page: Davidka-Square
