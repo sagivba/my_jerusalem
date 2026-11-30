@@ -352,3 +352,11 @@
 
 /* Project typography: use the locally available Arial font. */
 html { --headerFont: Arial; --bodyFont: Arial; --codeFont: Arial; }
+
+/* Direction of navigation and auxiliary content follows the Hebrew interface. */
+.page #quartz-body .sidebar,
+.page #quartz-body .breadcrumb-container,
+.search-container { direction: rtl; text-align: start; }
+.breadcrumb-container { flex-wrap: wrap; }
+.page #quartz-body .sidebar a, .breadcrumb-container a { unicode-bidi: isolate; }
+.page #quartz-body .center, .page #quartz-body .sidebar { overflow-wrap: anywhere; }

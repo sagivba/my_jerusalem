@@ -19,3 +19,5 @@ tags: [index, architecture]
 - [[Windows-and-Shutters|חלונות ותריסים]]
 - [[Dedication-Inscriptions|כתובות הקדשה]]
 - [[Traditional-House-Physics|הפיזיקה של בית ירושלמי ישן]]
+
+ערכים חדשים המסומנים בתגית `architecture` מופיעים גם ב[רשימה המתעדכנת אוטומטית](../tags/architecture).

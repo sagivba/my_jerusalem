@@ -43,7 +43,6 @@ export const defaultContentPageLayout: PageLayout = {
     travelExplorer,
   ],
   right: [
-    Component.Graph(),
     Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
   ],

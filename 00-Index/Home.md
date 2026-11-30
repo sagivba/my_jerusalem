@@ -9,7 +9,9 @@ tags: [index]
 
 ## מתחילים כאן
 
-- [[Destination|ירושלים: מקומות ושכונות]]
+- [[Neighborhoods|שכונות בירושלים]]
+- [[Destination|מבנים ואתרים בירושלים]]
+- [[Architecture|אדריכלות ושיטות בנייה]]
 - [[Routes|מסלולים]]
 - [[People|אנשים]]
 - [[Day-Trips|טיולי יום]]
