@@ -14,6 +14,7 @@ const breadcrumbs = Component.Breadcrumbs({
   folderLabels: {
     "00-Index": "מדורים",
     "01-Destination": "מקומות",
+    "80-Routes": "מסלולי הליכה",
     "60-Nature": "טבע",
     "60-Nature/Birds": "ציפורים",
     "60-Nature/Mammals": "יונקים ובעלי חיים נוספים",
@@ -42,6 +43,7 @@ export const defaultContentPageLayout: PageLayout = {
     Component.VisitStatus(),
     Component.ContentMeta({ separator: "·" }),
     Component.TagList(),
+    Component.RouteIndex(),
     Component.RouteMap(),
   ],
   left: [

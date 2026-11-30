@@ -22,7 +22,8 @@ import Breadcrumbs from "./Breadcrumbs"
 import Comments from "./Comments"
 import Flex from "./Flex"
 import PrimaryNavigation from "./PrimaryNavigation"
+import RouteIndex from "./RouteIndex"
 import RouteMap from "./RouteMap"
 import VisitStatus from "./VisitStatus"
 
-export { ArticleTitle, Content, TagContent, FolderContent, Darkmode, Head, PageTitle, ContentMeta, Spacer, TableOfContents, Explorer, TagList, Graph, Backlinks, Search, Footer, DesktopOnly, MobileOnly, RecentNotes, NotFound, Breadcrumbs, Comments, Flex, PrimaryNavigation, RouteMap, VisitStatus }
+export { ArticleTitle, Content, TagContent, FolderContent, Darkmode, Head, PageTitle, ContentMeta, Spacer, TableOfContents, Explorer, TagList, Graph, Backlinks, Search, Footer, DesktopOnly, MobileOnly, RecentNotes, NotFound, Breadcrumbs, Comments, Flex, PrimaryNavigation, RouteIndex, RouteMap, VisitStatus }
