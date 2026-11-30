@@ -1,0 +1,63 @@
+{
+  "route_id": "JWR-35",
+  "measured_at": "2026-11-30T18:33:15.005796+00:00",
+  "distance_m": 1257.8,
+  "duration_s": 1008.0,
+  "ascent_m": 53.963,
+  "descent_m": 53.575,
+  "difficulty": "D1",
+  "dem_sha256": "29baca4a170117c090c2ab1f2a4ade53ed1dd085cdbbfaa005631049462221cf",
+  "request_sha256": "5f1113bf4d60a092fe7e5db550c666272115c007c6af677415ae11b569ac5d89",
+  "stop_anchors": [
+    {
+      "label": "כנסיית יוחנן בהרים",
+      "lat": 31.767953,
+      "lon": 35.16332
+    },
+    {
+      "page": "Ein-Karem",
+      "label": "עין כרם",
+      "lat": 31.767759,
+      "lon": 35.163951
+    },
+    {
+      "label": "מעיין מרים",
+      "lat": 31.765125,
+      "lon": 35.161647
+    },
+    {
+      "label": "כנסיית הביקור",
+      "lat": 31.764801,
+      "lon": 35.157748
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "JWR-35-L01",
+      "distance_m": 63.5,
+      "duration_s": 50.9,
+      "snap_m": [
+        13.34176124,
+        14.05158692
+      ]
+    },
+    {
+      "segment_id": "JWR-35-L02",
+      "distance_m": 695.4,
+      "duration_s": 556.2,
+      "snap_m": [
+        14.05158692,
+        14.62451877
+      ]
+    },
+    {
+      "segment_id": "JWR-35-L03",
+      "distance_m": 498.9,
+      "duration_s": 400.9,
+      "snap_m": [
+        14.62451877,
+        38.60061333
+      ]
+    }
+  ]
+}
