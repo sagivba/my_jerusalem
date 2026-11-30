@@ -12,6 +12,8 @@ tags: [index, destination]
 
 - [[Jaffa-Street|רחוב יפו]]
 - [[Nahalat-Shiva|נחלת שבעה]]
+- [[Beit-David|בית דוד]]
+- [[Mea-Shearim|מאה שערים]]
 - [[Zion-Square|כיכר ציון]]
 - [[Ben-Yehuda-Street|מדרחוב בן יהודה]]
 - [[Davidka-Square|כיכר הדוידקה]]
@@ -27,6 +29,7 @@ tags: [index, destination]
 ## ממילא, שער יפו והעיר העתיקה
 
 - [[Mamilla-Avenue|שדרת ממילא]]
+- [[Mahane-Israel|מחנה ישראל]]
 - [[Teddy-Park|פארק טדי]]
 - [[Jaffa-Gate|שער יפו]]
 - [[Tower-of-David|מגדל דוד]]
