@@ -25,6 +25,9 @@ tags: [index, nature]
 - [[Gazelle-Valley|עמק הצבאים]]
 - [[Jerusalem-Bird-Observatory|התחנה לחקר ציפורי ירושלים]]
 - [[Valley-of-the-Cross|עמק המצלבה]]
+- [[Bible-Hill|גבעת התנ״ך]]
+- [[Hinnom-Valley|גיא בן הינום]]
+- [[Hinnom-Valley-Farm|החווה בגיא בן הינום]]
 
 ## מקורות
 
