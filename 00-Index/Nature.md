@@ -31,6 +31,9 @@ tags: [index, nature]
 - [[Jerusalem-Botanical-Gardens|הגן הבוטני האוניברסיטאי בגבעת רם]]
 - [[Mount-Scopus-Botanical-Garden|הגן הבוטני בהר הצופים]]
 - [[Jerusalem-Forest|יער ירושלים]]
+- [[Ramot-Forest|יער רמות]]
+- [[Mitzpe-Naftoach|מצפה נפתוח]]
+- [[Lifta|ליפתא ומעיין ליפתא]]
 
 ## מקורות
 
