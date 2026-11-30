@@ -4,8 +4,14 @@ import { resolveRelative } from "../util/path"
 // @ts-expect-error Quartz loads inline client scripts as strings.
 import script from "./scripts/routeMap.inline"
 
-type MapStop = { page: string; label: string; lat: number; lon: number }
-type RouteMapData = { stops?: MapStop[]; verified?: string | boolean; preview?: boolean; source?: string }
+type MapStop = { page?: string; label: string; lat: number; lon: number }
+type RouteMapData = {
+  stops?: MapStop[]
+  path?: [number, number][]
+  verified?: string | boolean
+  preview?: boolean
+  source?: string
+}
 
 const googleDirectionsUrl = (stops: MapStop[]) => {
   const params = new URLSearchParams({
@@ -25,13 +31,14 @@ const RouteMap: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps)
   const preview = map?.verified === false
   if (preview && map?.preview !== true) return null
 
-  const stops = map?.stops?.filter((stop) => stop.page && stop.label && Number.isFinite(stop.lat) && Number.isFinite(stop.lon))
+  const stops = map?.stops?.filter((stop) => stop.label && Number.isFinite(stop.lat) && Number.isFinite(stop.lon))
   if (!stops || stops.length < 2) return null
 
+  const path = map?.path
   const pages = new Map(allFiles.map((file) => [file.slug?.split("/").at(-1), file.slug] as const))
   const pageHref = (page: string) => {
     const slug = pages.get(page)
-    return slug && fileData.slug ? resolveRelative(fileData.slug, slug) : page
+    return slug && fileData.slug ? resolveRelative(fileData.slug, slug) : undefined
   }
 
   const segments: MapStop[][] = []
@@ -43,22 +50,25 @@ const RouteMap: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps)
     <section class="route-map" aria-labelledby="route-map-title">
       <h2 id="route-map-title">מפת המסלול</h2>
       <p class="route-map__intro">
-        המספרים והקו מציגים את סדר התחנות. Google Maps מחשב מסלול הליכה בין התחנות, והוא עשוי
-        לבחור רחובות או מעברים שונים מהמתואר בדף.
+        {path ? "הקו מציג את תוואי ההליכה שנמדד והמספרים מציינים את התחנות."
+          : "המספרים והקו המקווקו מציגים את סדר התחנות."}
+        {" Google Maps מחשב תוואי משלו ועשוי לבחור דרך שונה."}
       </p>
       <div class="route-map__visual">
         <div
           class="route-map__canvas"
           data-stops={JSON.stringify(stops.map(({ label, lat, lon }) => ({ label, lat, lon })))}
+          data-path={path ? JSON.stringify(path) : undefined}
           role="region"
           aria-label="מפה אינטראקטיבית של תחנות המסלול"
         >
           <p class="route-map__status" role="status">המפה האינטראקטיבית נטענת.</p>
         </div>
         <ol class="route-map__legend">
-          {stops.map((stop) => (
-            <li><a href={pageHref(stop.page)} class="internal">{stop.label}</a></li>
-          ))}
+          {stops.map((stop) => {
+            const href = stop.page ? pageHref(stop.page) : undefined
+            return <li>{href ? <a href={href} class="internal">{stop.label}</a> : stop.label}</li>
+          })}
         </ol>
       </div>
       <div class="route-map__actions">

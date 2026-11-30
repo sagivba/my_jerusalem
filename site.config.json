@@ -22,6 +22,10 @@
     {
       "label": "טבע",
       "slug": "00-Index/Nature"
+    },
+    {
+      "label": "מסלולי הליכה בירושלים",
+      "slug": "00-Index/Routes"
     }
   ]
 }

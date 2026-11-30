@@ -1,0 +1,110 @@
+{
+  "route_id": "JWR-02",
+  "measured_at": "2026-11-30T18:50:02.736712+00:00",
+  "distance_m": 1462.6,
+  "duration_s": 1170.2,
+  "ascent_m": 41.498,
+  "descent_m": 19.669,
+  "difficulty": "D1",
+  "dem_sha256": "29baca4a170117c090c2ab1f2a4ade53ed1dd085cdbbfaa005631049462221cf",
+  "request_sha256": "0c7fd7e5bd1490ee0e9804f2fbefa29adddfacb0afe01085ab5b044c39deec1e",
+  "stop_anchors": [
+    {
+      "page": "Safra-Square",
+      "label": "כיכר ספרא",
+      "lat": 31.780352,
+      "lon": 35.22367
+    },
+    {
+      "page": "Central-Post-Office",
+      "label": "הדואר המרכזי",
+      "lat": 31.780313,
+      "lon": 35.222427
+    },
+    {
+      "page": "Generali-Building",
+      "label": "בניין ג׳נרלי",
+      "lat": 31.780486,
+      "lon": 35.222074
+    },
+    {
+      "page": "Zion-Square",
+      "label": "כיכר ציון",
+      "lat": 31.78198,
+      "lon": 35.219581
+    },
+    {
+      "page": "Ben-Yehuda-Street",
+      "label": "מדרחוב בן יהודה",
+      "lat": 31.78151,
+      "lon": 35.21763
+    },
+    {
+      "page": "Davidka-Square",
+      "label": "כיכר הדוידקה",
+      "lat": 31.784673,
+      "lon": 35.215031
+    },
+    {
+      "label": "מחנה יהודה",
+      "lat": 31.78575,
+      "lon": 35.21278
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "JWR-02-L01",
+      "distance_m": 150.7,
+      "duration_s": 120.6,
+      "snap_m": [
+        2.091858532,
+        0
+      ]
+    },
+    {
+      "segment_id": "JWR-02-L02",
+      "distance_m": 38.5,
+      "duration_s": 30.9,
+      "snap_m": [
+        0,
+        0
+      ]
+    },
+    {
+      "segment_id": "JWR-02-L03",
+      "distance_m": 297.1,
+      "duration_s": 237.7,
+      "snap_m": [
+        0,
+        2.856058444
+      ]
+    },
+    {
+      "segment_id": "JWR-02-L04",
+      "distance_m": 197.6,
+      "duration_s": 158.0,
+      "snap_m": [
+        2.856058444,
+        3.05036583
+      ]
+    },
+    {
+      "segment_id": "JWR-02-L05",
+      "distance_m": 530.8,
+      "duration_s": 424.8,
+      "snap_m": [
+        3.05036583,
+        0
+      ]
+    },
+    {
+      "segment_id": "JWR-02-L06",
+      "distance_m": 247.9,
+      "duration_s": 198.2,
+      "snap_m": [
+        0,
+        0
+      ]
+    }
+  ]
+}
