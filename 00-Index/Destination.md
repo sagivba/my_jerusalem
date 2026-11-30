@@ -92,6 +92,9 @@ tags: [index, destination]
 - [[Siloam-Inscription|כתובת השילוח]]
 - [[Siloam-Pool|בריכת השילוח]]
 - [[Warren-Shaft|פיר וורן]]
+- [[Ancient-Jerusalem-Fortifications|מערכות הביצורים של ירושלים הקדומה]]
+- [[Davidson-Center-Archaeological-Park|מרכז דוידסון והגן הארכאולוגי]]
+- [[Western-Wall-Tunnels|מנהרות הכותל]]
 
 ## הר הזיתים ונחל קדרון
 
