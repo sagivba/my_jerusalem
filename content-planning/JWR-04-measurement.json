@@ -1,0 +1,84 @@
+{
+  "route_id": "JWR-04",
+  "measured_at": "2026-11-30T18:32:00.873015+00:00",
+  "distance_m": 2311.2,
+  "duration_s": 1858.4,
+  "ascent_m": 48.222,
+  "descent_m": 32.534,
+  "difficulty": "D2",
+  "dem_sha256": "29baca4a170117c090c2ab1f2a4ade53ed1dd085cdbbfaa005631049462221cf",
+  "request_sha256": "43a2d0807bda81ad1147c62e986e9f2cc6a584732f7e060ccfa832598d0cf40a",
+  "stop_anchors": [
+    {
+      "page": "Mea-Shearim",
+      "label": "מאה שערים",
+      "lat": 31.786972,
+      "lon": 35.222137
+    },
+    {
+      "page": "Bukharan-Quarter",
+      "label": "שכונת הבוכרים",
+      "lat": 31.789161,
+      "lon": 35.21791
+    },
+    {
+      "label": "בית יהודיוף־חפץ",
+      "lat": 31.791107,
+      "lon": 35.218574
+    },
+    {
+      "page": "Zikhron-Moshe",
+      "label": "זיכרון משה",
+      "lat": 31.786851,
+      "lon": 35.215637
+    },
+    {
+      "page": "Mekor-Baruch",
+      "label": "מקור ברוך",
+      "lat": 31.789005,
+      "lon": 35.211483
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "JWR-04-L01",
+      "distance_m": 574.4,
+      "duration_s": 461.4,
+      "snap_m": [
+        8.629336319,
+        6.82986026
+      ]
+    },
+    {
+      "segment_id": "JWR-04-L02",
+      "distance_m": 358.6,
+      "duration_s": 290.7,
+      "snap_m": [
+        6.82986026,
+        12.83810998
+      ]
+    },
+    {
+      "segment_id": "JWR-04-L03",
+      "distance_m": 783.5,
+      "duration_s": 630.6,
+      "snap_m": [
+        12.83810998,
+        7.900557698
+      ]
+    },
+    {
+      "segment_id": "JWR-04-L04",
+      "distance_m": 594.7,
+      "duration_s": 475.7,
+      "snap_m": [
+        7.900557698,
+        12.70749956
+      ]
+    }
+  ],
+  "reverse": {
+    "distance_m": 2311.2,
+    "duration_s": 1858.4
+  }
+}
