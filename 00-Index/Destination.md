@@ -142,6 +142,9 @@ tags: [index, destination]
 - [[Rockefeller-Museum-Building|מוזיאון רוקפלר: המבנה ותולדות הקמתו]]
 - [[Ticho-House|בית טיכו]]
 - [[Old-Jerusalem-Railway-Station|תחנת הרכבת הישנה]]
+- [[Jaffa-Jerusalem-Railway|מסילת הרכבת לירושלים]]
+- [[Old-Shaare-Zedek-Hospital|בית החולים שערי צדק הישן]]
+- [[Bikur-Holim-Hospital|בית החולים ביקור חולים]]
 
 ## המושבות ורחביה
 
