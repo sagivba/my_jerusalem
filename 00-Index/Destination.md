@@ -148,6 +148,9 @@ tags: [index, destination]
 - [[Italian-Hospital|בית החולים האיטלקי]]
 - [[St-Louis-French-Hospital|בית החולים הצרפתי סנט לואי]]
 - [[Old-Anglican-Hospital|בית החולים האנגליקני הישן]]
+- [[Beit-Mahanayim|בית מחניים]]
+- [[Beit-Shmuel|בית שמואל]]
+- [[Lemel-School|בית הספר למל]]
 
 ## המושבות ורחביה
 
