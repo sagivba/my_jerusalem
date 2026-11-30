@@ -1,0 +1,96 @@
+{
+  "route_id": "JWR-25",
+  "measured_at": "2026-11-30T19:08:43.797845+00:00",
+  "distance_m": 2495.3,
+  "duration_s": 2009.9,
+  "ascent_m": 64.935,
+  "descent_m": 37.348,
+  "difficulty": "D2",
+  "dem_sha256": "29baca4a170117c090c2ab1f2a4ade53ed1dd085cdbbfaa005631049462221cf",
+  "request_sha256": "83525b45b47803a47fc69474afd026ba6f13ebc7585f4b35733c63f2acb25550",
+  "stop_anchors": [
+    {
+      "page": "Beit-Mahanayim",
+      "label": "בית מחניים",
+      "lat": 31.783748,
+      "lon": 35.224723
+    },
+    {
+      "page": "Italian-Hospital",
+      "label": "בית החולים האיטלקי",
+      "lat": 31.784395,
+      "lon": 35.224867
+    },
+    {
+      "page": "Ticho-House",
+      "label": "בית טיכו",
+      "lat": 31.782758,
+      "lon": 35.21937
+    },
+    {
+      "page": "Bikur-Holim-Hospital",
+      "label": "בית החולים ביקור חולים",
+      "lat": 31.78384,
+      "lon": 35.218252
+    },
+    {
+      "page": "Lemel-School",
+      "label": "בית הספר למל",
+      "lat": 31.78637,
+      "lon": 35.217673
+    },
+    {
+      "page": "Old-Shaare-Zedek-Hospital",
+      "label": "שערי צדק הישן",
+      "lat": 31.786903,
+      "lon": 35.208466
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "JWR-25-L01",
+      "distance_m": 80.8,
+      "duration_s": 66.4,
+      "snap_m": [
+        0.6100731659,
+        14.79133811
+      ]
+    },
+    {
+      "segment_id": "JWR-25-L02",
+      "distance_m": 622.9,
+      "duration_s": 500.5,
+      "snap_m": [
+        14.79133811,
+        0
+      ]
+    },
+    {
+      "segment_id": "JWR-25-L03",
+      "distance_m": 371.2,
+      "duration_s": 296.8,
+      "snap_m": [
+        0,
+        16.00156645
+      ]
+    },
+    {
+      "segment_id": "JWR-25-L04",
+      "distance_m": 349.4,
+      "duration_s": 285.7,
+      "snap_m": [
+        16.00156645,
+        6.648734116
+      ]
+    },
+    {
+      "segment_id": "JWR-25-L05",
+      "distance_m": 1071.0,
+      "duration_s": 860.5,
+      "snap_m": [
+        6.648734116,
+        11.42721981
+      ]
+    }
+  ]
+}
