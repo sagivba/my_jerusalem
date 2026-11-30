@@ -46,7 +46,7 @@ tags: [nature, birds, jerusalem]
 
 ## מקורות
 
-- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI](https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 32, 47–48, תיעוד רבייה ושהות עונתית. הקובץ נבדק בעותק מאונדקס; פתיחה ישירה לא הצליחה.
+- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI, עותק ארכיוני](https://web.archive.org/web/20251029143801id_/https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 32, 47–48, תיעוד רבייה ושהות עונתית.
 - [Cornell Lab of Ornithology, Birding in Jerusalem, 2020 (ביקור ב־2019)](https://www.allaboutbirds.org/news/birding-in-jerusalem-an-ancient-city-with-300-bird-species/) — תיעוד צפרות בעיר העתיקה ובנחלאות.
 - [המרכז לטיפוח ציפורי הבר, אינדקס מינים ושמות](https://www.yardbirds.org.il/birds) — שם המין.
 - [Amichai & Kronfeld-Schor: פעילות לילית של סיסים בירושלים (2019)](https://pubmed.ncbi.nlm.nih.gov/31363144/) — הקלטות אקוסטיות והשוואה בין מושבות

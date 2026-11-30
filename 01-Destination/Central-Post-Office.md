@@ -28,4 +28,4 @@ recheck_before_visit: []
 ## מקורות
 
 - [תיעוד שלט המורשת של בניין הדואר המרכזי](https://www.streetsigns.co.il/signDetails.asp?lng=2&s=3543)
-- [דנה צעיר ורן אהרנסון, מחקר על רחוב יפו, קתדרה, יד יצחק בן־צבי](https://files.ybz.org.il/periodicals/Cathedra/121/Article_121.5.pdf)
+- [דנה צעיר ורן אהרנסון, מחקר על רחוב יפו, קתדרה, יד יצחק בן־צבי](https://files.ybz.org.il/periodicals/Cathedra/121/Article_121.5.pdf) · [עותק ארכיוני](https://web.archive.org/web/20240221054551id_/https://files.ybz.org.il/periodicals/Cathedra/121/Article_121.5.pdf)

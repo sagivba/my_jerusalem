@@ -38,6 +38,6 @@ tags: [nature, mammals, jerusalem]
 
 ## מקורות
 
-- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI](https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 30, שינוי היסטורי בתפוצה. הקובץ נבדק בעותק מאונדקס; פתיחה ישירה לא הצליחה.
+- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI, עותק ארכיוני](https://web.archive.org/web/20251029143801id_/https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 30, שינוי היסטורי בתפוצה.
 - [החברה להגנת הטבע, מדריך הפרפרים](https://www.teva.org.il/butterfly-guide) — עקרונות פונדקאות, מחזור חיים ושמירת פרפרים, לא מקור ישיר לזיהוי המין.
 - [החברה להגנת הטבע: קיסרית הקטלב](https://www.teva.org.il/news/tracks/26085) — השם העברי המקובל ועונתיות בארץ

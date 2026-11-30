@@ -8,7 +8,20 @@ const travelExplorer = Component.Explorer({
     node.slugSegment !== "tags" && !siteConfig.hiddenTopLevel.includes(node.slugSegment),
 })
 
-const breadcrumbs = Component.Breadcrumbs({ rootName: "בית", spacerSymbol: "‹" })
+const breadcrumbs = Component.Breadcrumbs({
+  rootName: "בית",
+  spacerSymbol: "‹",
+  folderLabels: {
+    "00-Index": "מדורים",
+    "01-Destination": "מקומות",
+    "60-Nature": "טבע",
+    "60-Nature/Birds": "ציפורים",
+    "60-Nature/Mammals": "יונקים ובעלי חיים נוספים",
+    "60-Nature/Plants": "צמחייה",
+    "60-Nature/Reptiles": "זוחלים",
+    tags: "תגיות",
+  },
+})
 
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),

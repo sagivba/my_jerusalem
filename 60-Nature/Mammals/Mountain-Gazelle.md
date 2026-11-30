@@ -44,4 +44,4 @@ tags: [nature, mammals, jerusalem]
 
 - [עמק הצבאים, אודות העמק](https://www.gazelle-valley.com/%D7%90%D7%95%D7%93%D7%95%D7%AA-%D7%A2%D7%9E%D7%A7-%D7%94%D7%A6%D7%91%D7%90%D7%99%D7%9D/) — תיאור הפארק ותולדותיו.
 - [עמק הצבאים, דיבור צפוף עם צבאים](https://www.gazelle-valley.com/%D7%93%D7%99%D7%91%D7%95%D7%A8-%D7%A6%D7%A4%D7%95%D7%A3-%D7%A2%D7%9D-%D7%A6%D7%91%D7%90%D7%99%D7%9D-3/) — סיפור התאוששות האוכלוסייה.
-- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI](https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 34–35, רקע היסטורי. הקובץ נבדק בעותק מאונדקס; פתיחה ישירה לא הצליחה.
+- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI, עותק ארכיוני](https://web.archive.org/web/20251029143801id_/https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 34–35, רקע היסטורי.

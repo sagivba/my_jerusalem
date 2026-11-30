@@ -38,5 +38,5 @@ tags: [nature, mammals, jerusalem]
 
 ## מקורות
 
-- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI](https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 34, תיעוד אזורי היסטורי. הקובץ נבדק בעותק מאונדקס; פתיחה ישירה לא הצליחה.
+- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI, עותק ארכיוני](https://web.archive.org/web/20251029143801id_/https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 34, תיעוד אזורי היסטורי.
 - [רט״ג, צבוע מפוספס — מידע לציבור (2021)](https://www.parks.org.il/new/%D7%A6%D7%91%D7%95%D7%A2-%D7%9E%D7%A4%D7%95%D7%A1%D7%A4%D7%A1-%D7%9E%D7%99%D7%93%D7%A2-%D7%9C%D7%A6%D7%99%D7%91%D7%95%D7%A8/) — ביולוגיה, איומים והנחיות לציבור.

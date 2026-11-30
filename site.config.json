@@ -4,8 +4,7 @@
   "explorerTitle": "תוכן האתר",
   "hiddenTopLevel": [
     "Templates",
-    "assets",
-    "90-Reference"
+    "assets"
   ],
   "navigation": [
     {
@@ -17,24 +16,12 @@
       "slug": "00-Index/Destination"
     },
     {
+      "label": "אדריכלות",
+      "slug": "00-Index/Architecture"
+    },
+    {
       "label": "טבע",
       "slug": "00-Index/Nature"
-    },
-    {
-      "label": "טיולי יום",
-      "slug": "00-Index/Day-Trips"
-    },
-    {
-      "label": "מסלולים",
-      "slug": "00-Index/Routes"
-    },
-    {
-      "label": "אנשים",
-      "slug": "00-Index/People"
-    },
-    {
-      "label": "מידע מעשי",
-      "slug": "00-Index/Practical-Trip-Index"
     }
   ]
 }

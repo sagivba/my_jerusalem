@@ -42,7 +42,7 @@ tags: [nature, birds, jerusalem]
 
 ## מקורות
 
-- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI](https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 47, נוכחות בעיר העתיקה. הקובץ נבדק בעותק מאונדקס; פתיחה ישירה לא הצליחה.
+- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI, עותק ארכיוני](https://web.archive.org/web/20251029143801id_/https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 47, נוכחות בעיר העתיקה.
 - [המרכז לטיפוח ציפורי הבר, אינדקס מינים ושמות](https://www.yardbirds.org.il/birds) — שם המין.
 - [החברה להגנת הטבע: מדריך ציפורי הבר בעיר](https://www.teva.org.il/citizen-science-birds-guide) — זיהוי ודגם הניצוי
 - [Cornell Lab: תצפיות בירושלים](https://www.allaboutbirds.org/news/birding-in-jerusalem-an-ancient-city-with-300-bird-species/) — אזור התחנה לחקר ציפורי ירושלים בביקור ב־2019

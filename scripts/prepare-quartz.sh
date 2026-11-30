@@ -25,6 +25,12 @@ fi
 cp -R "$ROOT/quartz-overrides/." "$RUNTIME/"
 cp "$ROOT/site.config.json" "$RUNTIME/site.config.json"
 
+# Apply the Hebrew UI fixes to the pinned upstream sources, including on repeat builds.
+HEBREW_UI_PATCH="$ROOT/quartz-overrides/patches/hebrew-ui.patch"
+if ! git -C "$RUNTIME" apply --reverse --check "$HEBREW_UI_PATCH" 2>/dev/null; then
+  git -C "$RUNTIME" apply "$HEBREW_UI_PATCH"
+fi
+
 rm -rf "$RUNTIME/content"
 mkdir -p "$RUNTIME/content"
 while IFS= read -r rel || [[ -n "$rel" ]]; do
@@ -32,7 +38,7 @@ while IFS= read -r rel || [[ -n "$rel" ]]; do
   [[ -e "$ROOT/$rel" ]] || { echo "Missing content path: $rel" >&2; exit 1; }
   cp -a "$ROOT/$rel" "$RUNTIME/content/$rel"
 done < "$ROOT/scripts/content-paths.txt"
-cp "$ROOT/00-Index/Home.md" "$RUNTIME/content/index.md"
+mv "$RUNTIME/content/00-Index/Home.md" "$RUNTIME/content/index.md"
 
 if [[ ! -d "$RUNTIME/node_modules" ]]; then
   (cd "$RUNTIME" && npm ci)

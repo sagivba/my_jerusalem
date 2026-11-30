@@ -33,6 +33,6 @@ recheck_before_visit: []
 
 ## מקורות
 
-- [אילני ומינסטר, אבני בנייה באזור ירושלים, יד יצחק בן־צבי](https://files.ybz.org.il/periodicals/Cathedra/139/Ilani-Minster_LR.pdf).
+- [אילני ומינסטר, אבני בנייה באזור ירושלים, יד יצחק בן־צבי](https://files.ybz.org.il/periodicals/Cathedra/139/Ilani-Minster_LR.pdf) · [עותק ארכיוני](https://web.archive.org/web/20240529122808id_/https://files.ybz.org.il/periodicals/Cathedra/139/Ilani-Minster_LR.pdf).
 - [תיק תיעוד באב א־זהרה, פרק טכנולוגיית הבנייה, מאגר התכנון](https://apps.land.gov.il/IturTabotData/nispachim/jerus/1053785/12.pdf).
 - [הקרן למורשת הכותל: אבני הכותל](https://thekotel.org/he/kotel-about-what_is_western_wall/%D7%9E%D7%94%D7%95-%D7%94%D7%9B%D7%95%D7%AA%D7%9C-%D7%94%D7%9E%D7%A2%D7%A8%D7%91%D7%99/).

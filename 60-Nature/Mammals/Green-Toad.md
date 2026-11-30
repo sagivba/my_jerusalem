@@ -42,7 +42,7 @@ tags: [nature, mammals, jerusalem]
 
 ## מקורות
 
-- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI](https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 32, תיעוד ממילא. הקובץ נבדק בעותק מאונדקס; פתיחה ישירה לא הצליחה.
+- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI, עותק ארכיוני](https://web.archive.org/web/20251029143801id_/https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 32, תיעוד ממילא.
 - [עומר דראל, זוחלים ודו־חיים בעמק הצבאים, 2017–2019](https://www.gazelle-valley.com/wp-content/uploads/2019/07/%D7%96%D7%95%D7%97%D7%9C%D7%99%D7%9D-%D7%95%D7%93%D7%95%D7%97%D7%99%D7%99%D7%9D-%D7%91%D7%A2%D7%9E%D7%A7-%D7%A2%D7%95%D7%9E%D7%A8-%D7%93%D7%A8%D7%90%D7%9C.pdf) — תיעוד בעמק.
 - [רט״ג, דו־חיים בישראל](https://www.parks.org.il/category/amphibia/) — מיון כללי וגלגול דו־חיים.
 - [AMNH: Bufotes viridis](https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Bufonidae/Bufotes/Bufotes-viridis) — מיון במובן הרחב ותפוצה

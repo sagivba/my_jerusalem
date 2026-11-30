@@ -31,6 +31,6 @@ tags: [architecture, roofs]
 
 - [ועדת השימור של עיריית ירושלים: דגמי בנייה בעיסאוויה, עמ׳ 7](https://goinfo.co.il/pro/protocols/jerusalem/2021-03-21_other_%D7%99%D7%A9%D7%99%D7%91%D7%AA-%D7%A9%D7%99%D7%9E%D7%95%D7%A8-%D7%90%D7%AA%D7%A8%D7%99%D7%9D-%D7%9E%D7%A1-49_68e83a2dcecf.html).
 - [Taawon: תיעוד שימור ושיקום מתחם דאר אל־אייתאם, עמ׳ 104–105 ו־120–123](https://ocjrp.taawon.org/sites/default/files/2025-09/20121210_dar-al-aytam-english-1.pdf).
-- [תופיק כנען: הבית הערבי הפלסטיני, 1933, עמ׳ 24–25](https://museum.birzeit.edu/sites/default/files/publications/TFJ23.pdf).
+- [תופיק כנען: הבית הערבי הפלסטיני, 1933, עמ׳ 24–25](https://web.archive.org/web/20260713070738id_/https://museum.birzeit.edu/sites/default/files/publications/TFJ23.pdf).
 - [השירות המטאורולוגי: נתוני תחנת ירושלים מרכז והממוצעים הרב־שנתיים, סיכום פברואר 2025](https://ims.gov.il/sites/default/files/2025-06/February%20Summary%202025%20-%20English.pdf).
 - [הקרן לירושלים: כיפת החורבה ושחזור המבנה](https://jerusalemfoundation.org/old-project/hurva-synagogue/) ו[החברה לפיתוח הרובע היהודי: פתיחת בית הכנסת לאחר השחזור](https://www.quarter-events.co.il/en/the-hurva-synagogue/).

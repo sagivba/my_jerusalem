@@ -39,6 +39,6 @@ tags: [nature, reptiles, jerusalem]
 ## מקורות
 
 - [עומר דראל, זוחלים ודו־חיים בעמק הצבאים, 2017–2019](https://www.gazelle-valley.com/wp-content/uploads/2019/07/%D7%96%D7%95%D7%97%D7%9C%D7%99%D7%9D-%D7%95%D7%93%D7%95%D7%97%D7%99%D7%99%D7%9D-%D7%91%D7%A2%D7%9E%D7%A7-%D7%A2%D7%95%D7%9E%D7%A8-%D7%93%D7%A8%D7%90%D7%9C.pdf) — תיעוד ודאי (לא מקור מוסמך לפעילות).
-- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI](https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 31, רשימת העיר. הקובץ נבדק בעותק מאונדקס; פתיחה ישירה לא הצליחה.
+- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI, עותק ארכיוני](https://web.archive.org/web/20251029143801id_/https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 31, רשימת העיר.
 - [The Reptile Database: Chamaeleo chamaeleon](https://reptile-database.reptarium.cz/Chamaeleo/chamaeleon) — שם מדעי וטקסונומיה.
 - [רשות הטבע והגנים: מחקרה של ד״ר תמי קרן־רותם על זיקיות](https://www.parks.org.il/new/chamaeleo/) — דגמי צבע, התנהגות והקשר לצמחייה.

@@ -46,5 +46,5 @@ tags: [nature, plants, jerusalem]
 
 ## מקורות
 
-- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI](https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 24, צמחי קירות ושם מדעי. הקובץ נבדק בעותק מאונדקס; פתיחה ישירה לא הצליחה.
+- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI, עותק ארכיוני](https://web.archive.org/web/20251029143801id_/https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 24, צמחי קירות ושם מדעי.
 - [קק״ל, צמח השדה: צלף קוצני במובן הרחב (Capparis spinosa)](https://www.kkl.org.il/wild-flower/plants/1.aspx?ID=1) — תכונות כלליות של מכלול הצלף, לא הוכחת זהות המין.

@@ -42,6 +42,6 @@ tags: [nature, mammals, jerusalem]
 
 ## מקורות
 
-- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI](https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 38, תן בסביבה עירונית. הקובץ נבדק בעותק מאונדקס; פתיחה ישירה לא הצליחה.
+- [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI, עותק ארכיוני](https://web.archive.org/web/20251029143801id_/https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 38, תן בסביבה עירונית.
 - [רט״ג, חיות בקונפליקט: תן זהוב](https://www.parks.org.il/new/polshim-3/) — תזונה, זיהוי והשפעת פסולת.
 - [רט״ג, נשמור על חיות הבר — נשמור מרחק](https://www.parks.org.il/new/bar-yshuv/) — כללי התנהגות.

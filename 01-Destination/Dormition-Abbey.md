@@ -32,5 +32,5 @@ recheck_before_visit: []
 - [קהילת הבנדיקטינים — תולדות המנזר](https://www.annuntiatio.org/artykuly/incorporated/dormition-abbey) — חנוכה, קהילה ועיצוב הפנים.
 - [משרד החוץ הגרמני והמנזר — רקע על המבנה](https://www.auswaertiges-amt.de/en/newsroom/news/muentefering-dormition-abbey-2381294) — תקופת הבנייה ותוכנית השימור שפורסמה ב־2020.
 - [קרן ירושלים — כנסיית הדורמיציון](https://jerusalemfoundation.org/old-project/church-of-the-dormition/) — מסורת המקום והאדריכלות.
-- [תוכנית פיתוח התיירות במזרח ירושלים — תיאור המבנה והקריפטה](https://assets.destinationpalestine.io/node/90) — פרטי המבנה והעיטורים.
+- [תוכנית פיתוח התיירות במזרח ירושלים — תיאור המבנה והקריפטה](https://web.archive.org/web/20251206070657id_/https://assets.destinationpalestine.io/node/90) — פרטי המבנה והעיטורים.
 - [אתר מנזר הדורמיציון — תפילות ושעות](https://dormitio.net/abtei/gottesdienst-oeffnungszeiten/) — לבדיקה מעשית לפני הגעה.

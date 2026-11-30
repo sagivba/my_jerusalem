@@ -22,6 +22,14 @@ if ($NeedsClone) {
 Copy-Item (Join-Path $Root 'quartz-overrides\*') $Runtime -Recurse -Force
 Copy-Item (Join-Path $Root 'site.config.json') (Join-Path $Runtime 'site.config.json') -Force
 
+# Apply the Hebrew UI fixes to the pinned upstream sources, including on repeat builds.
+$HebrewUiPatch = Join-Path $Root 'quartz-overrides/patches/hebrew-ui.patch'
+git -C $Runtime apply --reverse --check $HebrewUiPatch 2>$null
+if ($LASTEXITCODE -ne 0) {
+    git -C $Runtime apply $HebrewUiPatch
+    if ($LASTEXITCODE -ne 0) { throw 'Could not apply the Quartz Hebrew UI patch' }
+}
+
 $Content = Join-Path $Runtime 'content'
 if (Test-Path $Content) { Remove-Item $Content -Recurse -Force }
 New-Item -ItemType Directory -Path $Content | Out-Null
@@ -34,7 +42,7 @@ Get-Content (Join-Path $Root 'scripts\content-paths.txt') | ForEach-Object {
         Copy-Item $Source (Join-Path $Content $Rel) -Recurse -Force
     }
 }
-Copy-Item (Join-Path $Root '00-Index\Home.md') (Join-Path $Content 'index.md') -Force
+Move-Item (Join-Path $Content '00-Index\Home.md') (Join-Path $Content 'index.md') -Force
 
 if (-not (Test-Path (Join-Path $Runtime 'node_modules'))) {
     Push-Location $Runtime

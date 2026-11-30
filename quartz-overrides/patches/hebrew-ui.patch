@@ -1,0 +1,87 @@
+--- a/quartz/components/scripts/search.inline.ts
++++ b/quartz/components/scripts/search.inline.ts
+@@ -15,7 +15,8 @@
+ type SearchType = "basic" | "tags"
+ let searchType: SearchType = "basic"
+ let currentSearchTerm: string = ""
+-const encoder = (str: string) => str.toLowerCase().split(/([^a-z]|[^\x00-\x7F])/)
++const encoder = (str: string) =>
++  str.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? []
+ let index = new FlexSearch.Document<Item>({
+   charset: "latin:extra",
+   encode: encoder,
+@@ -25,6 +26,10 @@
+     index: [
+       {
+         field: "title",
++        tokenize: "forward",
++      },
++      {
++        field: "slug",
+         tokenize: "forward",
+       },
+       {
+@@ -332,7 +337,7 @@
+     removeAllChildren(results)
+     if (finalResults.length === 0) {
+       results.innerHTML = `<a class="result-card no-match">
+-          <h3>No results.</h3>
++          <h3>לא נמצאו תוצאות</h3>
+-          <p>Try another search term?</p>
++          <p>נסו מילות חיפוש אחרות.</p>
+       </a>`
+     } else {
+@@ -408,7 +413,7 @@
+           query: query,
+           // return at least 10000 documents, so it is enough to filter them by tag (implemented in flexsearch)
+           limit: Math.max(numSearchResults, 10000),
+-          index: ["title", "content"],
++          index: ["title", "slug", "content"],
+           tag: tag,
+         })
+         for (let searchResult of searchResults) {
+@@ -429,7 +434,7 @@
+       searchResults = await index.searchAsync({
+         query: currentSearchTerm,
+         limit: numSearchResults,
+-        index: ["title", "content"],
++        index: ["title", "slug", "content"],
+       })
+     }
+
+@@ -441,6 +446,7 @@
+     // order titles ahead of content
+     const allIds: Set<number> = new Set([
+       ...getByField("title"),
++      ...getByField("slug"),
+       ...getByField("content"),
+       ...getByField("tags"),
+     ])
+--- a/quartz/components/Breadcrumbs.tsx
++++ b/quartz/components/Breadcrumbs.tsx
+@@ -14,6 +14,7 @@
+    * Symbol between crumbs
+    */
+   spacerSymbol: string
++  folderLabels?: Record<string, string>
+   /**
+    * Name of first crumb
+    */
+@@ -104,6 +105,8 @@
+         currentPath = joinSegments(currentPath, slugParts[i])
+         const includeTrailingSlash = !isTagPath || i < slugParts.length - 1
+
++        curPathSegment = options.folderLabels?.[currentPath] ?? curPathSegment
++
+         // Format and add current crumb
+         const crumb = formatCrumb(
+           curPathSegment,
+@@ -123,7 +126,7 @@
+     }
+
+     return (
+-      <nav class={classNames(displayClass, "breadcrumb-container")} aria-label="breadcrumbs">
++      <nav class={classNames(displayClass, "breadcrumb-container")} aria-label="מיקום באתר">
+         {crumbs.map((crumb, index) => (
+           <div class="breadcrumb-element">
+             <a href={crumb.path}>{crumb.displayName}</a>

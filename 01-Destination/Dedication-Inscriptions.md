@@ -25,5 +25,5 @@ tags: [architecture, inscriptions, culture]
 
 ## מקורות
 
-- [ציוני דרך, משרד ירושלים ומורשת: בית הכנסת עדס](https://www.landmarks.gov.il/%D7%91%D7%99%D7%AA-%D7%94%D7%9B%D7%A0%D7%A1%D7%AA-%D7%A2%D7%93%D7%A1).
+- [ציוני דרך, משרד ירושלים ומורשת: בית הכנסת עדס](https://web.archive.org/web/20260207030227id_/https://www.landmarks.gov.il/%D7%91%D7%99%D7%AA-%D7%94%D7%9B%D7%A0%D7%A1%D7%AA-%D7%A2%D7%93%D7%A1).
 - [משרד הפנים: הנחיות לתיעוד ושימור מבנים](https://www.gov.il/BlobFolder/policy/guidelines_preservation_doc/he/conservation_documentation_guidelines.pdf).
