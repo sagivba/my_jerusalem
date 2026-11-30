@@ -13,7 +13,7 @@
 | 5 | [התקופה העות׳מאנית והמנדט](jerusalem_ottoman_mandate_research.md) | 22 | 22 | 0 | 100.0% | 22 L2, 0 L0 | הושלם. הבא בתור: 01 מוזיאון ישראל |
 | 6 | [מוסדות התרבות ומבני הציבור](jerusalem_cultural_institutions_research.md) | 20 | 20 | 0 | 100.0% | 20 L2, 0 L0 | הושלם. הבא בתור: 01 עמק הצבאים |
 | 7 | [טבע עירוני](jerusalem_urban_nature_research.md) | 20 | 20 | 0 | 100.0% | 20 L2, 0 L0 | הושלם. הבא בתור: JWR-01 נחלאות |
-| 8 | [תוכנית האב למסלולים](jerusalem_routes_master_plan.md) | 38 | 1 | 37 | 2.6% | 38 מסלולים ברמת R1 | [JWR-01](JWR-01-verification.md) פורסם בגרסה מוקדמת עם הערה לקורא |
+| 8 | [תוכנית האב למסלולים](jerusalem_routes_master_plan.md) | 38 | 1 | 37 | 2.6% | 38 מסלולים ברמת R1 | [JWR-01](JWR-01-verification.md) פורסם בגרסה מוקדמת עם הערה לקורא · [JWR-15](JWR-15-verification.md) ו־[JWR-16](JWR-16-verification.md) חסומים עד מדידת מפלס הטיילת ופתחיה |
 
 Build ופרסום נבדקים לפי SHA בנפרד מבדיקות התוכן. [ריצות Pages על main](https://github.com/sagivba/my_jerusalem/actions/workflows/deploy-quartz.yml?query=branch%3Amain).
 
