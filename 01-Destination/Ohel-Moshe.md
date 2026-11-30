@@ -31,5 +31,5 @@ recheck_before_visit: []
 
 ## מקורות
 
-- [הספרייה הלאומית ויד יצחק בן־צבי: אוסף מאה שנים לאוהל משה](https://www.nli.org.il/he/archives/NNL_ARCHIVE_AL997009628340605171/NLI)
+- [הספרייה הלאומית ויד יצחק בן־צבי: אוסף מאה שנים לאוהל משה](https://www.nli.org.il/he/archives/NNL_ARCHIVE_AL997009628340605171/NLI) · [עותק ארכיוני](https://web.archive.org/web/20241202133021id_/https://www.nli.org.il/he/archives/NNL_ARCHIVE_AL997009628340605171/NLI)
 - [בצלאל: שיקום אוהל משה ומזכרת משה ושינוי חברתי](https://journal.bezalel.ac.il/v1/he/protocol/article/3287)

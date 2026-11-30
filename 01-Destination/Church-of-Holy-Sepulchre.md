@@ -34,4 +34,4 @@ recheck_before_visit: [גישה, נגישות, שעות, טקסים]
 - [קרן המחקר הבריטית לארץ ישראל — גיבסון וטיילור, תולדות הבנייה והשרידים בכנסיית הקבר](https://www.pef.org.uk/wp-content/uploads/2021/06/Gibson-Taylor-Beneath-the-Church-of-the-Holy-Sepulchre.pdf)
 - [הספרייה הדיגיטלית של האו״ם — תיעוד היסטורי של האתרים הקדושים והסדרי הסטטוס קוו](https://digitallibrary.un.org/record/4012790/files/T_L.49-EN.pdf?ln=zh_CN)
 - [מרכז התקשורת הנוצרי — התהלוכות והסדרי הסטטוס קוו](https://cmc-terrasanta.org/he/media/news/32918/%D7%9E%D7%A6%D7%91-%D7%94%D7%A1%D7%98%D7%98%D7%95%D7%A1-%D7%A7%D7%95%D7%95-%D7%A9%D7%9C-%D7%94%D7%94%D7%A7%D7%A4%D7%94-%D7%94%D7%99%D7%95%D7%9E%D7%99%D7%AA-%D7%91%D7%9B%D7%A0%D7%A1%D7%99%D7%99%D7%AA-%D7%94%D7%A7%D7%91%D7%A8)
-- [משמורת ארץ הקודש — מידע לקראת ביקור](https://www.custodia.org/he/visitare-oggi-il-santo-sepolcro-he/)
+- [משמורת ארץ הקודש — מידע לקראת ביקור](https://www.custodia.org/he/visitare-oggi-il-santo-sepolcro-he/) · [עותק ארכיוני](https://web.archive.org/web/20260418072530id_/https://www.custodia.org/he/visitare-oggi-il-santo-sepolcro-he/)
