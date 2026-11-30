@@ -98,6 +98,9 @@ tags: [index, destination]
 - [[Ancient-Jerusalem-Aqueducts|אמות המים הקדומות לירושלים]]
 - [[Solomons-Pools|בריכות שלמה ומערכת אספקת המים האזורית]]
 - [[Zedekiah-Cave|מערת צדקיהו]]
+- [[Tombs-of-the-Kings|קברי המלכים]]
+- [[Absaloms-Pillar|יד אבשלום]]
+- [[Zechariahs-Tomb|קבר זכריה]]
 
 ## הר הזיתים ונחל קדרון
 
