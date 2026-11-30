@@ -1,0 +1,96 @@
+{
+  "route_id": "JWR-06",
+  "measured_at": "2026-11-30T19:15:34.174182+00:00",
+  "distance_m": 1544.3,
+  "duration_s": 1234.9,
+  "ascent_m": 41.274,
+  "descent_m": 35.261,
+  "difficulty": "D1",
+  "dem_sha256": "29baca4a170117c090c2ab1f2a4ade53ed1dd085cdbbfaa005631049462221cf",
+  "request_sha256": "7814efdd26fa30ca28d8078bb31fb45babb6c5d56f18110460623c911b70a61d",
+  "stop_anchors": [
+    {
+      "page": "Montefiore-Windmill",
+      "label": "טחנת הרוח של מונטיפיורי",
+      "lat": 31.771622,
+      "lon": 35.224214
+    },
+    {
+      "page": "Mishkenot-Shaananim",
+      "label": "משכנות שאננים",
+      "lat": 31.771402,
+      "lon": 35.224351
+    },
+    {
+      "page": "Sultans-Pool",
+      "label": "בריכת הסולטן",
+      "lat": 31.773714,
+      "lon": 35.225872
+    },
+    {
+      "page": "Teddy-Park",
+      "label": "פארק טדי",
+      "lat": 31.775473,
+      "lon": 35.226586
+    },
+    {
+      "page": "Jaffa-Gate",
+      "label": "שער יפו",
+      "lat": 31.776628,
+      "lon": 35.227544
+    },
+    {
+      "page": "Zion-Gate",
+      "label": "שער ציון",
+      "lat": 31.772857,
+      "lon": 35.229638
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "JWR-06-L01",
+      "distance_m": 37.1,
+      "duration_s": 29.6,
+      "snap_m": [
+        10.20825889,
+        0.3947843262
+      ]
+    },
+    {
+      "segment_id": "JWR-06-L02",
+      "distance_m": 362.8,
+      "duration_s": 290.2,
+      "snap_m": [
+        0.3947843262,
+        0
+      ]
+    },
+    {
+      "segment_id": "JWR-06-L03",
+      "distance_m": 244.7,
+      "duration_s": 195.8,
+      "snap_m": [
+        0,
+        12.20042661
+      ]
+    },
+    {
+      "segment_id": "JWR-06-L04",
+      "distance_m": 239.0,
+      "duration_s": 191.0,
+      "snap_m": [
+        12.20042661,
+        0
+      ]
+    },
+    {
+      "segment_id": "JWR-06-L05",
+      "distance_m": 660.7,
+      "duration_s": 528.3,
+      "snap_m": [
+        0,
+        0
+      ]
+    }
+  ]
+}

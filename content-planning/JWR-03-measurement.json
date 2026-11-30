@@ -1,0 +1,96 @@
+{
+  "route_id": "JWR-03",
+  "measured_at": "2026-11-30T19:13:17.110195+00:00",
+  "distance_m": 2887.7,
+  "duration_s": 2311.9,
+  "ascent_m": 105.379,
+  "descent_m": 65.139,
+  "difficulty": "D2",
+  "dem_sha256": "29baca4a170117c090c2ab1f2a4ade53ed1dd085cdbbfaa005631049462221cf",
+  "request_sha256": "44f6e8c5e41943765db1f1f8136bb0dc1ad3015607f5da52c2761838e39803c2",
+  "stop_anchors": [
+    {
+      "page": "Montefiore-Windmill",
+      "label": "טחנת הרוח של מונטיפיורי",
+      "lat": 31.771622,
+      "lon": 35.224214
+    },
+    {
+      "page": "Yemin-Moshe",
+      "label": "ימין משה",
+      "lat": 31.772841,
+      "lon": 35.225819
+    },
+    {
+      "page": "Mahane-Israel",
+      "label": "מחנה ישראל",
+      "lat": 31.775588,
+      "lon": 35.220436
+    },
+    {
+      "page": "Mamilla-Avenue",
+      "label": "שדרת ממילא",
+      "lat": 31.77769,
+      "lon": 35.224394
+    },
+    {
+      "page": "Nahalat-Shiva",
+      "label": "נחלת שבעה",
+      "lat": 31.780776,
+      "lon": 35.220481
+    },
+    {
+      "page": "Beit-David",
+      "label": "בית דוד",
+      "lat": 31.783361,
+      "lon": 35.220095
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "JWR-03-L01",
+      "distance_m": 355.2,
+      "duration_s": 284.1,
+      "snap_m": [
+        10.20825889,
+        1.047838192
+      ]
+    },
+    {
+      "segment_id": "JWR-03-L02",
+      "distance_m": 867.9,
+      "duration_s": 694.2,
+      "snap_m": [
+        1.047838192,
+        13.94114536
+      ]
+    },
+    {
+      "segment_id": "JWR-03-L03",
+      "distance_m": 607.8,
+      "duration_s": 486.3,
+      "snap_m": [
+        13.94114536,
+        0
+      ]
+    },
+    {
+      "segment_id": "JWR-03-L04",
+      "distance_m": 651.1,
+      "duration_s": 522.7,
+      "snap_m": [
+        0,
+        4.1824106
+      ]
+    },
+    {
+      "segment_id": "JWR-03-L05",
+      "distance_m": 405.7,
+      "duration_s": 324.6,
+      "snap_m": [
+        4.1824106,
+        3.719450912
+      ]
+    }
+  ]
+}
