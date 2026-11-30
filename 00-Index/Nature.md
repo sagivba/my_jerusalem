@@ -28,6 +28,9 @@ tags: [index, nature]
 - [[Bible-Hill|גבעת התנ״ך]]
 - [[Hinnom-Valley|גיא בן הינום]]
 - [[Hinnom-Valley-Farm|החווה בגיא בן הינום]]
+- [[Jerusalem-Botanical-Gardens|הגן הבוטני האוניברסיטאי בגבעת רם]]
+- [[Mount-Scopus-Botanical-Garden|הגן הבוטני בהר הצופים]]
+- [[Jerusalem-Forest|יער ירושלים]]
 
 ## מקורות
 

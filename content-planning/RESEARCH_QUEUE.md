@@ -12,7 +12,7 @@
 | 4 | [ארכאולוגיה ומערכות מים](jerusalem_archaeology_water_research.md) | 18 | 18 | 0 | 100.0% | 18 L2, 0 L0 | הושלם. הבא בתור: 01 מלון המלך דוד |
 | 5 | [התקופה העות׳מאנית והמנדט](jerusalem_ottoman_mandate_research.md) | 22 | 22 | 0 | 100.0% | 22 L2, 0 L0 | הושלם. הבא בתור: 01 מוזיאון ישראל |
 | 6 | [מוסדות התרבות ומבני הציבור](jerusalem_cultural_institutions_research.md) | 20 | 20 | 0 | 100.0% | 20 L2, 0 L0 | הושלם. הבא בתור: 01 עמק הצבאים |
-| 7 | [טבע עירוני](jerusalem_urban_nature_research.md) | 20 | 6 | 14 | 30.0% | 6 L2, 14 L0 | 07 הגן הבוטני האוניברסיטאי בגבעת רם |
+| 7 | [טבע עירוני](jerusalem_urban_nature_research.md) | 20 | 9 | 11 | 45.0% | 9 L2, 11 L0 | 10 יער רמות |
 | 8 | [תוכנית האב למסלולים](jerusalem_routes_master_plan.md) | 38 | 0 | 38 | 0% | 38 L0 | JWR-01. לפני פרסום כל מסלול יש לאמת רציפות הליכה, אורך ותלויות כמפורט בתוכנית |
 
 Build ופרסום נבדקים לפי SHA בנפרד מבדיקות התוכן. [ריצות Pages על main](https://github.com/sagivba/my_jerusalem/actions/workflows/deploy-quartz.yml?query=branch%3Amain).
