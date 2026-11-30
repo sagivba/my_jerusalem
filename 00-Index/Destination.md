@@ -29,6 +29,7 @@ tags: [index, destination]
 - [[Ben-Yehuda-Street|מדרחוב בן יהודה]]
 - [[Davidka-Square|כיכר הדוידקה]]
 - [[Russian-Compound|מגרש הרוסים]]
+- [[Musrara|מוסררה]]
 - [[Sergei-Courtyard|חצר סרגיי]]
 - [[Underground-Prisoners-Museum|מוזיאון אסירי המחתרות]]
 - [[Safra-Square|כיכר ספרא]]
@@ -75,3 +76,7 @@ tags: [index, destination]
 - [[Shaarei-Hesed|שערי חסד]]
 - [[Talbiya|טלביה]]
 - [[Katamon|קטמון]]
+
+## מערב ירושלים
+
+- [[Ein-Karem|עין כרם]]
