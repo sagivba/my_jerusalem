@@ -185,6 +185,9 @@ tags: [index, destination]
 - [[Jerusalem-Theatre|תיאטרון ירושלים]]
 - [[Jerusalem-Cinematheque|סינמטק ירושלים וארכיון הסרטים הישראלי]]
 - [[National-Library-of-Israel|הספרייה הלאומית]]
+- [[Knesset|הכנסת]]
+- [[Supreme-Court-of-Israel|בית המשפט העליון]]
+- [[Jerusalem-Government-Quarter|קריית הממשלה, קריית בן־גוריון וקריית הלאום]]
 
 ## מערב ירושלים
 
