@@ -84,6 +84,12 @@ tags: [index, destination]
 - [[Dung-Gate|שער האשפות]]
 - [[Zion-Gate|שער ציון]]
 
+## ארכאולוגיה ומערכות מים
+
+- [[City-of-David|עיר דוד]]
+- [[Gihon-Spring|מעיין הגיחון]]
+- [[Siloam-Tunnel|נקבת השילוח]]
+
 ## הר הזיתים ונחל קדרון
 
 - [[Mount-of-Olives|הר הזיתים]]
