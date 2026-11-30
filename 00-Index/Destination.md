@@ -173,6 +173,9 @@ tags: [index, destination]
 - [[Israel-Museum|מוזיאון ישראל]]
 - [[Shrine-of-the-Book|היכל הספר]]
 - [[Second-Temple-Jerusalem-Model|דגם ירושלים בימי הבית השני]]
+- [[Bible-Lands-Museum|מוזיאון ארצות המקרא]]
+- [[Museum-for-Islamic-Art|המוזיאון לאמנות האסלאם ע״ש ל״א מאיר]]
+- [[Jerusalem-Natural-History-Museum|מוזיאון הטבע וּוילה דקאן]]
 
 ## מערב ירושלים
 
