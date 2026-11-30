@@ -1,0 +1,82 @@
+{
+  "route_id": "JWR-26",
+  "measured_at": "2026-11-30T20:48:57.523074+00:00",
+  "request_sha256": "58bdbc69105751767590ef04e614ec26ded9cd66230ee866a24f3e172f337e8b",
+  "distance_m": 1723.0,
+  "duration_s": 1365.0,
+  "difficulty": "D1",
+  "ascent_m": 16.897,
+  "descent_m": 51.694,
+  "dem_sha256": "29baca4a170117c090c2ab1f2a4ade53ed1dd085cdbbfaa005631049462221cf",
+  "stop_anchors": [
+    {
+      "label": "בית אבי חי",
+      "lat": 31.77746,
+      "lon": 35.216061,
+      "page": "Beit-Avi-Chai"
+    },
+    {
+      "label": "גן העצמאות",
+      "lat": 31.777301,
+      "lon": 35.219057
+    },
+    {
+      "label": "ימק״א הבינלאומית",
+      "lat": 31.774747,
+      "lon": 35.221895,
+      "page": "Jerusalem-YMCA"
+    },
+    {
+      "label": "מלון המלך דוד",
+      "lat": 31.774883,
+      "lon": 35.222058,
+      "page": "King-David-Hotel"
+    },
+    {
+      "label": "בית שמואל",
+      "lat": 31.775977,
+      "lon": 35.224176,
+      "page": "Beit-Shmuel"
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "JWR-26-L01",
+      "distance_m": 461.8,
+      "duration_s": 371.6,
+      "snap_m": [
+        19.68681136,
+        39.3497192
+      ]
+    },
+    {
+      "segment_id": "JWR-26-L02",
+      "distance_m": 558.7,
+      "duration_s": 439.2,
+      "snap_m": [
+        39.3497192,
+        0
+      ]
+    },
+    {
+      "segment_id": "JWR-26-L03",
+      "distance_m": 292.70000000000005,
+      "duration_s": 226.5,
+      "snap_m": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_id": "JWR-26-L04",
+      "distance_m": 409.8,
+      "duration_s": 327.7,
+      "snap_m": [
+        0,
+        27.83219417
+      ]
+    }
+  ]
+}
