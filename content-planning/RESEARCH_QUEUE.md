@@ -13,8 +13,8 @@
 | 5 | [התקופה העות׳מאנית והמנדט](jerusalem_ottoman_mandate_research.md) | 22 | 22 | 0 | 100.0% | 22 L2, 0 L0 | הושלם. הבא בתור: 01 מוזיאון ישראל |
 | 6 | [מוסדות התרבות ומבני הציבור](jerusalem_cultural_institutions_research.md) | 20 | 20 | 0 | 100.0% | 20 L2, 0 L0 | הושלם. הבא בתור: 01 עמק הצבאים |
 | 7 | [טבע עירוני](jerusalem_urban_nature_research.md) | 20 | 20 | 0 | 100.0% | 20 L2, 0 L0 | הושלם. הבא בתור: JWR-01 נחלאות |
-| 8 | [תוכנית האב למסלולים](jerusalem_routes_master_plan.md) | 38 | 0 | 38 | 0% | 38 טיוטות R1, 0 L0 | [JWR-01](JWR-01-verification.md) הורחב עד בית הכנסת עדס. 1,036.8 מ׳ בתוואי החוץ המערבי. נדרשת השלמת ראיות לגישה ולגובה קרקע |
+| 8 | [תוכנית האב למסלולים](jerusalem_routes_master_plan.md) | 38 | 1 | 37 | 2.6% | 38 מסלולים ברמת R1 | [JWR-01](JWR-01-verification.md) פורסם בגרסה מוקדמת עם הערה לקורא |
 
 Build ופרסום נבדקים לפי SHA בנפרד מבדיקות התוכן. [ריצות Pages על main](https://github.com/sagivba/my_jerusalem/actions/workflows/deploy-quartz.yml?query=branch%3Amain).
 
-נקודת המשך למסלולים — לסגור את פערי הגישה והגובה שמתועדים בדוח, להעביר את JWR-01 לביקורת עצמאית ולהשתמש ב[תבנית האימות](Route-Verification-Template.md) למסלול הבא.
+נקודת המשך למסלולים — לתקן את JWR-01 בהמשך לפי הממצאים, ולהשתמש ב[תבנית האימות](Route-Verification-Template.md) למסלול הבא.

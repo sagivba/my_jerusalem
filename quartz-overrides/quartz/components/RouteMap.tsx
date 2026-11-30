@@ -3,7 +3,7 @@ import style from "./styles/routeMap.scss"
 import { resolveRelative } from "../util/path"
 
 type MapStop = { page: string; label: string; lat: number; lon: number }
-type RouteMapData = { stops?: MapStop[]; verified?: string; source?: string }
+type RouteMapData = { stops?: MapStop[]; verified?: string | boolean; source?: string }
 
 const googleDirectionsUrl = (stops: MapStop[]) => {
   const params = new URLSearchParams({
@@ -20,6 +20,8 @@ const googleDirectionsUrl = (stops: MapStop[]) => {
 
 const RouteMap: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps) => {
   const map = fileData.frontmatter?.route_map as RouteMapData | undefined
+  if (map?.verified === false) return null
+
   const stops = map?.stops?.filter((stop) => stop.page && stop.label && Number.isFinite(stop.lat) && Number.isFinite(stop.lon))
   if (!stops || stops.length < 2) return null
 

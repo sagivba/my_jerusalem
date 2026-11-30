@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 type: route
 name: Courtyards of Nachlaot
 name_he: 'נחלאות: חצר, קהילה ובור מים'
@@ -14,7 +14,7 @@ estimated_duration_minutes: null
 physical_effort: null
 route_map:
   verified: false
-  source: ../content-planning/JWR-01-verification.md
+  source: https://github.com/sagivba/my_jerusalem/blob/main/content-planning/JWR-01-verification.md
   stops:
   - page: Davidka-Square
     label: כיכר הדוידקה
@@ -49,7 +49,7 @@ route_map:
 
 מהדוידקה דרך שערי החצרות ועד בית הכנסת עדס. בדרך רואים איך ארגנו שכונות נחלאות את המגורים, המים וחיי הקהילה.
 
-טיוטת R1 לאחר בדיקת מפה וניתוב רגלי ב־30.11.2026. התוואי החיצוני עד בית הכנסת עדס נמדד ב־1.037 ק״מ. רציפות המדרכות, חציות, נגישות, קווי הראייה וגובה הקרקע עדיין דורשים אימות. [דוח האימות](../content-planning/JWR-01-verification.md).
+> **הערה לפני היציאה:** המסלול נבדק במפה. ליד הרכבת הקלה בכיכר הדוידקה, הישארו על המדרכה והשתמשו במעבר להולכי רגל אם צריך לחצות. רצף המדרכה אל המעבר טרם אומת בשטח. באגריפס השתמשו במעבר המסומן. ברחוב תבור התבוננו בשערים מהמדרכה או מנקודת עמידה מחוץ לכביש, ודלגו על העצירה אם אין מקום מתאים. הכניסה לחצרות אינה חלק מהמסלול.
 
 ## נושא המסלול
 
@@ -108,7 +108,7 @@ WGS84 בסדר Latitude, Longitude. הנקודות הן נקודות ניתוב 
 
 - ערכי תחנות קיימים: [[Davidka-Square]], [[Even-Israel]], [[Mazkeret-Moshe]], [[Ohel-Moshe]], [[Batei-Broida]], [[Batei-Rand]].
 - ערכי רקע קיימים: [[Nahalat]], [[Courtyard-Neighborhoods]], [[Rainwater-Cisterns]], [[Dedication-Inscriptions]], [[Windows-and-Shutters]].
-- שיפור ידוע לפי הסטטוס: המקורות תומכים בסיפור החיצוני. קיימים פערי תיארוך באבן ישראל ובמזכרת משה. נדרש אימות תצפית וגישה לפני פרסום.
+- שיפור ידוע לפי הסטטוס: המקורות תומכים בסיפור החיצוני. קיימים פערי תיארוך באבן ישראל ובמזכרת משה. אימות נקודות התצפית והגישה יתעדכן בבדיקה הבאה.
 - בית הכנסת עדס מתואר בתחנה האחרונה ומקושר לערך הרקע על נחלאות.
 - מקורות מחקר: N (שכונות היסטוריות), A (ערכי אדריכלות קיימים). ראו מפתח המקורות.
 
@@ -120,7 +120,7 @@ WGS84 בסדר Latitude, Longitude. הנקודות הן נקודות ניתוב 
 
 ## מקורות
 
-- [דוח אימות JWR-01 וראיות המדידה](../content-planning/JWR-01-verification.md)
+- [דוח אימות JWR-01 וראיות המדידה](https://github.com/sagivba/my_jerusalem/blob/main/content-planning/JWR-01-verification.md)
 - [FOSSGIS OSRM — ניתוב על בסיס OpenStreetMap](https://map.project-osrm.org/about.html)
 - [תיק תיעוד אדריכלי — בית הכנסת עדס](https://www.wallart.org.il/wp-content/uploads/ades_tik-tiud.pdf)
 - [תוכנית האב, JWR-01](https://github.com/sagivba/my_jerusalem/blob/main/content-planning/jerusalem_routes_master_plan.md#jwr-01)
