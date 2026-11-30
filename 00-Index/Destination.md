@@ -188,6 +188,8 @@ tags: [index, destination]
 - [[Knesset|הכנסת]]
 - [[Supreme-Court-of-Israel|בית המשפט העליון]]
 - [[Jerusalem-Government-Quarter|קריית הממשלה, קריית בן־גוריון וקריית הלאום]]
+- [[Mount-Herzl|הר הרצל]]
+- [[Yad-Vashem|יד ושם]]
 
 ## מערב ירושלים
 
