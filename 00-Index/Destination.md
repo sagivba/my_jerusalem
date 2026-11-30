@@ -139,6 +139,9 @@ tags: [index, destination]
 - [[King-David-Hotel|מלון המלך דוד]]
 - [[Jerusalem-YMCA|ימק״א הבינלאומית]]
 - [[Government-House|ארמון הנציב]]
+- [[Rockefeller-Museum-Building|מוזיאון רוקפלר: המבנה ותולדות הקמתו]]
+- [[Ticho-House|בית טיכו]]
+- [[Old-Jerusalem-Railway-Station|תחנת הרכבת הישנה]]
 
 ## המושבות ורחביה
 
