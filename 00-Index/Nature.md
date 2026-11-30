@@ -34,6 +34,9 @@ tags: [index, nature]
 - [[Ramot-Forest|יער רמות]]
 - [[Mitzpe-Naftoach|מצפה נפתוח]]
 - [[Lifta|ליפתא ומעיין ליפתא]]
+- [[Refaim-Stream|נחל רפאים]]
+- [[Halilim-Stream|נחל חלילים]]
+- [[Ein-Lavan|עין לבן]]
 
 ## מקורות
 
