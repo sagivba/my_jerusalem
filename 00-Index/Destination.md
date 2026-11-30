@@ -101,6 +101,9 @@ tags: [index, destination]
 - [[Tombs-of-the-Kings|קברי המלכים]]
 - [[Absaloms-Pillar|יד אבשלום]]
 - [[Zechariahs-Tomb|קבר זכריה]]
+- [[Benei-Hezir-Tomb|קבר בני חזיר]]
+- [[Second-Temple-Drainage-and-Stepped-Street|תעלת הניקוז והרחוב המדורג]]
+- [[Gihon-Channel-II|תעלה II ותשתיות המים הקדומות]]
 
 ## הר הזיתים ונחל קדרון
 
