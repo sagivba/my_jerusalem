@@ -89,6 +89,9 @@ tags: [index, destination]
 - [[City-of-David|עיר דוד]]
 - [[Gihon-Spring|מעיין הגיחון]]
 - [[Siloam-Tunnel|נקבת השילוח]]
+- [[Siloam-Inscription|כתובת השילוח]]
+- [[Siloam-Pool|בריכת השילוח]]
+- [[Warren-Shaft|פיר וורן]]
 
 ## הר הזיתים ונחל קדרון
 
