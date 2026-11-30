@@ -179,6 +179,9 @@ tags: [index, destination]
 - [[Rockefeller-Archaeological-Museum|מוזיאון רוקפלר: האוספים והפריטים הארכאולוגיים]]
 - [[Bloomfield-Science-Museum|מוזיאון המדע ע״ש בלומפילד]]
 - [[Italian-Jewish-Art-Museum|מוזיאון יהדות איטליה ע״ש ש״א נכון]]
+- [[Museum-on-the-Seam|מוזיאון על התפר]]
+- [[Friends-of-Zion-Museum|מוזיאון ידידי ישראל]]
+- [[Beit-Avi-Chai|בית אבי חי]]
 
 ## מערב ירושלים
 
