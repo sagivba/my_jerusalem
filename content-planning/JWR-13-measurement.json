@@ -1,0 +1,99 @@
+{
+  "route_id": "JWR-13",
+  "measured_at": "2026-11-30T20:44:50.907202+00:00",
+  "request_sha256": "a042cc46cec6abe59ff0ec0a7d3ce8228e6b34fd145659880e0b9cb2fb8f2da9",
+  "distance_m": 1935.6,
+  "duration_s": 1549.3,
+  "difficulty": "D1",
+  "ascent_m": 39.855,
+  "descent_m": 55.554,
+  "dem_sha256": "29baca4a170117c090c2ab1f2a4ade53ed1dd085cdbbfaa005631049462221cf",
+  "stop_anchors": [
+    {
+      "label": "השער החדש",
+      "lat": 31.779305,
+      "lon": 35.226189,
+      "page": "New-Gate"
+    },
+    {
+      "label": "הרובע הנוצרי",
+      "lat": 31.778134,
+      "lon": 35.227746,
+      "page": "Christian-Quarter"
+    },
+    {
+      "label": "כנסיית הקבר",
+      "lat": 31.778286,
+      "lon": 35.229795,
+      "page": "Church-of-Holy-Sepulchre"
+    },
+    {
+      "label": "המוריסטן",
+      "lat": 31.777505,
+      "lon": 35.229897,
+      "page": "Muristan"
+    },
+    {
+      "label": "כנסיית הגואל",
+      "lat": 31.778015,
+      "lon": 35.230556,
+      "page": "Church-of-the-Redeemer"
+    },
+    {
+      "label": "שער יפו",
+      "lat": 31.776628,
+      "lon": 35.227544,
+      "page": "Jaffa-Gate"
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "JWR-13-L01",
+      "distance_m": 666.8,
+      "duration_s": 533.6,
+      "snap_m": [
+        0,
+        0
+      ]
+    },
+    {
+      "segment_id": "JWR-13-L02",
+      "distance_m": 611.8,
+      "duration_s": 489.6,
+      "snap_m": [
+        0,
+        0,
+        0,
+        0,
+        6.006377431
+      ]
+    },
+    {
+      "segment_id": "JWR-13-L03",
+      "distance_m": 153.1,
+      "duration_s": 122.5,
+      "snap_m": [
+        6.006377431,
+        0.8643070971
+      ]
+    },
+    {
+      "segment_id": "JWR-13-L04",
+      "distance_m": 100.7,
+      "duration_s": 80.7,
+      "snap_m": [
+        0.8643070971,
+        13.86553777
+      ]
+    },
+    {
+      "segment_id": "JWR-13-L05",
+      "distance_m": 403.2,
+      "duration_s": 322.9,
+      "snap_m": [
+        13.86553777,
+        0
+      ]
+    }
+  ]
+}
