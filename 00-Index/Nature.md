@@ -37,6 +37,9 @@ tags: [index, nature]
 - [[Refaim-Stream|נחל רפאים]]
 - [[Halilim-Stream|נחל חלילים]]
 - [[Ein-Lavan|עין לבן]]
+- [[Ein-Haniya|עין חניה]]
+- [[Railway-Park|פארק המסילה]]
+- [[Jerusalem-Metropolitan-Park|פארק ירושלים]]
 
 ## מקורות
 
