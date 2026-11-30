@@ -145,6 +145,9 @@ tags: [index, destination]
 - [[Jaffa-Jerusalem-Railway|מסילת הרכבת לירושלים]]
 - [[Old-Shaare-Zedek-Hospital|בית החולים שערי צדק הישן]]
 - [[Bikur-Holim-Hospital|בית החולים ביקור חולים]]
+- [[Italian-Hospital|בית החולים האיטלקי]]
+- [[St-Louis-French-Hospital|בית החולים הצרפתי סנט לואי]]
+- [[Old-Anglican-Hospital|בית החולים האנגליקני הישן]]
 
 ## המושבות ורחביה
 
