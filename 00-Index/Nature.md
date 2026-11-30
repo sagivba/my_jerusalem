@@ -40,6 +40,8 @@ tags: [index, nature]
 - [[Ein-Haniya|עין חניה]]
 - [[Railway-Park|פארק המסילה]]
 - [[Jerusalem-Metropolitan-Park|פארק ירושלים]]
+- [[Armon-Hanatziv-Promenade|טיילת ארמון הנציב]]
+- [[Mount-Scopus-Viewpoint|תצפית הר הצופים]]
 
 ## מקורות
 
