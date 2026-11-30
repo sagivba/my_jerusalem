@@ -134,6 +134,12 @@ tags: [index, destination]
 - [[Wall-Builders-Garden|גן בוני החומה]]
 - [[Bible-Hill|גבעת התנ״ך]]
 
+## מבני ציבור ותשתיות מהתקופה העות׳מאנית והמנדט
+
+- [[King-David-Hotel|מלון המלך דוד]]
+- [[Jerusalem-YMCA|ימק״א הבינלאומית]]
+- [[Government-House|ארמון הנציב]]
+
 ## המושבות ורחביה
 
 - [[German-Colony|המושבה הגרמנית]]
