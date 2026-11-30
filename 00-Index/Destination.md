@@ -40,6 +40,8 @@ tags: [index, destination]
 
 ## ממילא, שער יפו והעיר העתיקה
 
+- [[Old-City|העיר העתיקה]]
+
 - [[Mamilla-Avenue|שדרת ממילא]]
 - [[Mahane-Israel|מחנה ישראל]]
 - [[Teddy-Park|פארק טדי]]
@@ -49,6 +51,7 @@ tags: [index, destination]
 - [[Church-of-Holy-Sepulchre|כנסיית הקבר]]
 - [[Damascus-Gate|שער שכם]]
 - [[Jewish-Quarter|הרובע היהודי]]
+- [[Muslim-Quarter|הרובע המוסלמי]]
 - [[Western-Wall|הכותל המערבי]]
 - [[Dung-Gate|שער האשפות]]
 - [[Zion-Gate|שער ציון]]
