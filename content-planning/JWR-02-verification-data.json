@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-11-30",
+  "base_commit": "61ef141b5e1189c906a2139333667f2e5b062486",
+  "route_draft_blob": "4965a9b8cd00ec941c8cb46c9e068c9ddb93fc4c",
+  "route_id": "JWR-02",
+  "status": "PARTIAL",
+  "readiness": "R1",
+  "routing": null,
+  "elevation": null,
+  "control_attempts": [
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=35.210,31.778,35.226,31.787",
+      "result": "curl exit 6: Could not resolve host; HTTP 000; browser retrieval also unavailable"
+    },
+    {
+      "url": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/35.2150308,31.7846727;35.2162666,31.7839378?overview=false",
+      "purpose": "Connectivity test using existing JWR-01 control points, not JWR-02 measurement",
+      "result": "curl exit 6: Could not resolve host; HTTP 000; browser retrieval also unavailable"
+    }
+  ],
+  "stop_order_proposed": [
+    "Safra-Square",
+    "Central-Post-Office",
+    "Generali-Building",
+    "Zion-Square",
+    "Ben-Yehuda-Street",
+    "Davidka-Square",
+    "Mahane Yehuda (no existing page)"
+  ],
+  "note": "No measured route, coordinates or distances inferred; source-based order correction only."
+}
