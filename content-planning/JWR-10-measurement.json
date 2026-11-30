@@ -1,0 +1,101 @@
+{
+  "route_id": "JWR-10",
+  "measured_at": "2026-11-30T20:57:46.534094+00:00",
+  "source": "FOSSGIS OSRM routed-foot / OpenStreetMap contributors (ODbL)",
+  "measurement_requests": [
+    "https://routing.openstreetmap.de/routed-foot/route/v1/driving/35.2273426,31.7865;35.226152,31.781772;35.226383,31.781866;35.2280307,31.7813874;35.2283111,31.7813154;35.2301598,31.7818378;35.2359591,31.7836333;35.2337249,31.783022?steps=true&overview=full&geometries=geojson&annotations=nodes"
+  ],
+  "request_sha256": "ecfe88f0659915b96cbc43b83eb31f1a2a9a85d3038b288769635973d33b52c8",
+  "distance_m": 2261.4,
+  "duration_s": 1817.6,
+  "difficulty": "D2",
+  "ascent_m": 22.349,
+  "descent_m": 37.182,
+  "dem_sha256": "29baca4a170117c090c2ab1f2a4ade53ed1dd085cdbbfaa005631049462221cf",
+  "stop_anchors": [
+    {
+      "label": "מוזיאון על התפר",
+      "lat": 31.7865,
+      "lon": 35.227343,
+      "page": "Museum-on-the-Seam"
+    },
+    {
+      "label": "מוסררה",
+      "lat": 31.781772,
+      "lon": 35.226152,
+      "page": "Musrara"
+    },
+    {
+      "label": "סמטת הפנתרים השחורים",
+      "lat": 31.781828,
+      "lon": 35.226395
+    },
+    {
+      "label": "שער שכם",
+      "lat": 31.781838,
+      "lon": 35.23016,
+      "page": "Damascus-Gate"
+    },
+    {
+      "label": "מוזיאון רוקפלר",
+      "lat": 31.783633,
+      "lon": 35.235959,
+      "page": "Rockefeller-Museum-Building"
+    },
+    {
+      "label": "שער הפרחים",
+      "lat": 31.783024,
+      "lon": 35.233724,
+      "page": "Herods-Gate"
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "JWR-10-L01",
+      "distance_m": 795.2,
+      "duration_s": 644.0,
+      "snap_m": [
+        0,
+        0
+      ]
+    },
+    {
+      "segment_id": "JWR-10-L02",
+      "distance_m": 23.8,
+      "duration_s": 19.1,
+      "snap_m": [
+        0,
+        4.364176397
+      ]
+    },
+    {
+      "segment_id": "JWR-10-L03",
+      "distance_m": 570.7,
+      "duration_s": 457.0,
+      "snap_m": [
+        4.364176397,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_id": "JWR-10-L04",
+      "distance_m": 614.1,
+      "duration_s": 491.3,
+      "snap_m": [
+        0,
+        0
+      ]
+    },
+    {
+      "segment_id": "JWR-10-L05",
+      "distance_m": 257.6,
+      "duration_s": 206.2,
+      "snap_m": [
+        0,
+        0.2411483573
+      ]
+    }
+  ]
+}

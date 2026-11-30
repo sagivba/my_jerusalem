@@ -1,0 +1,55 @@
+{
+  "route_id": "JWR-32",
+  "measured_at": "2026-11-30",
+  "source": "OpenStreetMap paths 1199490463 and 1176447577",
+  "measurement_requests": [
+    "https://www.openstreetmap.org/way/1199490463",
+    "https://www.openstreetmap.org/way/1176447577"
+  ],
+  "request_sha256": "a84eb8300e631bf39d693d5e06e58cf99b18ff4c7aee3b967f9eb54627814cbc",
+  "distance_m": 1247.8,
+  "duration_s": 998.2,
+  "difficulty": "D2",
+  "ascent_m": 37.486,
+  "descent_m": 5.091,
+  "dem_sha256": "29baca4a170117c090c2ab1f2a4ade53ed1dd085cdbbfaa005631049462221cf",
+  "stop_anchors": [
+    {
+      "label": "ליד דרך הגישה לשער האגם",
+      "lat": 31.7672255,
+      "lon": 35.202337,
+      "page": "Jerusalem-Botanical-Gardens"
+    },
+    {
+      "label": "גבעת רם, כיכר דב אשבל",
+      "lat": 31.7743803,
+      "lon": 35.2005434
+    },
+    {
+      "label": "ליד מוזיאון המדע",
+      "lat": 31.7775725,
+      "lon": 35.2001661,
+      "page": "Bloomfield-Science-Museum"
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "JWR-32-L01",
+      "distance_m": 845.9,
+      "duration_s": 676.7,
+      "snap_m": [
+        0,
+        0
+      ]
+    },
+    {
+      "segment_id": "JWR-32-L02",
+      "distance_m": 401.9,
+      "duration_s": 321.5,
+      "snap_m": [
+        0,
+        0
+      ]
+    }
+  ]
+}
