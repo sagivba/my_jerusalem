@@ -1,0 +1,103 @@
+{
+  "route_id": "JWR-24",
+  "measured_at": "2026-11-30T21:00:01.499712+00:00",
+  "source": "FOSSGIS OSRM routed-foot / OpenStreetMap contributors (ODbL)",
+  "measurement_requests": [
+    "https://routing.openstreetmap.de/routed-foot/route/v1/driving/35.22369,31.78036;35.224394,31.7776895;35.2275435,31.7766282;35.228549,31.776728;35.2294171,31.7766166;35.2303791,31.7763951;35.229954,31.7754964;35.230542,31.7751976;35.2310071,31.7750984;35.23161,31.77526?steps=true&overview=full&geometries=geojson&annotations=nodes"
+  ],
+  "request_sha256": "6d1816aaa6f56ca4a9190a9409fcd6d1ee70e9644836b3113872cd340867b979",
+  "distance_m": 1517.1,
+  "duration_s": 1216.0,
+  "difficulty": "D1",
+  "ascent_m": 20.705,
+  "descent_m": 52.48,
+  "dem_sha256": "29baca4a170117c090c2ab1f2a4ade53ed1dd085cdbbfaa005631049462221cf",
+  "stop_anchors": [
+    {
+      "label": "כיכר ספרא",
+      "lat": 31.780352,
+      "lon": 35.22367,
+      "page": "Safra-Square"
+    },
+    {
+      "label": "ממילא",
+      "lat": 31.77769,
+      "lon": 35.224394,
+      "page": "Mamilla-Avenue"
+    },
+    {
+      "label": "שער יפו",
+      "lat": 31.776628,
+      "lon": 35.227544,
+      "page": "Jaffa-Gate"
+    },
+    {
+      "label": "השוק ברחוב דוד",
+      "lat": 31.776716,
+      "lon": 35.228548,
+      "page": "David-Street-Market"
+    },
+    {
+      "label": "הקארדו מרחוב היהודים",
+      "lat": 31.775098,
+      "lon": 35.231007,
+      "page": "Cardo"
+    },
+    {
+      "label": "כיכר החורבה (ניווט)",
+      "lat": 31.775263,
+      "lon": 35.231543
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "JWR-24-L01",
+      "distance_m": 512.5,
+      "duration_s": 412.1,
+      "snap_m": [
+        2.091858532,
+        0
+      ]
+    },
+    {
+      "segment_id": "JWR-24-L02",
+      "distance_m": 355.7,
+      "duration_s": 284.6,
+      "snap_m": [
+        0,
+        0
+      ]
+    },
+    {
+      "segment_id": "JWR-24-L03",
+      "distance_m": 101.9,
+      "duration_s": 81.6,
+      "snap_m": [
+        0,
+        1.333961899
+      ]
+    },
+    {
+      "segment_id": "JWR-24-L04",
+      "distance_m": 469.1,
+      "duration_s": 375.4,
+      "snap_m": [
+        1.333961899,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_id": "JWR-24-L05",
+      "distance_m": 77.9,
+      "duration_s": 62.3,
+      "snap_m": [
+        0,
+        6.355164028
+      ]
+    }
+  ]
+}
