@@ -176,6 +176,9 @@ tags: [index, destination]
 - [[Bible-Lands-Museum|מוזיאון ארצות המקרא]]
 - [[Museum-for-Islamic-Art|המוזיאון לאמנות האסלאם ע״ש ל״א מאיר]]
 - [[Jerusalem-Natural-History-Museum|מוזיאון הטבע וּוילה דקאן]]
+- [[Rockefeller-Archaeological-Museum|מוזיאון רוקפלר: האוספים והפריטים הארכאולוגיים]]
+- [[Bloomfield-Science-Museum|מוזיאון המדע ע״ש בלומפילד]]
+- [[Italian-Jewish-Art-Museum|מוזיאון יהדות איטליה ע״ש ש״א נכון]]
 
 ## מערב ירושלים
 
