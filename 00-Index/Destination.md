@@ -182,6 +182,9 @@ tags: [index, destination]
 - [[Museum-on-the-Seam|מוזיאון על התפר]]
 - [[Friends-of-Zion-Museum|מוזיאון ידידי ישראל]]
 - [[Beit-Avi-Chai|בית אבי חי]]
+- [[Jerusalem-Theatre|תיאטרון ירושלים]]
+- [[Jerusalem-Cinematheque|סינמטק ירושלים וארכיון הסרטים הישראלי]]
+- [[National-Library-of-Israel|הספרייה הלאומית]]
 
 ## מערב ירושלים
 
