@@ -1,28 +1,145 @@
 {
-  "baseline": "a33b31edf94aa11cf0da684f8cbb3666562a7b95",
-  "status": "PARTIAL",
-  "verification_date": "2026-12-01",
+  "baseline": "3fecd8d3d4d3732bed98210304b8662a41d2e3be",
   "scope": 187,
+  "totals": {
+    "PR56_INTEGRATED": 9,
+    "NOT_STARTED": 161,
+    "NOT_APPLICABLE": 16,
+    "EXISTING": 1
+  },
+  "status": "PARTIAL",
   "verified": [
     {
-      "entry_id": "Old-Shaare-Zedek-Hospital",
-      "path": "01-Destination/Old-Shaare-Zedek-Hospital.md",
-      "name_he": "שערי צדק הישן",
-      "source_url": "https://commons.wikimedia.org/wiki/File:116766_jerusalem_the_old_shaare_zedek_building_PikiWiki_Israel.jpg",
-      "creator": "israel zeller ישראל זלר",
+      "path": "01-Destination/Absaloms-Pillar.md",
+      "entry_id": "Absaloms-Pillar",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_4474_Yad_Avshalom.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/PikiWiki_Israel_4474_Yad_Avshalom.jpg",
+      "creator": "אלה פאוסט",
       "license": "CC BY 2.5",
-      "license_url": "https://creativecommons.org/licenses/by/2.5/",
-      "credit_markdown": "צילום: Zeller Zalmanson Pikiwiki Israel (ישראל זלר) · [מקור](https://commons.wikimedia.org/wiki/File:116766_jerusalem_the_old_shaare_zedek_building_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)",
-      "alt_he": "משקוף אבן מעוטר במגן דוד עגול בתוך מבנה שערי צדק הישן",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/116766_jerusalem_the_old_shaare_zedek_building_PikiWiki_Israel.jpg",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt_he": "יד אבשלום בעמק קדרון",
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "status": "PR56_INTEGRATED",
+      "implementation_allowed": true,
       "checked_on": "2026-12-01",
-      "visual_match": "PASS_SOURCE_AND_VISIBLE_DETAIL",
-      "direct_image_availability": "PASS_DIRECT_RENDER; numeric HTTP code not exposed",
-      "status": "PARTIAL",
-      "implementation_allowed": false,
-      "selection_reason": "פרט אדריכלי פנימי; לא תחליף לצילום חזית לצורך ניווט. מקור מציין כתובת יפו 161; התמונה נפתחה ישירות והמשקוף זוהה.",
-      "implementation": "הוסף תמונה חיצונית עם הקרדיט לפי מדיניות המאגר; ללא קובץ בינארי. שמור תמונה קיימת מאומתת. רק אם implementation_allowed=true; אין להטמיע מועמדת.",
-      "reason": "Direct image retrieved and viewed, source and photograph license confirmed; rights for the interior decorative work and public accessibility were not independently confirmed. Not implemented."
+      "evidence": "Commons imageinfo metadata, HTTP 200 image/jpeg, Pillow decode and visual inspection; exterior or historic architectural subject.",
+      "selection_reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
+      "bytes": 850845
+    },
+    {
+      "path": "01-Destination/Batei-Broida.md",
+      "entry_id": "Batei-Broida",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Batei_Broida.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Batei_Broida.jpg",
+      "creator": "Netanel_h",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_he": "שער אבן מקושת במתחם בתי ברוידא",
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "status": "PR56_INTEGRATED",
+      "implementation_allowed": true,
+      "checked_on": "2026-12-01",
+      "evidence": "Commons imageinfo metadata, HTTP 200 image/jpeg, Pillow decode and visual inspection; exterior or historic architectural subject.",
+      "selection_reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
+      "bytes": 802382
+    },
+    {
+      "path": "01-Destination/Batei-Rand.md",
+      "entry_id": "Batei-Rand",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D7%A9%D7%9B%D7%95%D7%A0%D7%AA_%D7%91%D7%AA%D7%99_%D7%A8%D7%90%D7%A0%D7%93.JPG",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%9B%D7%95%D7%A0%D7%AA_%D7%91%D7%AA%D7%99_%D7%A8%D7%90%D7%A0%D7%93.JPG",
+      "creator": "Wisey6",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_he": "חצר בתי ראנד ושורת מבני האבן",
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "status": "PR56_INTEGRATED",
+      "implementation_allowed": true,
+      "checked_on": "2026-12-01",
+      "evidence": "Commons imageinfo metadata, HTTP 200 image/jpeg, Pillow decode and visual inspection; exterior or historic architectural subject.",
+      "selection_reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
+      "bytes": 927518
+    },
+    {
+      "path": "01-Destination/Beit-Mahanayim.md",
+      "entry_id": "Beit-Mahanayim",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13131_Mahanaim_House_in_Jerusalem.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/PikiWiki_Israel_13131_Mahanaim_House_in_Jerusalem.jpg",
+      "creator": "צילום:דר אבישי טייכר",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt_he": "חזית בית מחניים ופתח המבנה",
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "status": "PR56_INTEGRATED",
+      "implementation_allowed": true,
+      "checked_on": "2026-12-01",
+      "evidence": "Commons imageinfo metadata, HTTP 200 image/jpeg, Pillow decode and visual inspection; exterior or historic architectural subject.",
+      "selection_reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
+      "bytes": 692302
+    },
+    {
+      "path": "01-Destination/Cotton-Market.md",
+      "entry_id": "Cotton-Market",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem-Cotton-Market-855.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Jerusalem-Cotton-Market-855.jpg",
+      "creator": "Bukvoed",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_he": "שוק הכותנה בירושלים, דוכנים לאורך מעבר מקורה בקשתות",
+      "dimensions": [
+        5472,
+        3648
+      ],
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "status": "PR56_INTEGRATED",
+      "implementation_allowed": true,
+      "checked_on": "2026-12-01",
+      "evidence": "Commons imageinfo metadata, HTTP 200 image/jpeg, Pillow decode and visual inspection; exterior or historic architectural subject.",
+      "selection_reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
+      "bytes": 2819314
+    },
+    {
+      "path": "01-Destination/Lemel-School.md",
+      "entry_id": "Lemel-School",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13157_Lemel_School_in_Jerusalem.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/PikiWiki_Israel_13157_Lemel_School_in_Jerusalem.jpg",
+      "creator": "צילום:ד\"ר אבישי טייכר",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt_he": "חזית בית הספר למל המעוטרת במגן דוד",
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "status": "PR56_INTEGRATED",
+      "implementation_allowed": true,
+      "checked_on": "2026-12-01",
+      "evidence": "Commons imageinfo metadata, HTTP 200 image/jpeg, Pillow decode and visual inspection; exterior or historic architectural subject.",
+      "selection_reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
+      "bytes": 693868
     },
     {
       "entry_id": "Generali-Building",
@@ -38,15 +155,88 @@
       "checked_on": "2026-12-01",
       "visual_match": "PASS_DIRECT_IMAGE",
       "direct_image_availability": "HTTP 200 image/jpeg; Pillow decode verified",
-      "status": "IMPLEMENTED",
+      "status": "EXISTING",
       "implementation_allowed": true,
-      "selection_reason": "תצלום זיהוי חזית ופסל; המטא-דאטה וקרדיט הוחזרו, התמונה נצפתה בתוצאת תמונה אך פתיחה ישירה נכשלה.",
+      "selection_reason": "תמונת חזית קיימת מ־PR #53 נשמרה; הקובץ הישיר נפתח ופוענח מחדש.",
       "implementation": "הוסף תמונה חיצונית עם הקרדיט לפי מדיניות המאגר; ללא קובץ בינארי. שמור תמונה קיימת מאומתת. רק אם implementation_allowed=true; אין להטמיע מועמדת.",
       "image_type": "חזית",
-      "rights_in_depicted_work": "Architecture and permanent outdoor sculpture; Wikimedia Commons freedom of panorama Israel, section 23"
+      "rights_in_depicted_work": "Architecture and permanent outdoor sculpture; Wikimedia Commons freedom of panorama Israel, section 23",
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "dimensions": [
+        3264,
+        2448
+      ],
+      "bytes": 934337
+    },
+    {
+      "path": "01-Destination/Italian-Hospital.md",
+      "entry_id": "Italian-Hospital",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Italian_Hospital_in_Jerusalem_-_Ministry_of_Education_Lev_Ram_Building%2C_Jerusalem%2C_Israel_03.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/The_Italian_Hospital_in_Jerusalem_-_Ministry_of_Education_Lev_Ram_Building%2C_Jerusalem%2C_Israel_03.jpg",
+      "creator": "Hoshvilim",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_he": "חזית בית החולים האיטלקי ומגדל האבן הגבוה",
+      "dimensions": [
+        2816,
+        1880
+      ],
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "status": "PR56_INTEGRATED",
+      "implementation_allowed": true,
+      "checked_on": "2026-12-01",
+      "evidence": "Commons imageinfo metadata, HTTP 200 image/jpeg, Pillow decode and visual inspection; exterior or historic architectural subject.",
+      "selection_reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
+      "bytes": 974518
+    },
+    {
+      "path": "01-Destination/Old-Shaare-Zedek-Hospital.md",
+      "entry_id": "Old-Shaare-Zedek-Hospital",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shaare_Tzedek_-_Bet_Reshut_Hashidur_-_Jerusalem.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Shaare_Tzedek_-_Bet_Reshut_Hashidur_-_Jerusalem.jpg",
+      "creator": "Rimonah Traub",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_he": "חזית בית החולים שערי צדק הישן מאחורי גדר ושער",
+      "dimensions": [
+        4000,
+        3000
+      ],
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "status": "PR56_INTEGRATED",
+      "implementation_allowed": true,
+      "checked_on": "2026-12-01",
+      "evidence": "Commons imageinfo metadata, HTTP 200 image/jpeg, Pillow decode and visual inspection; exterior or historic architectural subject.",
+      "selection_reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
+      "bytes": 2888646
+    },
+    {
+      "path": "01-Destination/Sergei-Courtyard.md",
+      "entry_id": "Sergei-Courtyard",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13203_Sergei_Courtyard_in_Jerusalem.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/PikiWiki_Israel_13203_Sergei_Courtyard_in_Jerusalem.jpg",
+      "creator": "ד״ר אבישי טייכר",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "alt_he": "חזית חצר סרגיי ומגדל האבן העגול בפינת המבנה",
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "status": "PR56_INTEGRATED",
+      "implementation_allowed": true,
+      "checked_on": "2026-12-01",
+      "evidence": "Commons source and attribution in supplied research; original GET 200 image/jpeg, decoded and viewed. 2011 image depicts temporary work fence.",
+      "selection_reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
+      "bytes": 698677
     }
   ],
-  "unverified_candidates": [
+  "legacy_unverified_candidates": [
     {
       "entry_id": "Generali-Building",
       "path": "01-Destination/Generali-Building.md",
@@ -103,8 +293,1745 @@
       "implementation_allowed": false,
       "selection_reason": "דף המקור המאונדקס מציין חצר סרגיי ומיקום הצילום, יוצר ורישיון. לא אומת אם התמונה מציגה את הפתח או המגדל; alt טרם נכתב.",
       "implementation": "הוסף תמונה חיצונית עם הקרדיט לפי מדיניות המאגר; ללא קובץ בינארי. שמור תמונה קיימת מאומתת. רק אם implementation_allowed=true; אין להטמיע מועמדת."
+    },
+    {
+      "entry_id": "Old-Shaare-Zedek-Hospital",
+      "path": "01-Destination/Old-Shaare-Zedek-Hospital.md",
+      "name_he": "שערי צדק הישן",
+      "source_url": "https://commons.wikimedia.org/wiki/File:116766_jerusalem_the_old_shaare_zedek_building_PikiWiki_Israel.jpg",
+      "creator": "israel zeller ישראל זלר",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "credit_markdown": "צילום: Zeller Zalmanson Pikiwiki Israel (ישראל זלר) · [מקור](https://commons.wikimedia.org/wiki/File:116766_jerusalem_the_old_shaare_zedek_building_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)",
+      "alt_he": "משקוף אבן מעוטר במגן דוד עגול בתוך מבנה שערי צדק הישן",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/116766_jerusalem_the_old_shaare_zedek_building_PikiWiki_Israel.jpg",
+      "checked_on": "2026-12-01",
+      "visual_match": "PASS_SOURCE_AND_VISIBLE_DETAIL",
+      "direct_image_availability": "PASS_DIRECT_RENDER; numeric HTTP code not exposed",
+      "status": "PARTIAL",
+      "implementation_allowed": false,
+      "selection_reason": "פרט אדריכלי פנימי; לא תחליף לצילום חזית לצורך ניווט. מקור מציין כתובת יפו 161; התמונה נפתחה ישירות והמשקוף זוהה.",
+      "implementation": "הוסף תמונה חיצונית עם הקרדיט לפי מדיניות המאגר; ללא קובץ בינארי. שמור תמונה קיימת מאומתת. רק אם implementation_allowed=true; אין להטמיע מועמדת.",
+      "reason": "Direct image retrieved and viewed, source and photograph license confirmed; rights for the interior decorative work and public accessibility were not independently confirmed. Not implemented."
     }
   ],
-  "notes": "Generali implemented and registered. Shaare Zedek candidate and remaining candidates require further verification. Coverage is partial.",
-  "current_baseline": "df1342a"
+  "coverage": [
+    {
+      "path": "01-Destination/Absaloms-Pillar.md",
+      "name_he": "יד אבשלום",
+      "name": "Absalom's Pillar",
+      "status": "PR56_INTEGRATED",
+      "reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
+      "searches": [
+        "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_4474_Yad_Avshalom.jpg"
+      ],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Batei-Broida.md",
+      "name_he": "בתי ברוידא",
+      "name": "Batei-Broida",
+      "status": "PR56_INTEGRATED",
+      "reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
+      "searches": [
+        "https://commons.wikimedia.org/wiki/File:Batei_Broida.jpg"
+      ],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Batei-Rand.md",
+      "name_he": "בתי ראנד",
+      "name": "Batei-Rand",
+      "status": "PR56_INTEGRATED",
+      "reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
+      "searches": [
+        "https://commons.wikimedia.org/wiki/File:%D7%A9%D7%9B%D7%95%D7%A0%D7%AA_%D7%91%D7%AA%D7%99_%D7%A8%D7%90%D7%A0%D7%93.JPG"
+      ],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Beit-David.md",
+      "name_he": "בית דוד",
+      "name": "Beit-David",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Beit-Mahanayim.md",
+      "name_he": "בית מחניים",
+      "name": "Beit Mahanayim",
+      "status": "PR56_INTEGRATED",
+      "reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
+      "searches": [
+        "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13131_Mahanaim_House_in_Jerusalem.jpg"
+      ],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Benei-Hezir-Tomb.md",
+      "name_he": "קבר בני חזיר",
+      "name": "Benei Hezir Tomb",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Cotton-Market.md",
+      "name_he": "שוק הכותנה",
+      "name": "Cotton Market",
+      "status": "PR56_INTEGRATED",
+      "reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
+      "searches": [
+        "https://commons.wikimedia.org/wiki/File:Jerusalem-Cotton-Market-855.jpg"
+      ],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Davidka-Square.md",
+      "name_he": "כיכר הדוידקה",
+      "name": "Davidka-Square",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Gihon-Spring.md",
+      "name_he": "מעיין הגיחון",
+      "name": "Gihon Spring",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Golden-Gate.md",
+      "name_he": "שער הרחמים",
+      "name": "Gate of Mercy",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Goldsmiths-Market.md",
+      "name_he": "שוק הצורפים",
+      "name": "Goldsmiths Market",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Jaffa-Gate.md",
+      "name_he": "שער יפו",
+      "name": "Jaffa-Gate",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Jerusalem-First-Power-Station.md",
+      "name_he": "תחנת הכוח הראשונה בירושלים",
+      "name": "Jerusalem First Power Station",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Khan-al-Sultan.md",
+      "name_he": "חאן א־סולטאן",
+      "name": "Khan al-Sultan",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Lemel-School.md",
+      "name_he": "בית הספר למל",
+      "name": "Lemel School",
+      "status": "PR56_INTEGRATED",
+      "reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
+      "searches": [
+        "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13157_Lemel_School_in_Jerusalem.jpg"
+      ],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Mahane-Israel.md",
+      "name_he": "מחנה ישראל",
+      "name": "Mahane-Israel",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Mazkeret-Moshe.md",
+      "name_he": "מזכרת משה",
+      "name": "Mazkeret-Moshe",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Ohel-Moshe.md",
+      "name_he": "אוהל משה",
+      "name": "Ohel-Moshe",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Old-Anglican-Hospital.md",
+      "name_he": "בית החולים האנגליקני הישן",
+      "name": "Old Anglican Hospital",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Palace-Hotel.md",
+      "name_he": "מלון פאלאס",
+      "name": "Palace Hotel",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Saint-James-Cathedral.md",
+      "name_he": "קתדרלת שני הקדושים יעקב",
+      "name": "Saint James Cathedral",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Saint-Peter-in-Gallicantu.md",
+      "name_he": "כנסיית פטרוס אין גליקנטו",
+      "name": "Saint Peter in Gallicantu",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Ticho-House.md",
+      "name_he": "בית טיכו",
+      "name": "Ticho House",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Tiferet-Israel-Synagogue.md",
+      "name_he": "בית הכנסת תפארת ישראל",
+      "name": "Tiferet Israel Synagogue",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Wall-Builders-Garden.md",
+      "name_he": "גן בוני החומה",
+      "name": "Wall-Builders-Garden",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Warren-Shaft.md",
+      "name_he": "פיר וורן",
+      "name": "Warren Shaft",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Zechariahs-Tomb.md",
+      "name_he": "קבר זכריה",
+      "name": "Zechariah's Tomb",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Zedekiah-Cave.md",
+      "name_he": "מערת צדקיהו",
+      "name": "Zedekiah Cave",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Al-Aqsa-Mosque.md",
+      "name_he": "מסגד אל־אקצא (אל־ג׳אמע אל־קיבלי)",
+      "name": "Al-Aqsa Mosque / Al-Qibli Mosque",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Alliance-School.md",
+      "name_he": "בית הספר אליאנס",
+      "name": "Alliance School",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Ancient-Jerusalem-Aqueducts.md",
+      "name_he": "אמות המים הקדומות לירושלים",
+      "name": "Ancient Jerusalem Aqueducts",
+      "status": "NOT_APPLICABLE",
+      "reason": "ערך נושא המתאר שיטה, רשת או טיפוס אדריכלי, ללא נקודת זיהוי יחידה. לא בוצע חיפוש צילום זיהוי.",
+      "searches": [
+        "https://github.com/sagivba/my_jerusalem/blob/3fecd8d3d4d3732bed98210304b8662a41d2e3be/01-Destination/Ancient-Jerusalem-Aqueducts.md"
+      ],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Ancient-Jerusalem-Fortifications.md",
+      "name_he": "מערכות הביצורים של ירושלים הקדומה",
+      "name": "Ancient Jerusalem Fortifications",
+      "status": "NOT_APPLICABLE",
+      "reason": "ערך נושא/טכניקה, לא נקודת זיהוי יחידה",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Armenian-Quarter.md",
+      "name_he": "הרובע הארמני",
+      "name": "Armenian Quarter",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Armon-Hanatziv-Promenade.md",
+      "name_he": "טיילת ארמון הנציב",
+      "name": "Armon Hanatziv Promenade",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Augusta-Victoria.md",
+      "name_he": "מתחם אוגוסטה ויקטוריה",
+      "name": "Augusta Victoria Compound",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Beit-Avi-Chai.md",
+      "name_he": "בית אבי חי",
+      "name": "Beit Avi Chai",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Beit-Shmuel.md",
+      "name_he": "בית שמואל",
+      "name": "Beit Shmuel",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Ben-Yehuda-Street.md",
+      "name_he": "מדרחוב בן יהודה",
+      "name": "Ben-Yehuda-Street",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Bethphage.md",
+      "name_he": "בית פאגי",
+      "name": "Bethphage",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Bible-Hill.md",
+      "name_he": "גבעת התנ״ך",
+      "name": "Bible-Hill",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Bible-Lands-Museum.md",
+      "name_he": "מוזיאון ארצות המקרא",
+      "name": "Bible Lands Museum",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Bikur-Holim-Hospital.md",
+      "name_he": "בית החולים ביקור חולים",
+      "name": "Bikur Holim Hospital",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Bloomfield-Science-Museum.md",
+      "name_he": "מוזיאון המדע ע״ש בלומפילד",
+      "name": "Bloomfield Science Museum",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Bukharan-Quarter.md",
+      "name_he": "שכונת הבוכרים",
+      "name": "Bukharan Quarter",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Burnt-House.md",
+      "name_he": "הבית השרוף (בית קתרוס)",
+      "name": "Burnt House",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Butchers-Market.md",
+      "name_he": "שוק הקצבים",
+      "name": "Butchers Market",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Cardo.md",
+      "name_he": "הקארדו",
+      "name": "Cardo of Jerusalem",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Central-Post-Office.md",
+      "name_he": "בניין הדואר המרכזי",
+      "name": "Central-Post-Office",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Chapel-of-the-Ascension.md",
+      "name_he": "קפלת העלייה לשמים",
+      "name": "Chapel of the Ascension",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Christian-Quarter.md",
+      "name_he": "הרובע הנוצרי",
+      "name": "Christian Quarter",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Church-of-All-Nations.md",
+      "name_he": "כנסיית כל העמים",
+      "name": "Church of All Nations",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Church-of-Holy-Sepulchre.md",
+      "name_he": "כנסיית הקבר",
+      "name": "Church-of-Holy-Sepulchre",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Church-of-Mary-Magdalene.md",
+      "name_he": "כנסיית מריה מגדלנה",
+      "name": "Church of Mary Magdalene",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Church-of-the-Redeemer.md",
+      "name_he": "כנסיית הגואל",
+      "name": "Church of the Redeemer",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/City-of-David.md",
+      "name_he": "עיר דוד",
+      "name": "City of David",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Courtyard-Neighborhoods.md",
+      "name_he": "שכונות החצר",
+      "name": null,
+      "status": "NOT_APPLICABLE",
+      "reason": "ערך נושא/טכניקה, לא נקודת זיהוי יחידה",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Damascus-Gate.md",
+      "name_he": "שער שכם",
+      "name": "Damascus-Gate",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/David-Street-Market.md",
+      "name_he": "השוק ברחוב דוד",
+      "name": "David-Street-Market",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/David-Tomb.md",
+      "name_he": "קבר דוד",
+      "name": "David-Tomb",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Davidson-Center-Archaeological-Park.md",
+      "name_he": "מרכז דוידסון והגן הארכאולוגי",
+      "name": "Davidson Center and Archaeological Park",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Dedication-Inscriptions.md",
+      "name_he": "כתובות הקדשה",
+      "name": null,
+      "status": "NOT_APPLICABLE",
+      "reason": "ערך נושא המתאר שיטה, רשת או טיפוס אדריכלי, ללא נקודת זיהוי יחידה. לא בוצע חיפוש צילום זיהוי.",
+      "searches": [
+        "https://github.com/sagivba/my_jerusalem/blob/3fecd8d3d4d3732bed98210304b8662a41d2e3be/01-Destination/Dedication-Inscriptions.md"
+      ],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Dome-of-the-Rock.md",
+      "name_he": "כיפת הסלע",
+      "name": "Dome of the Rock",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Domes-and-Flat-Roofs.md",
+      "name_he": "כיפות וגגות שטוחים",
+      "name": null,
+      "status": "NOT_APPLICABLE",
+      "reason": "ערך נושא/טכניקה, לא נקודת זיהוי יחידה",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Dominus-Flevit.md",
+      "name_he": "כנסיית דומינוס פלוויט",
+      "name": "Dominus Flevit",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Dormition-Abbey.md",
+      "name_he": "כנסיית הדורמיציון",
+      "name": "Dormition-Abbey",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Dung-Gate.md",
+      "name_he": "שער האשפות",
+      "name": "Dung-Gate",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Ein-Haniya.md",
+      "name_he": "עין חניה",
+      "name": "Ein Haniya",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Ein-Karem.md",
+      "name_he": "עין כרם",
+      "name": "Ein Karem",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Ein-Lavan.md",
+      "name_he": "עין לבן",
+      "name": "Ein Lavan",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Even-Israel.md",
+      "name_he": "אבן ישראל",
+      "name": "Even-Israel",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Four-Sephardic-Synagogues.md",
+      "name_he": "ארבעת בתי הכנסת הספרדיים",
+      "name": "Four Sephardic Synagogues",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Friends-of-Zion-Museum.md",
+      "name_he": "מוזיאון ידידי ישראל",
+      "name": "Friends of Zion Museum",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Garden-of-Gethsemane.md",
+      "name_he": "גת שמנים",
+      "name": "Garden of Gethsemane",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Gazelle-Valley.md",
+      "name_he": "עמק הצבאים",
+      "name": "Gazelle Valley",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Generali-Building.md",
+      "name_he": "בניין ג׳נרלי והאריה המכונף",
+      "name": "Generali-Building",
+      "status": "EXISTING",
+      "reason": "תמונת חזית קיימת מ־PR #53 נשמרה; הקובץ הישיר נפתח ופוענח מחדש.",
+      "searches": [
+        "https://commons.wikimedia.org/wiki/File:%D7%91%D7%A0%D7%99%D7%9F_%D7%92%27%D7%A0%D7%A8%D7%9C%D7%99_%D7%9E%D7%94%D7%A6%D7%93.jpg"
+      ],
+      "previous_photo": true
+    },
+    {
+      "path": "01-Destination/German-Colony.md",
+      "name_he": "המושבה הגרמנית",
+      "name": "German Colony",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Gihon-Channel-II.md",
+      "name_he": "תעלה II ותשתיות המים הקדומות",
+      "name": "Gihon Channel II",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Government-House.md",
+      "name_he": "ארמון הנציב",
+      "name": "Government House",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Greek-Colony.md",
+      "name_he": "המושבה היוונית",
+      "name": "Greek Colony",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Hebrew-University-Mount-Scopus.md",
+      "name_he": "הר הצופים והקמפוס ההיסטורי",
+      "name": "Hebrew University Mount Scopus",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Herodian-Quarter.md",
+      "name_he": "הרובע ההרודיאני (בתי הכוהנים)",
+      "name": "Herodian Quarter",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Herods-Gate.md",
+      "name_he": "שער הפרחים",
+      "name": "Herod's Gate",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Hinnom-Suspension-Bridge.md",
+      "name_he": "הגשר התלוי בגיא בן הינום",
+      "name": "Hinnom-Suspension-Bridge",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Hinnom-Valley-Farm.md",
+      "name_he": "החווה בגיא בן הינום",
+      "name": "Hinnom-Valley-Farm",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Hinnom-Valley.md",
+      "name_he": "גיא בן הינום",
+      "name": "Hinnom-Valley",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Historic-Bezalel.md",
+      "name_he": "בית הספר בצלאל ההיסטורי",
+      "name": "Historic Bezalel School",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Hurva-Synagogue.md",
+      "name_he": "בית הכנסת החורבה",
+      "name": "Hurva Synagogue",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Israel-Museum.md",
+      "name_he": "מוזיאון ישראל",
+      "name": "Israel Museum",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Italian-Hospital.md",
+      "name_he": "בית החולים האיטלקי",
+      "name": "Italian Hospital",
+      "status": "PR56_INTEGRATED",
+      "reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
+      "searches": [
+        "https://commons.wikimedia.org/wiki/File:The_Italian_Hospital_in_Jerusalem_-_Ministry_of_Education_Lev_Ram_Building%2C_Jerusalem%2C_Israel_03.jpg"
+      ],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Italian-Jewish-Art-Museum.md",
+      "name_he": "מוזיאון יהדות איטליה ע״ש ש״א נכון",
+      "name": "Italian Jewish Art Museum",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Jaffa-Jerusalem-Railway.md",
+      "name_he": "מסילת הרכבת לירושלים",
+      "name": "Jaffa–Jerusalem Railway",
+      "status": "NOT_APPLICABLE",
+      "reason": "ערך נושא המתאר שיטה, רשת או טיפוס אדריכלי, ללא נקודת זיהוי יחידה. לא בוצע חיפוש צילום זיהוי.",
+      "searches": [
+        "https://github.com/sagivba/my_jerusalem/blob/3fecd8d3d4d3732bed98210304b8662a41d2e3be/01-Destination/Jaffa-Jerusalem-Railway.md"
+      ],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Jaffa-Street.md",
+      "name_he": "רחוב יפו",
+      "name": "Jaffa-Street",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Jerusalem-Bird-Observatory.md",
+      "name_he": "התחנה לחקר ציפורי ירושלים",
+      "name": "Jerusalem Bird Observatory",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Jerusalem-Botanical-Gardens.md",
+      "name_he": "הגן הבוטני האוניברסיטאי בגבעת רם",
+      "name": "Jerusalem Botanical Gardens",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Jerusalem-Cinematheque.md",
+      "name_he": "סינמטק ירושלים וארכיון הסרטים הישראלי",
+      "name": "Jerusalem Cinematheque and Israel Film Archive",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Jerusalem-Forest.md",
+      "name_he": "יער ירושלים",
+      "name": "Jerusalem Forest",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Jerusalem-Government-Quarter.md",
+      "name_he": "קריית הממשלה, קריית בן־גוריון וקריית הלאום",
+      "name": "Jerusalem Government Quarter",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Jerusalem-Metropolitan-Park.md",
+      "name_he": "פארק ירושלים",
+      "name": "Jerusalem Metropolitan Park",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Jerusalem-Natural-History-Museum.md",
+      "name_he": "מוזיאון הטבע וּוילה דקאן",
+      "name": "Jerusalem Natural History Museum",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Jerusalem-Stone.md",
+      "name_he": "האבן הירושלמית",
+      "name": null,
+      "status": "NOT_APPLICABLE",
+      "reason": "ערך נושא/טכניקה, לא נקודת זיהוי יחידה",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Jerusalem-Theatre.md",
+      "name_he": "תיאטרון ירושלים",
+      "name": "Jerusalem Theatre",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Jerusalem-YMCA.md",
+      "name_he": "ימק״א הבינלאומית",
+      "name": "Jerusalem International YMCA",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Jewish-Quarter.md",
+      "name_he": "הרובע היהודי",
+      "name": "Jewish-Quarter",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Katamon.md",
+      "name_he": "קטמון",
+      "name": "Katamon",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/King-David-Hotel.md",
+      "name_he": "מלון המלך דוד",
+      "name": "King David Hotel",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Knesset.md",
+      "name_he": "הכנסת",
+      "name": "Knesset",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Lifta.md",
+      "name_he": "ליפתא ומעיין ליפתא",
+      "name": "Lifta and Lifta Spring",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Lions-Gate.md",
+      "name_he": "שער האריות",
+      "name": "Lions Gate",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Mamilla-Avenue.md",
+      "name_he": "שדרת ממילא",
+      "name": "Mamilla-Avenue",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Mamluk-Architecture.md",
+      "name_he": "מדרסות ומבני ציבור ממלוכיים",
+      "name": "Mamluk Architecture",
+      "status": "NOT_APPLICABLE",
+      "reason": "ערך נושא/טכניקה, לא נקודת זיהוי יחידה",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Mea-Shearim.md",
+      "name_he": "מאה שערים",
+      "name": "Mea-Shearim",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Mekor-Baruch.md",
+      "name_he": "מקור ברוך",
+      "name": "Mekor Baruch",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Mishkenot-Shaananim.md",
+      "name_he": "משכנות שאננים",
+      "name": "Mishkenot-Shaananim",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Mitzpe-Naftoach.md",
+      "name_he": "מצפה נפתוח",
+      "name": "Mitzpe Naftoach",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Monastery-of-the-Cross.md",
+      "name_he": "מנזר המצלבה",
+      "name": "Monastery of the Cross",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Montefiore-Windmill.md",
+      "name_he": "טחנת הרוח של מונטיפיורי",
+      "name": "Montefiore-Windmill",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Mount-Herzl.md",
+      "name_he": "הר הרצל",
+      "name": "Mount Herzl",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Mount-Scopus-Botanical-Garden.md",
+      "name_he": "הגן הבוטני בהר הצופים",
+      "name": "Mount Scopus Botanical Garden",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Mount-Scopus-Viewpoint.md",
+      "name_he": "תצפית הר הצופים",
+      "name": "Mount Scopus Viewpoint",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Mount-of-Olives-Jewish-Cemetery.md",
+      "name_he": "בית הקברות היהודי בהר הזיתים",
+      "name": "Mount of Olives Jewish Cemetery",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Mount-of-Olives.md",
+      "name_he": "הר הזיתים",
+      "name": "Mount of Olives",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Mughrabi-Quarter.md",
+      "name_he": "שכונת המוגרבים",
+      "name": "Mughrabi Quarter",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Muristan.md",
+      "name_he": "המוריסטן",
+      "name": "Muristan",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Museum-for-Islamic-Art.md",
+      "name_he": "המוזיאון לאמנות האסלאם ע״ש ל״א מאיר",
+      "name": "Museum for Islamic Art",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Museum-on-the-Seam.md",
+      "name_he": "מוזיאון על התפר",
+      "name": "Museum on the Seam",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Muslim-Quarter.md",
+      "name_he": "הרובע המוסלמי",
+      "name": "Muslim Quarter",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Musrara.md",
+      "name_he": "מוסררה",
+      "name": "Musrara",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Nahalat-Shiva.md",
+      "name_he": "נחלת שבעה",
+      "name": "Nahalat-Shiva",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Nahalat.md",
+      "name_he": "נחלאות",
+      "name": "Nahalat",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/National-Library-of-Israel.md",
+      "name_he": "הספרייה הלאומית",
+      "name": "National Library of Israel",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/New-Gate.md",
+      "name_he": "השער החדש",
+      "name": "New-Gate",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Notre-Dame-Jerusalem.md",
+      "name_he": "נוטרדאם דה ז׳רוזלם",
+      "name": "Notre-Dame-Jerusalem",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Old-City.md",
+      "name_he": "העיר העתיקה",
+      "name": "Old City of Jerusalem",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Old-Jerusalem-Railway-Station.md",
+      "name_he": "תחנת הרכבת הישנה",
+      "name": "Old Jerusalem Railway Station",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Old-Shaare-Zedek-Hospital.md",
+      "name_he": "בית החולים שערי צדק הישן",
+      "name": "Old Shaare Zedek Hospital",
+      "status": "PR56_INTEGRATED",
+      "reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
+      "searches": [
+        "https://commons.wikimedia.org/wiki/File:Shaare_Tzedek_-_Bet_Reshut_Hashidur_-_Jerusalem.jpg"
+      ],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Ottoman-City-Walls.md",
+      "name_he": "חומות ירושלים העות׳מאניות",
+      "name": "Ottoman City Walls",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Pater-Noster-Church.md",
+      "name_he": "כנסיית פטר נוסטר",
+      "name": "Pater Noster Church",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Railway-Park.md",
+      "name_he": "פארק המסילה",
+      "name": "Railway Park",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Rainwater-Cisterns.md",
+      "name_he": "בורות מים",
+      "name": null,
+      "status": "NOT_APPLICABLE",
+      "reason": "ערך נושא המתאר שיטה, רשת או טיפוס אדריכלי, ללא נקודת זיהוי יחידה. לא בוצע חיפוש צילום זיהוי.",
+      "searches": [
+        "https://github.com/sagivba/my_jerusalem/blob/3fecd8d3d4d3732bed98210304b8662a41d2e3be/01-Destination/Rainwater-Cisterns.md"
+      ],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Ramot-Forest.md",
+      "name_he": "יער רמות",
+      "name": "Ramot Forest",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Ramparts-Walk.md",
+      "name_he": "טיילת החומות",
+      "name": "Ramparts Walk",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Refaim-Stream.md",
+      "name_he": "נחל רפאים",
+      "name": "Refaim Stream",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Rehavia.md",
+      "name_he": "רחביה",
+      "name": "Rehavia",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Rockefeller-Archaeological-Museum.md",
+      "name_he": "מוזיאון רוקפלר: האוספים והפריטים הארכאולוגיים",
+      "name": "Rockefeller Museum Collections",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Rockefeller-Museum-Building.md",
+      "name_he": "מוזיאון רוקפלר: המבנה ותולדות הקמתו",
+      "name": "Rockefeller Museum Building",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Room-of-Last-Supper.md",
+      "name_he": "חדר הסעודה האחרונה",
+      "name": "Room-of-Last-Supper",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Russian-Compound.md",
+      "name_he": "מגרש הרוסים",
+      "name": "Russian-Compound",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Safra-Square.md",
+      "name_he": "כיכר ספרא",
+      "name": "Safra-Square",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Saint-Anne-Church.md",
+      "name_he": "כנסיית סנט אנה ובריכות בית חסדא",
+      "name": "Saint Anne Church and Pools of Bethesda",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Second-Temple-Drainage-and-Stepped-Street.md",
+      "name_he": "תעלת הניקוז והרחוב המדורג",
+      "name": "Second Temple Drainage and Stepped Street",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Second-Temple-Jerusalem-Model.md",
+      "name_he": "דגם ירושלים בימי הבית השני",
+      "name": "Second Temple Jerusalem Model",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Sergei-Courtyard.md",
+      "name_he": "חצר סרגיי",
+      "name": "Sergei-Courtyard",
+      "status": "PR56_INTEGRATED",
+      "reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
+      "searches": [
+        "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13203_Sergei_Courtyard_in_Jerusalem.jpg"
+      ],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Shaarei-Hesed.md",
+      "name_he": "שערי חסד",
+      "name": "Shaarei Hesed",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Shrine-of-the-Book.md",
+      "name_he": "היכל הספר",
+      "name": "Shrine of the Book",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Siloam-Inscription.md",
+      "name_he": "כתובת השילוח",
+      "name": "Siloam Inscription",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Siloam-Pool.md",
+      "name_he": "בריכת השילוח",
+      "name": "Pool of Siloam",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Siloam-Tunnel.md",
+      "name_he": "נקבת השילוח",
+      "name": "Siloam Tunnel",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Solomons-Pools.md",
+      "name_he": "בריכות שלמה ומערכת אספקת המים האזורית",
+      "name": "Solomon's Pools",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Spice-Market.md",
+      "name_he": "שוק הבשמים",
+      "name": "Spice Market",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/St-Louis-French-Hospital.md",
+      "name_he": "בית החולים הצרפתי סנט לואי",
+      "name": "Saint Louis French Hospital",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Stone-Arches.md",
+      "name_he": "קשתות אבן",
+      "name": null,
+      "status": "NOT_APPLICABLE",
+      "reason": "ערך נושא/טכניקה, לא נקודת זיהוי יחידה",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Stone-Vaults.md",
+      "name_he": "קמרונות",
+      "name": null,
+      "status": "NOT_APPLICABLE",
+      "reason": "ערך נושא/טכניקה, לא נקודת זיהוי יחידה",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Sultans-Pool.md",
+      "name_he": "בריכת הסולטן",
+      "name": "Sultans-Pool",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Supreme-Court-of-Israel.md",
+      "name_he": "בית המשפט העליון",
+      "name": "Supreme Court of Israel",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Talbiya.md",
+      "name_he": "טלביה",
+      "name": "Talbiya",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Teddy-Park.md",
+      "name_he": "פארק טדי",
+      "name": "Teddy-Park",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Temple-Mount.md",
+      "name_he": "הר הבית / אל־חרם א־שריף",
+      "name": "Temple Mount / Haram al-Sharif",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Terra-Sancta-College.md",
+      "name_he": "בניין טרה סנטה",
+      "name": "Terra Sancta College",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Tile-Roofs.md",
+      "name_he": "גגות רעפים",
+      "name": null,
+      "status": "NOT_APPLICABLE",
+      "reason": "ערך נושא המתאר שיטה, רשת או טיפוס אדריכלי, ללא נקודת זיהוי יחידה. לא בוצע חיפוש צילום זיהוי.",
+      "searches": [
+        "https://github.com/sagivba/my_jerusalem/blob/3fecd8d3d4d3732bed98210304b8662a41d2e3be/01-Destination/Tile-Roofs.md"
+      ],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Tomb-of-the-Virgin-Mary.md",
+      "name_he": "כנסיית קבר מרים",
+      "name": "Tomb of the Virgin Mary",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Tombs-of-the-Kings.md",
+      "name_he": "קברי המלכים",
+      "name": "Tombs of the Kings",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Tower-of-David.md",
+      "name_he": "מגדל דוד",
+      "name": "Tower-of-David",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Traditional-House-Physics.md",
+      "name_he": "הפיזיקה של בית ירושלמי ישן",
+      "name": null,
+      "status": "NOT_APPLICABLE",
+      "reason": "ערך נושא/טכניקה, לא נקודת זיהוי יחידה",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Traditional-Stone-Dressing.md",
+      "name_he": "סיתות אבן מסורתי",
+      "name": null,
+      "status": "NOT_APPLICABLE",
+      "reason": "ערך נושא/טכניקה, לא נקודת זיהוי יחידה",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Traditional-Stone-Walls.md",
+      "name_he": "קירות אבן מסורתיים",
+      "name": null,
+      "status": "NOT_APPLICABLE",
+      "reason": "ערך נושא המתאר שיטה, רשת או טיפוס אדריכלי, ללא נקודת זיהוי יחידה. לא בוצע חיפוש צילום זיהוי.",
+      "searches": [
+        "https://github.com/sagivba/my_jerusalem/blob/3fecd8d3d4d3732bed98210304b8662a41d2e3be/01-Destination/Traditional-Stone-Walls.md"
+      ],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Underground-Prisoners-Museum.md",
+      "name_he": "מוזיאון אסירי המחתרות",
+      "name": "Underground-Prisoners-Museum",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Valley-of-the-Cross.md",
+      "name_he": "עמק המצלבה",
+      "name": "Valley of the Cross",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Via-Dolorosa.md",
+      "name_he": "ויה דולורוזה",
+      "name": "Via Dolorosa",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Western-Wall-Tunnels.md",
+      "name_he": "מנהרות הכותל",
+      "name": "Western Wall Tunnels",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Western-Wall.md",
+      "name_he": "הכותל המערבי",
+      "name": "Western-Wall",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Windows-and-Shutters.md",
+      "name_he": "חלונות ותריסים",
+      "name": null,
+      "status": "NOT_APPLICABLE",
+      "reason": "ערך נושא המתאר שיטה, רשת או טיפוס אדריכלי, ללא נקודת זיהוי יחידה. לא בוצע חיפוש צילום זיהוי.",
+      "searches": [
+        "https://github.com/sagivba/my_jerusalem/blob/3fecd8d3d4d3732bed98210304b8662a41d2e3be/01-Destination/Windows-and-Shutters.md"
+      ],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Yad-Vashem.md",
+      "name_he": "יד ושם",
+      "name": "Yad Vashem",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Yemin-Moshe.md",
+      "name_he": "ימין משה",
+      "name": "Yemin-Moshe",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Zikhron-Moshe.md",
+      "name_he": "זיכרון משה",
+      "name": "Zikhron Moshe",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Zion-Gate.md",
+      "name_he": "שער ציון",
+      "name": "Zion-Gate",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "01-Destination/Zion-Square.md",
+      "name_he": "כיכר ציון",
+      "name": "Zion-Square",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    },
+    {
+      "path": "02-Day-Trips/Halilim-Stream.md",
+      "name_he": "נחל חלילים",
+      "name": "Halilim Stream",
+      "status": "NOT_STARTED",
+      "reason": "טרם נקלט תיעוד החיפוש.",
+      "searches": [],
+      "previous_photo": false
+    }
+  ]
 }

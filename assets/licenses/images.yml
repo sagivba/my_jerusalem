@@ -578,3 +578,93 @@ images:
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [3264, 2448]
+  - page: "01-Destination/Absaloms-Pillar.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/8/8f/PikiWiki_Israel_4474_Yad_Avshalom.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_4474_Yad_Avshalom.jpg"
+    creator: "אלה פאוסט"
+    license: "CC BY 2.5"
+    license_url: "https://creativecommons.org/licenses/by/2.5"
+    verification_date: "2026-12-01"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [2048, 1536]
+  - page: "01-Destination/Batei-Broida.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/2/2d/Batei_Broida.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Batei_Broida.jpg"
+    creator: "Netanel_h"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    verification_date: "2026-12-01"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [1600, 1200]
+  - page: "01-Destination/Batei-Rand.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%9B%D7%95%D7%A0%D7%AA_%D7%91%D7%AA%D7%99_%D7%A8%D7%90%D7%A0%D7%93.JPG"
+    source_url: "https://commons.wikimedia.org/wiki/File:%D7%A9%D7%9B%D7%95%D7%A0%D7%AA_%D7%91%D7%AA%D7%99_%D7%A8%D7%90%D7%A0%D7%93.JPG"
+    creator: "Wisey6"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    verification_date: "2026-12-01"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [2048, 1536]
+  - page: "01-Destination/Beit-Mahanayim.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/4/4a/PikiWiki_Israel_13131_Mahanaim_House_in_Jerusalem.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13131_Mahanaim_House_in_Jerusalem.jpg"
+    creator: "צילום:דר אבישי טייכר"
+    license: "CC BY 2.5"
+    license_url: "https://creativecommons.org/licenses/by/2.5"
+    verification_date: "2026-12-01"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [2048, 1536]
+  - page: "01-Destination/Cotton-Market.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/1/16/Jerusalem-Cotton-Market-855.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Jerusalem-Cotton-Market-855.jpg"
+    creator: "Bukvoed"
+    license: "CC BY 4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0"
+    verification_date: "2026-12-01"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [5472, 3648]
+  - page: "01-Destination/Lemel-School.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/a/a4/PikiWiki_Israel_13157_Lemel_School_in_Jerusalem.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13157_Lemel_School_in_Jerusalem.jpg"
+    creator: "צילום:ד\"ר אבישי טייכר"
+    license: "CC BY 2.5"
+    license_url: "https://creativecommons.org/licenses/by/2.5"
+    verification_date: "2026-12-01"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [2048, 1536]
+  - page: "01-Destination/Italian-Hospital.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/6/61/The_Italian_Hospital_in_Jerusalem_-_Ministry_of_Education_Lev_Ram_Building%2C_Jerusalem%2C_Israel_03.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:The_Italian_Hospital_in_Jerusalem_-_Ministry_of_Education_Lev_Ram_Building%2C_Jerusalem%2C_Israel_03.jpg"
+    creator: "Hoshvilim"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    verification_date: "2026-12-01"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [2816, 1880]
+  - page: "01-Destination/Old-Shaare-Zedek-Hospital.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Shaare_Tzedek_-_Bet_Reshut_Hashidur_-_Jerusalem.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Shaare_Tzedek_-_Bet_Reshut_Hashidur_-_Jerusalem.jpg"
+    creator: "Rimonah Traub"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    verification_date: "2026-12-01"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [4000, 3000]
+  - page: "01-Destination/Sergei-Courtyard.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/e/e2/PikiWiki_Israel_13203_Sergei_Courtyard_in_Jerusalem.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13203_Sergei_Courtyard_in_Jerusalem.jpg"
+    creator: "ד״ר אבישי טייכר"
+    license: "CC BY 2.5"
+    license_url: "https://creativecommons.org/licenses/by/2.5/"
+    verification_date: "2026-12-01"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [2048, 1536]
