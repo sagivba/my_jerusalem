@@ -378,12 +378,47 @@ index 1f4c009..050d9ac 100644
        ...getByField("tags"),
      ])
 diff --git a/quartz/util/jsx.tsx b/quartz/util/jsx.tsx
-index b525423..fb0a47b 100644
+index b525423..2c3b464 100644
 --- a/quartz/util/jsx.tsx
 +++ b/quartz/util/jsx.tsx
-@@ -6,7 +6,7 @@ import { type FilePath } from "./path"
+@@ -1,12 +1,42 @@
+ import { Components, Jsx, toJsxRuntime } from "hast-util-to-jsx-runtime"
+ import { Node, Root } from "hast"
++import { isValidElement } from "preact"
+ import { Fragment, jsx, jsxs } from "preact/jsx-runtime"
+ import { trace } from "./trace"
+ import { type FilePath } from "./path"
 
++const routeProfilePath = /^(?:\.{1,2}\/)*assets\/route-profiles\/[^/?#]+\.svg$/
++
  const customComponents: Components = {
++  p: ({ children, ...props }) => {
++    if (
++      !isValidElement(children) ||
++      children.type !== "img" ||
++      !("src" in children.props) ||
++      typeof children.props.src !== "string" ||
++      !routeProfilePath.test(children.props.src)
++    ) {
++      return <p {...props}>{children}</p>
++    }
++
++    return (
++      <div class="atlas-elevation-profile">
++        <p {...props}>{children}</p>
++        <details>
++          <summary>
++            <span class="atlas-profile-expand">הגדלת פרופיל הגובה</span>
++            <span class="atlas-profile-collapse">חזרה לתצוגה מוקטנת</span>
++          </summary>
++          <div class="atlas-profile-scroll" role="region" tabIndex={0}
++            aria-label="פרופיל הגובה בגלילה אופקית" dir="ltr">
++            <img {...children.props} src={children.props.src} />
++          </div>
++        </details>
++      </div>
++    )
++  },
    table: (props) => (
 -    <div class="table-container">
 +    <div class="table-container" tabIndex={0} role="region" aria-label="טבלת נתונים">
