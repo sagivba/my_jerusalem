@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 שבע כיפות הבצל המוזהבות מעל [[Garden-of-Gethsemane|גת שמנים]] שייכות לכנסייה רוסית אורתודוקסית. הן נראות היטב גם מרחוק ומוסיפות לקו הרקיע צורה שאפשר לזהות עוד לפני שרואים את המדרגות והחזית. בירושלים של סוף המאה ה־19 שימשה האדריכלות הזאת גם ביטוי לנוכחות רוסית ולזיכרון משפחת הקיסר.
 
+![כיפות הזהב של כנסיית מריה מגדלנה בין עצי הר הזיתים](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/St_Mary_Magdalene_Church_from_Mount_of_Olives_viewpoint.jpg/960px-St_Mary_Magdalene_Church_from_Mount_of_Olives_viewpoint.jpg)
+
+*צילום: Daniel Case · [מקור](https://commons.wikimedia.org/wiki/File:St_Mary_Magdalene_Church_from_Mount_of_Olives_viewpoint.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
 ## כנסייה מנציחה וקבוצה שהשתקעה בה
 
 הכנסייה הוקמה בימי אלכסנדר השלישי לזכר אמו, הקיסרית מריה אלכסנדרובנה, ונחנכה ב־1888. הקדושה שעל שמה הכנסייה היא מריה מגדלנה, תלמידה של ישוע ועדה לצליבה ולתחייה במסורת הנוצרית. הזיהוי שלה עם דמויות נשיות אחרות התפתח בחלק מן המסורות והשפיע על האופן שבו תוארה באמנות.

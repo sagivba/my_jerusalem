@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 מוזיאון ישראל נפרש על הגבעה בגבעת רם כקבוצה של בניינים, מעברים וחצרות. מאז פתיחתו ב־1965 הוא מרכז אוספים מתקופות ומתרבויות שונות. הסידור על הגבעה מאפשר לראות בביקור אחד עולם של כלי אבן וממצאים קדומים, חפצי פולחן ואמנות מודרנית, ולבחור איפה להתעכב.
 
+![מדרגות הכניסה למוזיאון ישראל, לצד מבנה האבן](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Entrance_to_the_Israel_Museum_IMG_6036.JPG/960px-Entrance_to_the_Israel_Museum_IMG_6036.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20110129125353)
+
+*צילום: deror_avi · [מקור](https://commons.wikimedia.org/wiki/File:Entrance_to_the_Israel_Museum_IMG_6036.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
 ## איך בונים מוזיאון ממספר עולמות
 
 הקמת המוזיאון מזוהה עם טדי קולק ועם השאיפה להציג בירושלים אוספים אנציקלופדיים. אל מנספלד ודורה גד תכננו את המכלול המקורי. במקום מבנה יחיד קיבלו האגפים יחידות שנפרשו על המדרון. המעברים ביניהן קושרים בין תחומי מחקר ותצוגה, והפרשי הגובה הם חלק מצורת הביקור.
