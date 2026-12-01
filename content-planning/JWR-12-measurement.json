@@ -1,0 +1,99 @@
+{
+  "route_id": "JWR-12",
+  "reviewed_at": "2026-12-01",
+  "distance_m": 1140.4,
+  "duration_s": 912.6,
+  "difficulty": "D1",
+  "ascent_m": 11.424,
+  "descent_m": 50.711,
+  "dem_sha256": "29baca4a170117c090c2ab1f2a4ade53ed1dd085cdbbfaa005631049462221cf",
+  "archive_request": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/35.2296377,31.7728568;35.2310071,31.7750984;35.23155,31.77463;35.23134,31.77533;35.232339,31.775369;35.232083,31.77525;35.2331727,31.7766544;35.2332259,31.7766631;35.2336026,31.7762116?steps=true&overview=full&geometries=geojson&annotations=nodes",
+  "stop_anchors": [
+    {
+      "page": "Zion-Gate",
+      "label": "שער ציון",
+      "lat": 31.772857,
+      "lon": 35.229638
+    },
+    {
+      "page": "Cardo",
+      "label": "הקארדו",
+      "lat": 31.775098,
+      "lon": 35.231007
+    },
+    {
+      "page": "Four-Sephardic-Synagogues",
+      "label": "ארבעת בתי הכנסת הספרדיים",
+      "lat": 31.774528,
+      "lon": 35.231395
+    },
+    {
+      "page": "Hurva-Synagogue",
+      "label": "בית הכנסת החורבה",
+      "lat": 31.775464,
+      "lon": 35.231353
+    },
+    {
+      "page": "Tiferet-Israel-Synagogue",
+      "label": "תפארת ישראל",
+      "lat": 31.775372,
+      "lon": 35.232427
+    },
+    {
+      "page": null,
+      "label": "הרובע ההרודיאני",
+      "lat": 31.77523,
+      "lon": 35.232098
+    },
+    {
+      "page": "Western-Wall",
+      "label": "הכותל המערבי",
+      "lat": 31.776134,
+      "lon": 35.233822,
+      "via": [
+        {
+          "lat": 31.775687,
+          "lon": 35.233996
+        },
+        {
+          "lat": 31.775767,
+          "lon": 35.233979
+        }
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "JWR-12-L01",
+      "distance_m": 365.9,
+      "duration_s": 292.8
+    },
+    {
+      "segment_id": "JWR-12-L02",
+      "distance_m": 93.6,
+      "duration_s": 75.0
+    },
+    {
+      "segment_id": "JWR-12-L03",
+      "distance_m": 162.0,
+      "duration_s": 129.6
+    },
+    {
+      "segment_id": "JWR-12-L04",
+      "distance_m": 134.4,
+      "duration_s": 107.7
+    },
+    {
+      "segment_id": "JWR-12-L05",
+      "distance_m": 42.6,
+      "duration_s": 34.0
+    },
+    {
+      "segment_id": "JWR-12-L06",
+      "distance_m": 341.9,
+      "duration_s": 273.5
+    }
+  ],
+  "last_segment_osrm_request": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/35.232098,31.77523;35.233996,31.7756871;35.2339794,31.7757673;35.2338221,31.7761337?steps=true&overview=full&geometries=geojson&annotations=nodes",
+  "last_segment_manual_way": "https://www.openstreetmap.org/way/394161634"
+}

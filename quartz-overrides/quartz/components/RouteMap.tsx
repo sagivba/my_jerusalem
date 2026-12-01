@@ -4,7 +4,8 @@ import { resolveRelative } from "../util/path"
 // @ts-expect-error Quartz loads inline client scripts as strings.
 import script from "./scripts/routeMap.inline"
 
-type MapStop = { page?: string; label: string; lat: number; lon: number }
+type MapPoint = { lat: number; lon: number }
+type MapStop = MapPoint & { page?: string; label: string; via?: MapPoint[] }
 type RouteMapData = {
   stops?: MapStop[]
   path?: [number, number][]
@@ -13,7 +14,7 @@ type RouteMapData = {
   source?: string
 }
 
-const googleDirectionsUrl = (stops: MapStop[]) => {
+const googleDirectionsUrl = (stops: MapPoint[]) => {
   const params = new URLSearchParams({
     api: "1",
     origin: `${stops[0].lat},${stops[0].lon}`,
@@ -41,9 +42,10 @@ const RouteMap: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps)
     return slug && fileData.slug ? resolveRelative(fileData.slug, slug) : undefined
   }
 
-  const segments: MapStop[][] = []
-  for (let start = 0; start < stops.length - 1; start += 4) {
-    segments.push(stops.slice(start, Math.min(start + 5, stops.length)))
+  const navigationPoints = [stops[0], ...stops.slice(1).flatMap((stop) => [...(stop.via ?? []), stop])]
+  const segments: MapPoint[][] = []
+  for (let start = 0; start < navigationPoints.length - 1; start += 4) {
+    segments.push(navigationPoints.slice(start, start + 5))
   }
 
   return (
