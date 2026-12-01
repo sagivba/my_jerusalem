@@ -85,3 +85,15 @@
          {crumbs.map((crumb, index) => (
            <div class="breadcrumb-element">
              <a href={crumb.path}>{crumb.displayName}</a>
+
+--- a/quartz/components/Graph.tsx
++++ b/quartz/components/Graph.tsx
+@@ -68,7 +68,7 @@
+         <h3>{i18n(cfg.locale).components.graph.title}</h3>
+         <div class="graph-outer">
+           <div class="graph-container" data-cfg={JSON.stringify(localGraph)}></div>
+-          <button class="global-graph-icon" aria-label="Global Graph">
++          <button class="global-graph-icon" aria-label="פתח גרף אתר">
+             <svg
+               version="1.1"
+               xmlns="http://www.w3.org/2000/svg"
