@@ -1,9 +1,11 @@
-const mobileNavigationQuery = window.matchMedia("(max-width: 800px)")
+const mobileNavigationQuery = window.matchMedia("(max-width: 900px)")
 
 document.addEventListener("nav", () => {
   const navigation = document.querySelector(".primary-navigation")
   const toggle = navigation?.querySelector<HTMLButtonElement>(".primary-navigation-toggle")
   if (!navigation || !toggle) return
+
+  navigation.classList.add("is-enhanced")
 
   const close = () => {
     toggle.setAttribute("aria-expanded", "false")
@@ -20,7 +22,7 @@ document.addEventListener("nav", () => {
     if (mobileNavigationQuery.matches && (event.target as Element).closest("a")) close()
   }
   const closeOnEscape = (event: Event) => {
-    if (mobileNavigationQuery.matches && (event as KeyboardEvent).key === "Escape") {
+    if (navigation.classList.contains("is-open") && (event as KeyboardEvent).key === "Escape") {
       close()
       toggle.focus()
     }
