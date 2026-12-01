@@ -11,6 +11,10 @@ tags: [nature, plants, jerusalem]
 
 [[Plants|צמחייה]] · [[Nature|טבע בירושלים]]
 
+![צילום של אלון מצוי](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Quercus_calliprinos.jpg/960px-Quercus_calliprinos.jpg)
+
+*צילום: Davidbena · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quercus_calliprinos.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 אלון מצוי אינו חייב להיראות כמו עץ בודד ורחב צמרת. בחורש סבוך הוא עשוי להיות שיח מעוצה, ולכן קל לעבור לידו בלי לזהות את מה שמרכיב חלק ניכר מהנוף הים־תיכוני. כדאי ללמוד את העלה ואת הבלוט ולא להסתפק בגובה.
 
 **שם מדעי:** *Quercus calliprinos* לפי קק״ל; השם משמש כאן לפי המגדיר הישראלי.  

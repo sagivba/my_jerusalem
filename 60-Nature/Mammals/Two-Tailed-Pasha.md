@@ -11,6 +11,10 @@ tags: [nature, mammals, jerusalem]
 
 [[Mammals|יונקים ובעלי חיים נוספים]] · [[Nature|טבע בירושלים]]
 
+![צילום של קיסרית הקטלב](https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Charaxes_jasius_741812953.jpg/960px-Charaxes_jasius_741812953.jpg)
+
+*צילום: João Valença · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Charaxes_jasius_741812953.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 נימפית הקטלב קשורה לעץ הקטלב, וכדי להבין את חייה כדאי לחשוב גם על השלב שבו הייתה זחל. גינה מלאה בפרחים יכולה לספק מזון לפרפרים בוגרים, אבל לזחלים דרושים צמחים פונדקאים שעליהם הם יכולים להתפתח. לכן גם לעצים ולרצף החורש יש חשיבות בחיי הפרפר.
 
 **שם מדעי:** *Charaxes jasius*  

@@ -11,6 +11,10 @@ tags: [nature, reptiles, jerusalem]
 
 [[Reptiles|זוחלים]] · [[Nature|טבע בירושלים]]
 
+![צילום של זעמן מטבעות](https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Hemorrhois_nummifer.JPG/960px-Hemorrhois_nummifer.JPG)
+
+*צילום: Musa geçit · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hemorrhois_nummifer.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
 זעמן מטבעות קיבל את שמו מדגם כתמים המזכיר מטבעות. זהו מקרה שבו שם מועיל לזיכרון אך עלול להיות מטעה כבסיס לבטיחות: יש נחשים אחרים בעלי דגמים כהים, ובתנאי ראייה חלקיים אין דרך אמינה למטייל לקבוע מין.
 
 **שם מדעי:** *Hemorrhois nummifer*  

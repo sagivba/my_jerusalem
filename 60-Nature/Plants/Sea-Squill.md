@@ -11,6 +11,10 @@ tags: [nature, plants, jerusalem]
 
 [[Plants|צמחייה]] · [[Nature|טבע בירושלים]]
 
+![צילום של חצב מצוי](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Drimia_aphylla_kz02.jpg/960px-Drimia_aphylla_kz02.jpg)
+
+*צילום: Krzysztof Ziarnek, Kenraiz · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Drimia_aphylla_kz02.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 בסוף הקיץ, כשהאדמה עדיין יבשה, החצב כבר מעלה עמוד פריחה גבוה. העלים הגדולים שלו יופיעו בעונה אחרת. ההסבר לקצב הזה נמצא מתחת לאדמה, בבצל שמאפשר לצמח לעבור בין עונות השנה.
 
 **שם מדעי:** *Drimia aphylla*, לפי קק״ל ומאגר Kew.  

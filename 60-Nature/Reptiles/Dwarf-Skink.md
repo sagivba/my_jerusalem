@@ -11,6 +11,10 @@ tags: [nature, reptiles, jerusalem]
 
 [[Reptiles|זוחלים]] · [[Nature|טבע בירושלים]]
 
+![צילום של חומט גמד](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Ablepharus_Rueppellii_(young).JPG/960px-Ablepharus_Rueppellii_(young).JPG)
+
+*צילום: HLron · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ablepharus_Rueppellii_(young).JPG) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 לחומט הגמד לא דרוש עץ גדול או מצוק מרשים. גם קרקע בשולי הצמחייה עשויה לספק לו מקום מתאים לחיים. קל מאוד שלא להבחין בלטאה קטנה כזאת, אבל העובדה שלא ראינו אותה אינה אומרת שהיא נדירה.
 
 **שם מדעי:** *Ablepharus rueppellii*  

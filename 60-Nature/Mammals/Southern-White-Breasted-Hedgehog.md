@@ -11,6 +11,10 @@ tags: [nature, mammals, jerusalem]
 
 [[Mammals|יונקים ובעלי חיים נוספים]] · [[Nature|טבע בירושלים]]
 
+![צילום של קיפוד מצוי](https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Erinaceus_concolor_202662874.jpg/960px-Erinaceus_concolor_202662874.jpg)
+
+*צילום: Jan Ebr · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Erinaceus_concolor_202662874.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
 קיפוד שנמצא בשעת ערב ליד גינה אינו בהכרח חיה הזקוקה להצלה. זהו חלק ממחזור הפעילות הרגיל של יונק קטן המחפש מזון. גינה בטוחה לקיפוד היא גינה שבה אפשר לעבור בין אזורי מסתור בלי להיתקל בכלבים, ברשתות או ברכב.
 
 **שם מדעי:** *Erinaceus concolor*  

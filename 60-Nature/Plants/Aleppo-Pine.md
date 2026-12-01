@@ -11,6 +11,10 @@ tags: [nature, plants, jerusalem]
 
 [[Plants|צמחייה]] · [[Nature|טבע בירושלים]]
 
+![צילום של אורן ירושלים](https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Pinus_halepensis_kz01.jpg/960px-Pinus_halepensis_kz01.jpg)
+
+*צילום: Krzysztof Ziarnek, Kenraiz · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pinus_halepensis_kz01.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 אורן ירושלים הוא גם עץ וגם פרק בתולדות הייעור. השם העברי מפתה לחשוב שכל אורן בעיר הוא שריד לחורש קדום, אך חלק מן החורשות העירוניות ניטעו במכוון. זהו הבדל חשוב בין טבע המתפתח מעצמו לבין נוף שנוצר בהיסטוריה האנושית.
 
 **שם מדעי:** *Pinus halepensis*  

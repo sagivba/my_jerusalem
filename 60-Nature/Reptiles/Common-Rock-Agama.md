@@ -11,6 +11,10 @@ tags: [nature, reptiles, jerusalem]
 
 [[Reptiles|זוחלים]] · [[Nature|טבע בירושלים]]
 
+![צילום של חרדון מצוי](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Laudakia_vulgaris.jpg/960px-Laudakia_vulgaris.jpg)
+
+*צילום: peterwchen · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Laudakia_vulgaris.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
 חרדון היושב על אבן ומרים את ראשו נראה כמעט כמו חלק מן החומה שהתעורר לחיים. הוא דוגמה טובה לקשר בין סביבה בנויה לסלע טבעי. האבן יכולה לספק חום, נקודת תצפית ומסתור, והחרדון יכול לעבור בין משטחים חשופים ומוצלים.
 
 **שם מדעי:** *Laudakia vulgaris* לפי The Reptile Database; בפרסומים קודמים נכלל תחת *Laudakia stellio*.  

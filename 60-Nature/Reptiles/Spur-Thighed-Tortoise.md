@@ -11,6 +11,10 @@ tags: [nature, reptiles, jerusalem]
 
 [[Reptiles|זוחלים]] · [[Nature|טבע בירושלים]]
 
+![צילום של צב יבשה מצוי](https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Testudo_graeca.jpg/960px-Testudo_graeca.jpg)
+
+*צילום: Guy Haimovitch · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Testudo_graeca.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
 צב שמתקדם לאט אינו חיה שאיבדה את דרכה. אחת הטעויות הנפוצות במפגש עם צב היא לחשוב שנדרש להציל אותו על ידי העברתו למקום אחר. ב[[Gazelle-Valley|עמק הצבאים]] יש להבחין גם בין צבי בר לבין צבים שהגיעו לפרויקט טיפול לאחר החזקה לא ראויה.
 
 **שם מדעי:** *Testudo graeca*  

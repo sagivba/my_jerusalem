@@ -11,6 +11,10 @@ tags: [nature, reptiles, jerusalem]
 
 [[Reptiles|זוחלים]] · [[Nature|טבע בירושלים]]
 
+![צילום של לטאה זריזה](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Ophisops_elegans_CBTha004.JPG/960px-Ophisops_elegans_CBTha004.JPG)
+
+*צילום: Donkey shot · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ophisops_elegans_CBTha004.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
 לא כל לטאה ירושלמית עומדת על קיר ונוחה לצילום. הלטאה הזריזה היא מסוג בעלי החיים שמגלים דרך תנועה קצרה על הקרקע, ואז היא כבר אינה במקום שבו הסתכלנו. ההתבוננות הנכונה מתחילה בעצירה, לא במרדף.
 
 **שם מדעי:** *Ophisops elegans*  

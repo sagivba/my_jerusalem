@@ -11,6 +11,10 @@ tags: [nature, plants, jerusalem]
 
 [[Plants|צמחייה]] · [[Nature|טבע בירושלים]]
 
+![צילום של חרוב מצוי](https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Ceratonia_siliqua_kz4.jpg/960px-Ceratonia_siliqua_kz4.jpg)
+
+*צילום: Krzysztof Ziarnek, Kenraiz · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ceratonia_siliqua_kz4.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 החרוב יכול להיראות כמו עץ צל רגיל עד שמגלים שעל ענפיו העבים ואפילו על הגזע עשויים להופיע פרחים. זהו פרט קטן שמסביר מדוע כדאי להסתכל גם פנימה לתוך הצמרת, ולא רק על קו הרקיע שלה.
 
 **שם מדעי:** *Ceratonia siliqua*  

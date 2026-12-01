@@ -11,6 +11,10 @@ tags: [nature, plants, jerusalem]
 
 [[Plants|צמחייה]] · [[Nature|טבע בירושלים]]
 
+![צילום של צלף קוצני במובן הרחב](https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Capparis_Spinosa.jpg/960px-Capparis_Spinosa.jpg)
+
+*צילום: Roberto Ricci · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Capparis_Spinosa.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 קיר אבן אינו נראה כמו מקום מוצלח לגינה. ובכל זאת, צלפים מצליחים להוציא מתוך סדק צר ענפים ופרחים גדולים. בירושלים זהו מפגש ישיר בין הבוטניקה של מצוקים לבין חומר הבנייה ההיסטורי.
 
 **שם מדעי:** בקבוצת הצלף הקוצני (*Capparis spinosa* במובן הרחב); דוח ירושלים השתמש בשם *Capparis zoharyi*.  

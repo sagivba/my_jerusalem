@@ -11,6 +11,10 @@ tags: [nature, plants, jerusalem]
 
 [[Plants|צמחייה]] · [[Nature|טבע בירושלים]]
 
+![צילום של יערה איטלקית](https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Lonicera_etrusca_2017-04-30_8857.jpg/960px-Lonicera_etrusca_2017-04-30_8857.jpg)
+
+*צילום: Salicyna · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lonicera_etrusca_2017-04-30_8857.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 מטפסים הם שיעור קטן בהנדסה. במקום להשקיע גזע עבה שיעמוד בפני עצמו, היערה נשענת על הצומח שסביבה. כדאי לשים לב לאופן שבו היא כורכת את הגבעול שלה סביב התומך.
 
 **שם מדעי:** *Lonicera etrusca*  
