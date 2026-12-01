@@ -30,6 +30,7 @@ tags: [index, nature]
 - [[Crown-Anemone|כלנית מצויה]]
 - [[Sea-Squill|חצב מצוי]]
 - [[Stevens-Colchicum|סתוונית היורה]]
+- [[Jerusalem-Colchicum|סתוונית ירושלים]]
 
 ## מקורות
 
