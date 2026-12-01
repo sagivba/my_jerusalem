@@ -568,3 +568,13 @@ images:
     image_dimensions: [960, 1201]
     image_bytes: 230000
     visual_species_match: true
+  - page: "01-Destination/Generali-Building.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/4/4f/%D7%91%D7%A0%D7%99%D7%9F_%D7%92%27%D7%A0%D7%A8%D7%9C%D7%99_%D7%9E%D7%94%D7%A6%D7%93.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:%D7%91%D7%A0%D7%99%D7%9F_%D7%92%27%D7%A0%D7%A8%D7%9C%D7%99_%D7%9E%D7%94%D7%A6%D7%93.jpg"
+    creator: "הרוזן מירושלים"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [3264, 2448]
