@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 גן מוקף חומה וּוילה מאבן ברחוב מוהליבר נבנו לפני שהרחובות שסביבם נעשו צפופים. הבית נכנס לתולדות ירושלים כבית קיץ, שימש גופים שונים והפך למוזיאון טבע. הגן מוסיף לתצוגות מקום שבו אפשר להתבונן ביחסים בין עצים, מים ואבן בעיר עצמה.
 
+![בניין מוזיאון הטבע בירושלים, וילה דקאן](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/PikiWiki_Israel_65830_jerusalem_nature_museum_building.jpg/960px-PikiWiki_Israel_65830_jerusalem_nature_museum_building.jpg)
+
+*צילום: יהודית גרעין-כל · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_65830_jerusalem_nature_museum_building.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+
 ## וילה מחוץ לעיר
 
 איש העסקים הארמני לזארוס פאול מרגאריאן הקים את בית הקיץ במאה ה־19. בהמשך שימש המבנה גם את השלטונות העות׳מאניים והבריטיים. הקרן לירושלים מתארכת את ראשית המוזיאון ל־1949. שלט השימור מציין את 1962 כמועד הפתיחה הרשמית לקהל. התאריכים מציינים שלבי הקמה שונים.

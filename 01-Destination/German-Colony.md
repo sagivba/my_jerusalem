@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, כניסה למבנים]
 
 עמק רפאים הוא היום רחוב עירוני, אבל המרווח בין הבתים הישנים עדיין מספר על מקום שתוכנן אחרת. בשנות השבעים של המאה ה־19 הקימו כאן הטמפלרים שכונה שבה בית, חצר ומקום עבודה יכלו להשתייך לאותה חלקה. הליכה בין עמק רפאים לדרך בית לחם חושפת משהו מן הסדר הזה, לצד השינויים שהביאו הרכבת, המסחר והתחלפות התושבים.
 
+![מבנה בית הספר הטמפלרי במושבה הגרמנית](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Templer_School_in_Jerusalem.jpg/500px-Templer_School_in_Jerusalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail)
+
+*צילום: Avi1111 dr. avishai teicher · [מקור](https://commons.wikimedia.org/wiki/File:Templer_School_in_Jerusalem.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
 ## קהילה שבנתה מחוץ לעיר
 
 הטמפלרים היו קהילה נוצרית שקמה בדרום־מערב גרמניה במאה ה־19, שנים רבות לאחר מסדר האבירים בעל השם הדומה. כריסטוף הופמן ואנשיו ראו בהקמת קהילה עובדת בארץ הקודש דרך לממש את אמונתם. המתיישבים הראשונים הגיעו לארץ ב־1868. ירושלים הייתה מוקד דתי חשוב ברשת שכללה גם את חיפה, יפו ושרונה.

@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, מצב השבילים]
 
 בגן הבוטני בגבעת רם אפשר לעבור מחלקה שמציגה צמחים מאזור הים התיכון לחלקה המייצגת דרום אפריקה או אוסטרליה. המעבר מתאפשר בזכות בחירת הצמחים, הקרקע וההשקיה. השטח הקטן של ההליכה מספר סיפור גדול על האקלים שממנו הגיע כל אוסף.
 
+![סככה עגולה ושבילים בגן הבוטני בגבעת רם](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Pergola_in_Jerusalem_Botanical_Garden_%288219654537%29.jpg/960px-Pergola_in_Jerusalem_Botanical_Garden_%288219654537%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20170705130930)
+
+*צילום: zeevveez · [מקור](https://commons.wikimedia.org/wiki/File:Pergola_in_Jerusalem_Botanical_Garden_%288219654537%29.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+
 ## אוסף חי
 
 הגן מחולק לחלקות לפי אזורי מוצא, ובהן גם אירופה, צפון אמריקה ומרכז ודרום־מערב אסיה. כל צמח באוסף דורש תנאים המתאימים לו ותיעוד שמאפשר לחוקרים ולמבקרים לזהות אותו. מאגר הגן מספק מידע על הצמח ומקומו בחלקה. אם רוצים להשוות בין [[Palestine-Oak|אלון מצוי]] לאלונים מאזורים אחרים, הקטלוג עוזר לזהות במדויק אילו מינים נמצאים בכל מקום.

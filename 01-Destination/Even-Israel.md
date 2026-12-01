@@ -11,6 +11,10 @@ recheck_before_visit: []
 
 בין רחוב יפו לאגריפס נמצאת חצר שמאפשרת להבין כיצד נראתה יחידת מגורים ירושלמית בסוף המאה ה־19. אבן ישראל הוקמה בשנת 1875, על פי תיעוד של יד יצחק בן־צבי ושל שלט המורשת הבנויה. היא נחשבת לחלק מוקדם מן המרחב המכונה [[Nahalat|נחלאות]], אך הייתה שכונה בפני עצמה ולא שם אחר לכל האזור.
 
+![אמפיתיאטרון האבן והעץ בחצר הפנימית של אבן ישראל](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Even_Yisrael_amphitheater.jpg/1280px-Even_Yisrael_amphitheater.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail)
+
+*צילום: Yoninah · [מקור](https://commons.wikimedia.org/wiki/File:Even_Yisrael_amphitheater.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## אנשים סביב חצר
 
 רשומת הספרייה הלאומית מתארת אוכלוסייה מגוונת: אשכנזים וספרדים, בעלי מלאכה ולומדים, משפחות במצבים כלכליים שונים. בשלט המורשת מצוין שלכל אחת משתי העדות יועד בית כנסת משלה. השותפות במתחם לא מחקה את ההבדלים בין הקהילות, אבל הביאה אותן לחלוק מרחב מגורים אחד.

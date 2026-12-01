@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 מדרום ל[[Church-of-Holy-Sepulchre|כנסיית הקבר]] נפתחת בין הסמטאות כיכר המוריסטן. סדר החזיתות הנראה היום קשור לבנייה מאוחרת, ובמפלסים סמוכים נחשפו שרידי מתחם צלבני. הצליינים שעברו כאן נזקקו גם ללינה ולטיפול. אלה היו שימושים מרכזיים באזור הרבה לפני שנוצרה הכיכר המוכרת.
 
+![מזרקת המוריסטן ברובע הנוצרי בעיר העתיקה](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Old_Jerusalem_Christian_Quarter_Muristan_Fountain.JPG/960px-Old_Jerusalem_Christian_Quarter_Muristan_Fountain.JPG)
+
+*צילום: Djampa · [מקור](https://commons.wikimedia.org/wiki/File:Old_Jerusalem_Christian_Quarter_Muristan_Fountain.JPG) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## אירוח וטיפול ליד כנסיית הקבר
 
 המילה מוריסטן קשורה למונח הפרסי בימאריסתאן, בית חולים. מוסדות נוצריים לטיניים פעלו באזור עוד לפני הכיבוש הצלבני ונקשרו במאה ה־11 לסוחרים מאמלפי. במאה ה־12 פעל במתחם מסדר ההוספיטלרים של יוחנן הקדוש. הוא הפעיל בית חולים ושירת עולי רגל. בהמשך נוספו למסדר תפקידים צבאיים ומדיניים, ושירות לחולים נותר חלק מזהותו.
