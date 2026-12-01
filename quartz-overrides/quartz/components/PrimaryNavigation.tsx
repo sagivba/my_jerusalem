@@ -8,8 +8,9 @@ import script from "./scripts/primaryNavigation.inline"
 type NavigationItem = { label: string; slug: string }
 const navigationItems = siteConfig.navigation as NavigationItem[]
 
-const PrimaryNavigation: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
+const PrimaryNavigation: QuartzComponent = ({ cfg, fileData }: QuartzComponentProps) => {
   const current = fileData.slug ?? ("index" as FullSlug)
+  const basePath = new URL(`https://${cfg.baseUrl ?? "example.com"}`).pathname.replace(/\/?$/, "/")
   return (
     <nav class="primary-navigation" dir="rtl" aria-label={"\u05e0\u05d9\u05d5\u05d5\u05d8 \u05e8\u05d0\u05e9\u05d9"}>
       <button
@@ -26,10 +27,14 @@ const PrimaryNavigation: QuartzComponent = ({ fileData }: QuartzComponentProps) 
       <ul id="primary-navigation-items">
         {navigationItems.map(({ label, slug }) => {
           const target = slug as FullSlug
+          const href =
+            fileData.slug === "404"
+              ? `${basePath}${target === "index" ? "" : target}`
+              : resolveRelative(current, target)
           return (
             <li>
               <a
-                href={resolveRelative(current, target)}
+                href={href}
                 class="internal"
                 aria-current={fileData.slug === target ? "page" : undefined}
               >

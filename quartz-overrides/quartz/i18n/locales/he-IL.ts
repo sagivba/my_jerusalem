@@ -46,7 +46,7 @@ export default {
     },
     tableOfContents: { title: "תוכן העניינים" },
     contentMeta: {
-      readingTime: ({ minutes }) => `${minutes} דקות קריאה`,
+      readingTime: ({ minutes }) => (minutes === 1 ? "דקת קריאה" : `${minutes} דקות קריאה`),
     },
   },
   pages: {
