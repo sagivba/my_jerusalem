@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, מצב השבילים]
 
 פארק ירושלים מחבר במפת התכנון כמה נופים שונים, ולאורך השטח רואים מעיינות, מדרונות, נטיעות, בוסתנים וערוצים. הרשות לפיתוח ירושלים מגדירה ארבעה מרחבים: עמק רפאים, עמק מוצא, עמק הארזים ונחל צופים. בכל אחד מהם יש שילוב אחר של שמירת טבע, מורשת ופנאי.
 
+![גשר הולכי רגל בפארק הגשרים בעמק הארזים](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/The_Bridges_park_of_Arazim_Valley_Park_Bridge_2.jpg/960px-The_Bridges_park_of_Arazim_Valley_Park_Bridge_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: McKaby · [מקור](https://commons.wikimedia.org/wiki/File:The_Bridges_park_of_Arazim_Valley_Park_Bridge_2.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## ארבעה אגנים ורמות שונות של חיבור
 
 במקטעים מסוימים מתוכננת או קיימת תשתית למבקרים. מקומות אחרים נשארו כשדות, קירות טרסה ושטח פתוח. [[Refaim-Stream|נחל רפאים]] מדגים את הקשר בין מעיינות, בוסתנים ותוואי מסילה. התיאור של נחל צופים מזכיר [[Mountain-Gazelle|צבי ישראלי]], שועל מצוי וחוגלה. הראיות האלה מתייחסות למרחב המסוים שבו נרשמו.

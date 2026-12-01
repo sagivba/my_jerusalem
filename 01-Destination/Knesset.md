@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 האכסדרה שסביב משכן הכנסת נותנת לבניין בגבעת רם צורה מובחנת. מאחורי החזית מתקיימים דיון, חקיקה וטקס. תולדות המשכן מאפשרות להבין איך מוסד שפעל תחילה בבניינים זמניים ביקש לעצב לעצמו גם מקום עבודה וגם מבנה ייצוגי.
 
+![מבנה הכנסת בירושלים מעבר לגדר, ובו חזית העמודים](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Holy_Land_2018_%282%29_P146_Jerusalem_Knesset_building.jpg/960px-Holy_Land_2018_%282%29_P146_Jerusalem_Knesset_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20200404193417)
+
+*צילום: Fallaner · [מקור](https://commons.wikimedia.org/wiki/File:Holy_Land_2018_%282%29_P146_Jerusalem_Knesset_building.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## מבית פרומין לגבעת רם
 
 הכנסת התכנסה לראשונה בירושלים בפברואר 1949 בבית הסוכנות היהודית. אחרי תקופה בתל אביב היא שבה לירושלים, וב־1950 עברה לבית פרומין. תחרות למשכן קבוע הוכרעה ב־1957 לטובת יוסף קלרויין. תרומה מעיזבון ג׳יימס דה רוטשילד סייעה לבנייה. אבן הפינה הונחה ב־1958, והמשכן נחנך באוגוסט 1966.

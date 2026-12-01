@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, מצב השבילים]
 
 בגיא שליפתא מים היוצאים מן המדרון נאספו בבריכה והולכו אל שטחי עיבוד. בתי האבן, המדרגות ועצי הפרי מדגימים כיצד חקלאות ומגורים נבנו סביב מקור מים. ליפתא הייתה כפר פלסטיני מיושב עד מלחמת 1948, והנוף שנותר מספר גם על חיי תושביו ועל אובדן המקום ככפר חי.
 
+![בריכת מעיין ליפתא בין מדרגות אבן ובתי הכפר](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/143858_lifta_spring_jerusalem_PikiWiki_Israel.jpg/960px-143858_lifta_spring_jerusalem_PikiWiki_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Weissler Rachel (PikiWiki Israel) · [מקור](https://commons.wikimedia.org/wiki/File:143858_lifta_spring_jerusalem_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+
 ## מן הסלע אל הבוסתן
 
 מעיין שכבה נוצר כאשר מים מחלחלים בסלע ומוצאים מוצא במדרון לאורך מפגש בין שכבות. בליפתא נקבה מובילה מים לבריכת איגום, ותעלות שימשו לחלוקתם בהמשך. בבוסתנים ובמדרונות מתועדים עצי פרי ובהם [[Fig|תאנה]], שקד ושזיף. קיר תמך יוצר מדרגה שבה קל יותר להחזיק קרקע ולעבד אותה. כך נתיב המים משפיע על מיקום העצים והשטחים החקלאיים.

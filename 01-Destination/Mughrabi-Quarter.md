@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 במקום שבו נפתחת היום [[Western-Wall|רחבת הכותל]] שכנה במשך מאות שנים שכונת מגורים. תצלומי עבר מראים מרקם של בתים וסמטאות שהגיעו סמוך לקיר התמך של [[Temple-Mount|הר הבית / אל־חרם א־שריף]]. כדי לקרוא את ההיסטוריה של המקום צריך לחבר בין מה שנראה כיום לבין התיעוד של השכונה שעמדה כאן.
 
+![תצלום ארכיוני של אזור הכותל וסביבתו הבנויה לפני הריסת שכונת המוגרבים](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/De_klaagmuur%2C_Bestanddeelnr_255-5391.jpg/960px-De_klaagmuur%2C_Bestanddeelnr_255-5391.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Willem van de Poll · [מקור](https://commons.wikimedia.org/wiki/File:De_klaagmuur%2C_Bestanddeelnr_255-5391.jpg) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).*
+
 ## הקדש וקהילה מצפון אפריקה
 
 השכונה נקשרה לקהילות מוסלמיות שמוצאן במגרב, צפון אפריקה, ולמוסדות הקדש. את ראשית ההקדש מקובל לקשור לתקופה האיובית. בחפירות רחבת הכותל תועדו מבני מגורים משלהי המאה ה־12 או מן המאה ה־13, לצד שכבות מתקופות אחרות. [[Cardo|הקארדו המזרחי]] וממצאים קדומים יותר שהתגלו באזור מספרים על הרחוב שלפני השכונה. ממש מעליהם התקיימו במשך מאות שנים חיים בשכונה צפופה ליד המתחם הקדוש.

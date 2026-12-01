@@ -11,6 +11,10 @@ recheck_before_visit: []
 
 מן המדרון שמול חומות [[Old-City|העיר העתיקה]] קל לראות את הבית הארוך של משכנות שאננים ואת [[Montefiore-Windmill|טחנת הרוח]]. קשה יותר לדמיין כמה יוצא דופן היה לגור כאן כשהמרחב שמחוץ לחומות עוד לא היה רצף עירוני בנוי. משכנות שאננים ו[[Yemin-Moshe|ימין משה]] סמוכות זו לזו, אבל אינן אותה שכונה: משכנות שאננים קדמה לה בכשלושה עשורים.
 
+![בית אבן עם זוג חלונות מקושתים במשכנות שאננים](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Mishkenot_Shaananim_-_house.jpg/960px-Mishkenot_Shaananim_-_house.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Mendeleyev · [מקור](https://commons.wikimedia.org/wiki/File:Mishkenot_Shaananim_-_house.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
 ## בית חולים שלא הוקם ושכונה שנבנתה
 
 משה מונטיפיורי רכש את הקרקע בשנת 1855. חלק מן המימון הגיע מעיזבונו של יהודה טורא מניו אורלינס, שהוריש כסף למען עניי ירושלים. תחילה נשקלה הקמת בית חולים, אך התכנית לא יצאה אל הפועל, וב־1860 נחנך בית המגורים הראשון. חוזה הרכישה ותרגומיו שמורים ברשומת ארכיון של הספרייה הלאומית ויד יצחק בן־צבי.

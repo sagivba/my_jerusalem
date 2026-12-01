@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, מצב השבילים]
 
 נחל רפאים מחבר בין מדרונות ירושלים ובין מערכת נחל שורק. חלקים ממעלה אגן הניקוז עוברים במרחב עירוני. מערבה יותר עוברים הערוץ והדרכים בין טרסות, יערות והרים. ההבדל בין שני החלקים מראה כיצד מים, התיישבות ותשתית משתמשים באותה טופוגרפיה.
 
+![ערוץ נחל רפאים, מדרונות מיוערים ומסילת הרכבת הישנה](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/NahalRefaimJaffaJerusalemOldRailroadFeb112023.jpg/960px-NahalRefaimJaffaJerusalemOldRailroadFeb112023.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20230217110910)
+
+*צילום: Hagai Agmon-Snir · [מקור](https://commons.wikimedia.org/wiki/File:NahalRefaimJaffaJerusalemOldRailroadFeb112023.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## מעיינות ושימושים במדרון
 
 בגדה הצפונית נמצא [[Ein-Lavan|עין לבן]], ובצד הדרומי [[Ein-Haniya|עין חניה]]. מעיינות השכבה מספקים מים לבוסתנים ולשטחים לחים מקומיים גם כשהערוץ עצמו יבש. מערכת הניקוז של הנחל, גבול הגן הלאומי ותחום הפיתוח של פארק עמק רפאים חופפים בחלקם, וכל אחד מתאר עניין אחר.
