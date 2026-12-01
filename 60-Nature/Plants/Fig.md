@@ -11,6 +11,10 @@ tags: [nature, plants, jerusalem]
 
 [[Plants|צמחייה]] · [[Nature|טבע בירושלים]]
 
+![צילום של תאנה](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Ficus_carica._Figal.jpg/960px-Ficus_carica._Figal.jpg)
+
+*צילום: SABENCIA Guillermo César Ruiz · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ficus_carica._Figal.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 התאנה היא הזדמנות מצוינת להסביר שפריחה אינה תמיד מופע ראוותני. הפרחים של התאנה מסתתרים בתוך הפגה. מי שמצפה לראות על העץ פרחים רגילים לפני הפרי יחפש אותם במקום הלא נכון.
 
 **שם מדעי:** *Ficus carica*  

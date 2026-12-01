@@ -11,6 +11,10 @@ tags: [nature, plants, jerusalem]
 
 [[Plants|צמחייה]] · [[Nature|טבע בירושלים]]
 
+![צילום של כלנית מצויה](https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Anemone-Coronaria-MK-ZE-Calanit001.jpg/960px-Anemone-Coronaria-MK-ZE-Calanit001.jpg)
+
+*צילום: MathKnight וצחי אבנור · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anemone-Coronaria-MK-ZE-Calanit001.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 הכלנית האדומה מוכרת לנו כל כך, שלפעמים אנחנו קוראים לכל פרח אדום בשדה כלנית. בפעם הבאה כדאי להביט גם בגבעול, בעלים שמתחת לפרח ובמרכז הפרח. הפרטים האלה עוזרים לזהות אותו טוב יותר מהצבע לבדו.
 
 **שם מדעי:** *Anemone coronaria*  

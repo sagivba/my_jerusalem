@@ -11,6 +11,10 @@ tags: [nature, mammals, jerusalem]
 
 [[Mammals|יונקים ובעלי חיים נוספים]] · [[Nature|טבע בירושלים]]
 
+![צילום של תן זהוב](https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Golden_Jackal_Tel_Aviv.jpg/960px-Golden_Jackal_Tel_Aviv.jpg)
+
+*צילום: JulianAlper · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Golden_Jackal_Tel_Aviv.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 יללות שנשמעות ממרחק יכולות להזכיר שהעיר אינה מנותקת מן השטח הפתוח. אבל מפגש עם תן בקרבת אשפה הוא גם תוצאה אפשרית של התנהלות אנושית. חשוב להבחין בין חיית בר המשתמשת במסדרון טבעי לבין חיה שנמשכת בקביעות למקור מזון מלאכותי.
 
 **שם מדעי:** *Canis aureus*  

@@ -11,6 +11,10 @@ tags: [nature, mammals, jerusalem]
 
 [[Mammals|יונקים ובעלי חיים נוספים]] · [[Nature|טבע בירושלים]]
 
+![צילום של צבוע מפוספס](https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/%D7%A8%D7%95%D7%AA%D7%99_%D7%94%D7%A6%D7%91%D7%95%D7%A2%D7%94.jpg/960px-%D7%A8%D7%95%D7%AA%D7%99_%D7%94%D7%A6%D7%91%D7%95%D7%A2%D7%94.jpg)
+
+*צילום: Ariel Fields · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D7%A8%D7%95%D7%AA%D7%99_%D7%94%D7%A6%D7%91%D7%95%D7%A2%D7%94.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 הצבוע הוא אחד מאותם מינים שהסיפור עליהם חשוב יותר מהסיכוי לפגוש אותם. אזכורו במרחב ירושלים מלמד על משמעותם של שטחים פתוחים רציפים, אבל אינו הזמנה לחפש צבוע בטיול. זהו מין רגיש להפרעות, וקרבה לבני אדם עלולה לסכן אותו ואת המבקרים.
 
 **שם מדעי:** *Hyaena hyaena*  

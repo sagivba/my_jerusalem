@@ -11,6 +11,10 @@ tags: [nature, mammals, jerusalem]
 
 [[Mammals|יונקים ובעלי חיים נוספים]] · [[Nature|טבע בירושלים]]
 
+![צילום של דורבן מצוי](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Indian_crested_porcupine_(Hystrix_indica).jpg/960px-Indian_crested_porcupine_(Hystrix_indica).jpg)
+
+*צילום: Davidvraju · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Indian_crested_porcupine_(Hystrix_indica).jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 גם אם לא רואים דורבן בירושלים, הוא עשוי להיות חלק מן הסיפור של הגינה. דוח הטבע העירוני מתאר פעילות דורבנים בשטחים פתוחים ובקרבת מגורים. החיה הגדולה הזו היא מכרסם, ולא קיפוד גדול. שני בעלי החיים נושאים קוצים, אבל אלה פתרונות הגנה שהתפתחו בקבוצות שונות.
 
 **שם מדעי:** *Hystrix indica*  

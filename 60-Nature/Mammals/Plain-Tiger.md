@@ -11,6 +11,10 @@ tags: [nature, mammals, jerusalem]
 
 [[Mammals|יונקים ובעלי חיים נוספים]] · [[Nature|טבע בירושלים]]
 
+![צילום של דנאית הדורה](https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Danaus_chrysippus_butterfly.jpg/960px-Danaus_chrysippus_butterfly.jpg)
+
+*צילום: The open draft · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Danaus_chrysippus_butterfly.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 פרפר אינו בהכרח תושב קבוע של המקום שבו הוא עף. הדנאית ההדורה היא דוגמה לתנועה עונתית של פרפרים בין אזורים, ולכן מפגש בה יכול להיות חלק מסיפור גדול יותר של מזג אוויר, צומח ונדידה.
 
 **שם מדעי:** *Danaus chrysippus*  

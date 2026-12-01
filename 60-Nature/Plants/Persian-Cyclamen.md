@@ -11,6 +11,10 @@ tags: [nature, plants, jerusalem]
 
 [[Plants|צמחייה]] · [[Nature|טבע בירושלים]]
 
+![צילום של רקפת מצויה](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Cyclamen_persicum_-_Persian_cyclamen.jpg/960px-Cyclamen_persicum_-_Persian_cyclamen.jpg)
+
+*צילום: Zeynel Cebeci · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cyclamen_persicum_-_Persian_cyclamen.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 הרקפת מציגה פתרון משונה למראה פרח: הפתח פונה כלפי הקרקע ועלי הכותרת נמשכים אחורה. לעיתים נדמה שהיא צומחת ישר מתוך הסלע. למעשה הפקעת והקרקע בכיסים סביב הסלע הן חלק חשוב מסיפור החיים שלה.
 
 **שם מדעי:** *Cyclamen persicum*  

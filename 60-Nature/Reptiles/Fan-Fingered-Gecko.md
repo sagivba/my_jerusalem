@@ -11,6 +11,10 @@ tags: [nature, reptiles, jerusalem]
 
 [[Reptiles|זוחלים]] · [[Nature|טבע בירושלים]]
 
+![צילום של מניפנית מצויה](https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Ptyodactylus_guttatus_28582049.jpg/960px-Ptyodactylus_guttatus_28582049.jpg)
+
+*צילום: Nasser Halaweh · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ptyodactylus_guttatus_28582049.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
 השם מניפנית נותן רמז טוב למה שכדאי לחפש בה: קצות האצבעות שלה רחבים ונראים כמניפות קטנות. מבנה גופה מתאים לחיים על משטחים כמו קירות אבן, שבהם היא יכולה לנוע ולמצוא מקומות מסתור.
 
 **שם מדעי:** *Ptyodactylus guttatus*  

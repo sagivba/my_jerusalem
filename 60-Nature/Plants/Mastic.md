@@ -11,6 +11,10 @@ tags: [nature, plants, jerusalem]
 
 [[Plants|צמחייה]] · [[Nature|טבע בירושלים]]
 
+![צילום של אלת המסטיק](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Pistacia_lentiscus._Llentiscu.jpg/960px-Pistacia_lentiscus._Llentiscu.jpg)
+
+*צילום: SABENCIA Guillermo César Ruiz · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pistacia_lentiscus._Llentiscu.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 במבט ראשון אלה נמוכה וצפופה היא רק עוד שיח ירוק. מבט קרוב לעלה מראה מדוע כדאי להכיר אותה: מה שנראה כמו כמה עלים נפרדים הוא למעשה עלה אחד המחולק לעלעלים. המין הוא דוגמה טובה לירק שנותר גם כשהעשבוניים מתייבשים.
 
 **שם מדעי:** *Pistacia lentiscus*  

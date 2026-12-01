@@ -11,6 +11,10 @@ tags: [nature, mammals, jerusalem]
 
 [[Mammals|יונקים ובעלי חיים נוספים]] · [[Nature|טבע בירושלים]]
 
+![צילום של צפרדע נחלים](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Pelophylax_bedriagae.jpg/960px-Pelophylax_bedriagae.jpg)
+
+*צילום: DinaKuzia · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pelophylax_bedriagae.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 גם כשלא רואים צפרדע ליד הבריכה, הקריאות, האדוות או תנועה קטנה על הגדה עשויות להסגיר את נוכחותה. צפרדעים הן חלק מחיי הבריכה לצד החרקים והציפורים, ובניגוד ליונקים ולזוחלים היבשתיים, הן זקוקות לתנאים מימיים מתאימים כדי להתרבות.
 
 **שם מדעי:** *Pelophylax ridibundus* במובן הרחב לפי AMNH; בספרות מופיע גם השם *Pelophylax bedriagae*.  

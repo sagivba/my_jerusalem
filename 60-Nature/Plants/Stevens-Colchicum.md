@@ -11,6 +11,10 @@ tags: [nature, plants, jerusalem]
 
 [[Plants|צמחייה]] · [[Nature|טבע בירושלים]]
 
+![צילום של סתוונית היורה](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Colchicum_stevenii.JPG/960px-Colchicum_stevenii.JPG)
+
+*צילום: איתן פרמן · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colchicum_stevenii.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
 עוד לפני שהגבעות בירושלים מתכסות בירוק, כדאי לחפש סמוך לקרקע את הפרחים הקטנים של סתוונית היורה. הגשם הראשון אינו רק שינוי במזג האוויר; לצמח הוא מסמן את תחילתו של שלב חדש במחזור החיים.
 
 **שם מדעי:** *Colchicum stevenii*  

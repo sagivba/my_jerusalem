@@ -1,0 +1,1352 @@
+{
+  "status": "PARTIAL",
+  "baseline_commit": "a33b31edf94aa11cf0da684f8cbb3666562a7b95",
+  "scope": 45,
+  "verified_existing": 10,
+  "new_fully_verified": 33,
+  "items": [
+    {
+      "entry_id": "Common-Kestrel",
+      "page": "60-Nature/Birds/Common-Kestrel.md",
+      "name_he": "בז מצוי",
+      "scientific_name": "Falco tinnunculus",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Falco_tinnunculus%2C_Israel_1.jpg/960px-Falco_tinnunculus%2C_Israel_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Falco_tinnunculus,_Israel_1.jpg",
+      "creator": "מינוזיג",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit_markdown": "*צילום: מינוזיג · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Falco_tinnunculus,_Israel_1.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).*",
+      "alt_he": "בז מצוי ניצב על העשב",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "KEEP_EXISTING",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        827
+      ],
+      "bytes": 206027,
+      "visual_match": "PASS",
+      "verification_provenance": "Prior repository TASK-15A verification at 4826193b5bf7cf821e12e9c671a8a86497982659; image and credit confirmed in current Markdown; not a new HTTP test in this run."
+    },
+    {
+      "entry_id": "Common-Swift",
+      "page": "60-Nature/Birds/Common-Swift.md",
+      "name_he": "סיס חומות",
+      "scientific_name": "Apus apus",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Apus_apus_01.jpg/960px-Apus_apus_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apus_apus_01.jpg",
+      "creator": "Paweł Kuźniar ( Jojo_1 ,  Jojo )",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "credit_markdown": "*צילום: Paweł Kuźniar ( Jojo_1 ,  Jojo ) · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apus_apus_01.jpg) · [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/).*",
+      "alt_he": "סיס חומות במעוף על רקע שמיים כחולים",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "KEEP_EXISTING",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        1280
+      ],
+      "bytes": 148786,
+      "visual_match": "PASS",
+      "verification_provenance": "Prior repository TASK-15A verification at 4826193b5bf7cf821e12e9c671a8a86497982659; image and credit confirmed in current Markdown; not a new HTTP test in this run."
+    },
+    {
+      "entry_id": "Eurasian-Blackbird",
+      "page": "60-Nature/Birds/Eurasian-Blackbird.md",
+      "name_he": "שחרור",
+      "scientific_name": "Turdus merula",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Turdus_merula_-_01.jpg/960px-Turdus_merula_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Turdus_merula_-_01.jpg",
+      "creator": "Carlos Delgado",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit_markdown": "*צילום: Carlos Delgado · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Turdus_merula_-_01.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).*",
+      "alt_he": "שחרור ניצב על מדשאה",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "KEEP_EXISTING",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        576
+      ],
+      "bytes": 102784,
+      "visual_match": "PASS",
+      "verification_provenance": "Prior repository TASK-15A verification at 4826193b5bf7cf821e12e9c671a8a86497982659; image and credit confirmed in current Markdown; not a new HTTP test in this run."
+    },
+    {
+      "entry_id": "Eurasian-Coot",
+      "page": "60-Nature/Birds/Eurasian-Coot.md",
+      "name_he": "אגמית מצויה",
+      "scientific_name": "Fulica atra",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Fulica_atra_atra.JPG/960px-Fulica_atra_atra.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fulica_atra_atra.JPG",
+      "creator": "Piotr Wassermann",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit_markdown": "*צילום: Piotr Wassermann · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fulica_atra_atra.JPG) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).*",
+      "alt_he": "אגמית מצויה נעה במים",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "KEEP_EXISTING",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        540
+      ],
+      "bytes": 160447,
+      "visual_match": "PASS",
+      "verification_provenance": "Prior repository TASK-15A verification at 4826193b5bf7cf821e12e9c671a8a86497982659; image and credit confirmed in current Markdown; not a new HTTP test in this run."
+    },
+    {
+      "entry_id": "Eurasian-Moorhen",
+      "page": "60-Nature/Birds/Eurasian-Moorhen.md",
+      "name_he": "סופית מצויה",
+      "scientific_name": "Gallinula chloropus",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Common_moorhen_-_Gallinula_chloropus.jpg/960px-Common_moorhen_-_Gallinula_chloropus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Common_moorhen_-_Gallinula_chloropus.jpg",
+      "creator": "Warrieboy",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit_markdown": "*צילום: Warrieboy · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Common_moorhen_-_Gallinula_chloropus.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).*",
+      "alt_he": "סופית מצויה עומדת על צמחייה צפה במים",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "KEEP_EXISTING",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        640
+      ],
+      "bytes": 151769,
+      "visual_match": "PASS",
+      "verification_provenance": "Prior repository TASK-15A verification at 4826193b5bf7cf821e12e9c671a8a86497982659; image and credit confirmed in current Markdown; not a new HTTP test in this run."
+    },
+    {
+      "entry_id": "Hoopoe",
+      "page": "60-Nature/Birds/Hoopoe.md",
+      "name_he": "דוכיפת",
+      "scientific_name": "Upupa epops",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Upupa-epops-Israel-013.jpg/960px-Upupa-epops-Israel-013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Upupa-epops-Israel-013.jpg",
+      "creator": "Zachi Evenor  and  User:MathKnight",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "credit_markdown": "*צילום: Zachi Evenor ו־MathKnight · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Upupa-epops-Israel-013.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).*",
+      "alt_he": "דוכיפת עומדת על הקרקע וציציתה מקופלת לאחור",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "KEEP_EXISTING",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        674
+      ],
+      "bytes": 315280,
+      "visual_match": "PASS",
+      "verification_provenance": "Prior repository TASK-15A verification at 4826193b5bf7cf821e12e9c671a8a86497982659; image and credit confirmed in current Markdown; not a new HTTP test in this run."
+    },
+    {
+      "entry_id": "House-Sparrow",
+      "page": "60-Nature/Birds/House-Sparrow.md",
+      "name_he": "דרור הבית",
+      "scientific_name": "Passer domesticus",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/House_Sparrow_Passer_domesticus.jpg/960px-House_Sparrow_Passer_domesticus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:House_Sparrow_Passer_domesticus.jpg",
+      "creator": "Chrishunt2.6",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit_markdown": "*צילום: Chrishunt2.6 · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:House_Sparrow_Passer_domesticus.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).*",
+      "alt_he": "דרור בית מציץ מתוך חלל מתחת לגג רעפים",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "KEEP_EXISTING",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        1440
+      ],
+      "bytes": 192370,
+      "visual_match": "PASS",
+      "verification_provenance": "Prior repository TASK-15A verification at 4826193b5bf7cf821e12e9c671a8a86497982659; image and credit confirmed in current Markdown; not a new HTTP test in this run."
+    },
+    {
+      "entry_id": "Palestine-Sunbird",
+      "page": "60-Nature/Birds/Palestine-Sunbird.md",
+      "name_he": "צופית בוהקת",
+      "scientific_name": "Cinnyris osea",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Cinnyris_osea_%2Cfemale.jpg/960px-Cinnyris_osea_%2Cfemale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cinnyris_osea_,female.jpg",
+      "creator": "מינוזיג",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit_markdown": "*צילום: מינוזיג · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cinnyris_osea_,female.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).*",
+      "alt_he": "נקבת צופית בוהקת יושבת על ענף",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "KEEP_EXISTING",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        640
+      ],
+      "bytes": 84737,
+      "visual_match": "PASS",
+      "verification_provenance": "Prior repository TASK-15A verification at 4826193b5bf7cf821e12e9c671a8a86497982659; image and credit confirmed in current Markdown; not a new HTTP test in this run."
+    },
+    {
+      "entry_id": "Spur-Winged-Lapwing",
+      "page": "60-Nature/Birds/Spur-Winged-Lapwing.md",
+      "name_he": "סיקסק",
+      "scientific_name": "Vanellus spinosus",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Vanellus_spinosus%2C_Israel.jpg/960px-Vanellus_spinosus%2C_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vanellus_spinosus,_Israel.jpg",
+      "creator": "מינוזיג",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit_markdown": "*צילום: מינוזיג · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vanellus_spinosus,_Israel.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).*",
+      "alt_he": "סיקסק במעוף על רקע שמיים כחולים",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "KEEP_EXISTING",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        773
+      ],
+      "bytes": 29375,
+      "visual_match": "PASS",
+      "verification_provenance": "Prior repository TASK-15A verification at 4826193b5bf7cf821e12e9c671a8a86497982659; image and credit confirmed in current Markdown; not a new HTTP test in this run."
+    },
+    {
+      "entry_id": "Syrian-Woodpecker",
+      "page": "60-Nature/Birds/Syrian-Woodpecker.md",
+      "name_he": "נקר סורי",
+      "scientific_name": "Dendrocopos syriacus",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Dendrocopos_syriacus%2C_Israel_6.jpg/960px-Dendrocopos_syriacus%2C_Israel_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dendrocopos_syriacus,_Israel_6.jpg",
+      "creator": "מינוזיג",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit_markdown": "*צילום: מינוזיג · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dendrocopos_syriacus,_Israel_6.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).*",
+      "alt_he": "נקר סורי נצמד לגזע עץ",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "KEEP_EXISTING",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        640
+      ],
+      "bytes": 199109,
+      "visual_match": "PASS",
+      "verification_provenance": "Prior repository TASK-15A verification at 4826193b5bf7cf821e12e9c671a8a86497982659; image and credit confirmed in current Markdown; not a new HTTP test in this run."
+    },
+    {
+      "entry_id": "Tristrams-Starling",
+      "page": "60-Nature/Birds/Tristrams-Starling.md",
+      "name_he": "טריסטרמית",
+      "scientific_name": "Onychognathus tristramii",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Onychognathus_tristramii_-_female.JPG/960px-Onychognathus_tristramii_-_female.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Onychognathus_tristramii_-_female.JPG",
+      "creator": "Eitan Ferman",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: Eitan Ferman · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Onychognathus_tristramii_-_female.JPG) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של טריסטרמית",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 186712,
+      "dimensions": [
+        960,
+        720
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "White-Throated-Kingfisher",
+      "page": "60-Nature/Birds/White-Throated-Kingfisher.md",
+      "name_he": "שלדג לבן־חזה",
+      "scientific_name": "Halcyon smyrnensis",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Halcyon_smyrnensis,_Israel.jpg/960px-Halcyon_smyrnensis,_Israel.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Halcyon_smyrnensis,_Israel.jpg",
+      "creator": "מינוזיג",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: מינוזיג · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Halcyon_smyrnensis,_Israel.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של שלדג לבן־חזה",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 88224,
+      "dimensions": [
+        960,
+        640
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Golden-Jackal",
+      "page": "60-Nature/Mammals/Golden-Jackal.md",
+      "name_he": "תן זהוב",
+      "scientific_name": "Canis aureus",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Golden_Jackal_Tel_Aviv.jpg/960px-Golden_Jackal_Tel_Aviv.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Golden_Jackal_Tel_Aviv.jpg",
+      "creator": "JulianAlper",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: JulianAlper · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Golden_Jackal_Tel_Aviv.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של תן זהוב",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 265817,
+      "dimensions": [
+        960,
+        853
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Indian-Crested-Porcupine",
+      "page": "60-Nature/Mammals/Indian-Crested-Porcupine.md",
+      "name_he": "דורבן מצוי",
+      "scientific_name": "Hystrix indica",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Indian_crested_porcupine_(Hystrix_indica).jpg/960px-Indian_crested_porcupine_(Hystrix_indica).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Indian_crested_porcupine_(Hystrix_indica).jpg",
+      "creator": "Davidvraju",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: Davidvraju · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Indian_crested_porcupine_(Hystrix_indica).jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של דורבן מצוי",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 207776,
+      "dimensions": [
+        960,
+        652
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Levant-Water-Frog",
+      "page": "60-Nature/Mammals/Levant-Water-Frog.md",
+      "name_he": "צפרדע נחלים",
+      "scientific_name": "Pelophylax bedriagae",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Pelophylax_bedriagae.jpg/960px-Pelophylax_bedriagae.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pelophylax_bedriagae.jpg",
+      "creator": "DinaKuzia",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: DinaKuzia · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pelophylax_bedriagae.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של צפרדע נחלים",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 223372,
+      "dimensions": [
+        960,
+        711
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Mountain-Gazelle",
+      "page": "60-Nature/Mammals/Mountain-Gazelle.md",
+      "name_he": "צבי ישראלי",
+      "scientific_name": "Gazella gazella",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Gazella_gazella_gazella.jpg/960px-Gazella_gazella_gazella.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gazella_gazella_gazella.jpg",
+      "creator": "מינוזיג",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: מינוזיג · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gazella_gazella_gazella.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של צבי ישראלי",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 140059,
+      "dimensions": [
+        960,
+        640
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Plain-Tiger",
+      "page": "60-Nature/Mammals/Plain-Tiger.md",
+      "name_he": "דנאית הדורה",
+      "scientific_name": "Danaus chrysippus",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Danaus_chrysippus_butterfly.jpg/960px-Danaus_chrysippus_butterfly.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Danaus_chrysippus_butterfly.jpg",
+      "creator": "The open draft",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: The open draft · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Danaus_chrysippus_butterfly.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של דנאית הדורה",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 51636,
+      "dimensions": [
+        960,
+        641
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Rock-Hyrax",
+      "page": "60-Nature/Mammals/Rock-Hyrax.md",
+      "name_he": "שפן סלע",
+      "scientific_name": "Procavia capensis",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Procavia_capensis_syriaca.jpg/960px-Procavia_capensis_syriaca.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Procavia_capensis_syriaca.jpg",
+      "creator": "מינוזיג",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: מינוזיג · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Procavia_capensis_syriaca.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של שפן סלע",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 156994,
+      "dimensions": [
+        960,
+        640
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Southern-White-Breasted-Hedgehog",
+      "page": "60-Nature/Mammals/Southern-White-Breasted-Hedgehog.md",
+      "name_he": "קיפוד מצוי",
+      "scientific_name": "Erinaceus concolor",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Erinaceus_concolor_202662874.jpg/960px-Erinaceus_concolor_202662874.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Erinaceus_concolor_202662874.jpg",
+      "creator": "Jan Ebr",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit_markdown": "*צילום: Jan Ebr · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Erinaceus_concolor_202662874.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*",
+      "alt_he": "צילום של קיפוד מצוי",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 205662,
+      "dimensions": [
+        960,
+        889
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Striped-Hyena",
+      "page": "60-Nature/Mammals/Striped-Hyena.md",
+      "name_he": "צבוע מפוספס",
+      "scientific_name": "Hyaena hyaena",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/%D7%A8%D7%95%D7%AA%D7%99_%D7%94%D7%A6%D7%91%D7%95%D7%A2%D7%94.jpg/960px-%D7%A8%D7%95%D7%AA%D7%99_%D7%94%D7%A6%D7%91%D7%95%D7%A2%D7%94.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D7%A8%D7%95%D7%AA%D7%99_%D7%94%D7%A6%D7%91%D7%95%D7%A2%D7%94.jpg",
+      "creator": "Ariel Fields",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: Ariel Fields · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D7%A8%D7%95%D7%AA%D7%99_%D7%94%D7%A6%D7%91%D7%95%D7%A2%D7%94.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של צבוע מפוספס",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 153065,
+      "dimensions": [
+        960,
+        741
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Two-Tailed-Pasha",
+      "page": "60-Nature/Mammals/Two-Tailed-Pasha.md",
+      "name_he": "קיסרית הקטלב",
+      "scientific_name": "Charaxes jasius",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Charaxes_jasius_741812953.jpg/960px-Charaxes_jasius_741812953.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Charaxes_jasius_741812953.jpg",
+      "creator": "João Valença",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: João Valença · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Charaxes_jasius_741812953.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של קיסרית הקטלב",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 361661,
+      "dimensions": [
+        960,
+        1280
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Aleppo-Pine",
+      "page": "60-Nature/Plants/Aleppo-Pine.md",
+      "name_he": "אורן ירושלים",
+      "scientific_name": "Pinus halepensis",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Pinus_halepensis_kz01.jpg/960px-Pinus_halepensis_kz01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pinus_halepensis_kz01.jpg",
+      "creator": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: Krzysztof Ziarnek, Kenraiz · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pinus_halepensis_kz01.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של אורן ירושלים",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 273415,
+      "dimensions": [
+        960,
+        1344
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Caper",
+      "page": "60-Nature/Plants/Caper.md",
+      "name_he": "צלף קוצני במובן הרחב",
+      "scientific_name": "Capparis spinosa s.l.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Capparis_Spinosa.jpg/960px-Capparis_Spinosa.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Capparis_Spinosa.jpg",
+      "creator": "Roberto Ricci",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: Roberto Ricci · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Capparis_Spinosa.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של צלף קוצני במובן הרחב",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 140965,
+      "dimensions": [
+        960,
+        720
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Carob",
+      "page": "60-Nature/Plants/Carob.md",
+      "name_he": "חרוב מצוי",
+      "scientific_name": "Ceratonia siliqua",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Ceratonia_siliqua_kz4.jpg/960px-Ceratonia_siliqua_kz4.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ceratonia_siliqua_kz4.jpg",
+      "creator": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: Krzysztof Ziarnek, Kenraiz · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ceratonia_siliqua_kz4.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של חרוב מצוי",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 282554,
+      "dimensions": [
+        960,
+        640
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Crown-Anemone",
+      "page": "60-Nature/Plants/Crown-Anemone.md",
+      "name_he": "כלנית מצויה",
+      "scientific_name": "Anemone coronaria",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Anemone-Coronaria-MK-ZE-Calanit001.jpg/960px-Anemone-Coronaria-MK-ZE-Calanit001.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anemone-Coronaria-MK-ZE-Calanit001.jpg",
+      "creator": "MathKnight וצחי אבנור",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: MathKnight וצחי אבנור · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anemone-Coronaria-MK-ZE-Calanit001.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של כלנית מצויה",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 94138,
+      "dimensions": [
+        960,
+        977
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Fig",
+      "page": "60-Nature/Plants/Fig.md",
+      "name_he": "תאנה",
+      "scientific_name": "Ficus carica",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Ficus_carica._Figal.jpg/960px-Ficus_carica._Figal.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ficus_carica._Figal.jpg",
+      "creator": "SABENCIA Guillermo César Ruiz",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: SABENCIA Guillermo César Ruiz · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ficus_carica._Figal.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של תאנה",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 255627,
+      "dimensions": [
+        960,
+        720
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Honeysuckle",
+      "page": "60-Nature/Plants/Honeysuckle.md",
+      "name_he": "יערה איטלקית",
+      "scientific_name": "Lonicera etrusca",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Lonicera_etrusca_2017-04-30_8857.jpg/960px-Lonicera_etrusca_2017-04-30_8857.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lonicera_etrusca_2017-04-30_8857.jpg",
+      "creator": "Salicyna",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: Salicyna · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lonicera_etrusca_2017-04-30_8857.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של יערה איטלקית",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 134204,
+      "dimensions": [
+        960,
+        720
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Mastic",
+      "page": "60-Nature/Plants/Mastic.md",
+      "name_he": "אלת המסטיק",
+      "scientific_name": "Pistacia lentiscus",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Pistacia_lentiscus._Llentiscu.jpg/960px-Pistacia_lentiscus._Llentiscu.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pistacia_lentiscus._Llentiscu.jpg",
+      "creator": "SABENCIA Guillermo César Ruiz",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: SABENCIA Guillermo César Ruiz · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pistacia_lentiscus._Llentiscu.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של אלת המסטיק",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 244698,
+      "dimensions": [
+        960,
+        720
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Olive",
+      "page": "60-Nature/Plants/Olive.md",
+      "name_he": "זית אירופי",
+      "scientific_name": "Olea europaea",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Olive_leaves_and_fruit.jpg/960px-Olive_leaves_and_fruit.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Olive_leaves_and_fruit.jpg",
+      "creator": "Prahlad balaji",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: Prahlad balaji · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Olive_leaves_and_fruit.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של זית אירופי",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 315041,
+      "dimensions": [
+        960,
+        671
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Palestine-Oak",
+      "page": "60-Nature/Plants/Palestine-Oak.md",
+      "name_he": "אלון מצוי",
+      "scientific_name": "Quercus calliprinos",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Quercus_calliprinos.jpg/960px-Quercus_calliprinos.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Quercus_calliprinos.jpg",
+      "creator": "Davidbena",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: Davidbena · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quercus_calliprinos.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של אלון מצוי",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 407665,
+      "dimensions": [
+        960,
+        640
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Persian-Cyclamen",
+      "page": "60-Nature/Plants/Persian-Cyclamen.md",
+      "name_he": "רקפת מצויה",
+      "scientific_name": "Cyclamen persicum",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Cyclamen_persicum_-_Persian_cyclamen.jpg/960px-Cyclamen_persicum_-_Persian_cyclamen.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cyclamen_persicum_-_Persian_cyclamen.jpg",
+      "creator": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: Zeynel Cebeci · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cyclamen_persicum_-_Persian_cyclamen.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של רקפת מצויה",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 297448,
+      "dimensions": [
+        960,
+        661
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Sea-Squill",
+      "page": "60-Nature/Plants/Sea-Squill.md",
+      "name_he": "חצב מצוי",
+      "scientific_name": "Drimia aphylla",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Drimia_aphylla_kz02.jpg/960px-Drimia_aphylla_kz02.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Drimia_aphylla_kz02.jpg",
+      "creator": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: Krzysztof Ziarnek, Kenraiz · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Drimia_aphylla_kz02.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של חצב מצוי",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 144932,
+      "dimensions": [
+        960,
+        640
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Stevens-Colchicum",
+      "page": "60-Nature/Plants/Stevens-Colchicum.md",
+      "name_he": "סתוונית היורה",
+      "scientific_name": "Colchicum stevenii",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Colchicum_stevenii.JPG/960px-Colchicum_stevenii.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Colchicum_stevenii.JPG",
+      "creator": "איתן פרמן",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit_markdown": "*צילום: איתן פרמן · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colchicum_stevenii.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*",
+      "alt_he": "צילום של סתוונית היורה",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 321188,
+      "dimensions": [
+        960,
+        759
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Coin-Marked-Snake",
+      "page": "60-Nature/Reptiles/Coin-Marked-Snake.md",
+      "name_he": "זעמן מטבעות",
+      "scientific_name": "Hemorrhois nummifer",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Hemorrhois_nummifer.JPG/960px-Hemorrhois_nummifer.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hemorrhois_nummifer.JPG",
+      "creator": "Musa geçit",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit_markdown": "*צילום: Musa geçit · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hemorrhois_nummifer.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*",
+      "alt_he": "צילום של זעמן מטבעות",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 214791,
+      "dimensions": [
+        960,
+        539
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Common-Chameleon",
+      "page": "60-Nature/Reptiles/Common-Chameleon.md",
+      "name_he": "זיקית ים־תיכונית",
+      "scientific_name": "Chamaeleo chamaeleon",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Chameleon_in_close-up.jpg/960px-Chameleon_in_close-up.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chameleon_in_close-up.jpg",
+      "creator": "Mkrc85",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: Mkrc85 · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chameleon_in_close-up.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של זיקית ים־תיכונית",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 190954,
+      "dimensions": [
+        960,
+        1440
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Common-Rock-Agama",
+      "page": "60-Nature/Reptiles/Common-Rock-Agama.md",
+      "name_he": "חרדון מצוי",
+      "scientific_name": "Laudakia vulgaris",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Laudakia_vulgaris.jpg/960px-Laudakia_vulgaris.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Laudakia_vulgaris.jpg",
+      "creator": "peterwchen",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit_markdown": "*צילום: peterwchen · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Laudakia_vulgaris.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*",
+      "alt_he": "צילום של חרדון מצוי",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 255836,
+      "dimensions": [
+        960,
+        720
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Dwarf-Skink",
+      "page": "60-Nature/Reptiles/Dwarf-Skink.md",
+      "name_he": "חומט גמד",
+      "scientific_name": "Ablepharus rueppellii",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Ablepharus_Rueppellii_(young).JPG/960px-Ablepharus_Rueppellii_(young).JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ablepharus_Rueppellii_(young).JPG",
+      "creator": "HLron",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: HLron · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ablepharus_Rueppellii_(young).JPG) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של חומט גמד",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 120029,
+      "dimensions": [
+        960,
+        523
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Fan-Fingered-Gecko",
+      "page": "60-Nature/Reptiles/Fan-Fingered-Gecko.md",
+      "name_he": "מניפנית מצויה",
+      "scientific_name": "Ptyodactylus guttatus",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Ptyodactylus_guttatus_28582049.jpg/960px-Ptyodactylus_guttatus_28582049.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ptyodactylus_guttatus_28582049.jpg",
+      "creator": "Nasser Halaweh",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit_markdown": "*צילום: Nasser Halaweh · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ptyodactylus_guttatus_28582049.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*",
+      "alt_he": "צילום של מניפנית מצויה",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 206960,
+      "dimensions": [
+        960,
+        720
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Large-Whip-Snake",
+      "page": "60-Nature/Reptiles/Large-Whip-Snake.md",
+      "name_he": "זעמן שחור",
+      "scientific_name": "Dolichophis jugularis",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Portrait_of_Dolichophis_jugularis.jpg/960px-Portrait_of_Dolichophis_jugularis.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Dolichophis_jugularis.jpg",
+      "creator": "Thereptilehun",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: Thereptilehun · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Dolichophis_jugularis.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של זעמן שחור",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 88813,
+      "dimensions": [
+        960,
+        640
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Mediterranean-House-Gecko",
+      "page": "60-Nature/Reptiles/Mediterranean-House-Gecko.md",
+      "name_he": "שממית בתים",
+      "scientific_name": "Hemidactylus turcicus",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Hemidactylus_turcicus_from_below.jpg/960px-Hemidactylus_turcicus_from_below.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hemidactylus_turcicus_from_below.jpg",
+      "creator": "Ijon",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown": "*צילום: Ijon · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hemidactylus_turcicus_from_below.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "alt_he": "צילום של שממית בתים",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 226866,
+      "dimensions": [
+        960,
+        720
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Snake-Eyed-Lizard",
+      "page": "60-Nature/Reptiles/Snake-Eyed-Lizard.md",
+      "name_he": "לטאה זריזה",
+      "scientific_name": "Ophisops elegans",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Ophisops_elegans_CBTha004.JPG/960px-Ophisops_elegans_CBTha004.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ophisops_elegans_CBTha004.JPG",
+      "creator": "Donkey shot",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit_markdown": "*צילום: Donkey shot · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ophisops_elegans_CBTha004.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*",
+      "alt_he": "צילום של לטאה זריזה",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 348017,
+      "dimensions": [
+        960,
+        1280
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Spur-Thighed-Tortoise",
+      "page": "60-Nature/Reptiles/Spur-Thighed-Tortoise.md",
+      "name_he": "צב יבשה מצוי",
+      "scientific_name": "Testudo graeca",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Testudo_graeca.jpg/960px-Testudo_graeca.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Testudo_graeca.jpg",
+      "creator": "Guy Haimovitch",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit_markdown": "*צילום: Guy Haimovitch · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Testudo_graeca.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*",
+      "alt_he": "צילום של צב יבשה מצוי",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 145636,
+      "dimensions": [
+        960,
+        720
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; זיהוי טקסונומי לפי תיאור דף המקור והערך, אינו זיהוי מומחה עצמאי."
+    },
+    {
+      "entry_id": "Jerusalem-Colchicum",
+      "page": "60-Nature/Plants/Jerusalem-Colchicum.md",
+      "name_he": "סתוונית ירושלים",
+      "scientific_name": "Colchicum hierosolymitanum",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Colchicum_hierosolymitanum_1.jpg/960px-Colchicum_hierosolymitanum_1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Colchicum_hierosolymitanum_1.jpg",
+      "creator": "Gideon Pisanty (Gidip) גדעון פיזנטי",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "credit_markdown": "*צילום: Gideon Pisanty (Gidip) גדעון פיזנטי · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colchicum_hierosolymitanum_1.jpg) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).*",
+      "alt_he": "פרחים של סתוונית ירושלים",
+      "verified_on": "2026-12-01",
+      "status": "DONE",
+      "action": "ADDED",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "bytes": 230000,
+      "dimensions": [
+        960,
+        1201
+      ],
+      "visual_match": "PASS",
+      "verification_provenance": "דף Commons נבדק; GET ישיר פוענח ונצפה; הזיהוי מבוסס על דף המקור ואינו זיהוי מומחה עצמאי."
+    }
+  ],
+  "unverified_candidates": [
+    {
+      "entry_id": "Green-Toad",
+      "page": "60-Nature/Mammals/Green-Toad.md",
+      "name_he": "קרפדה ירוקה",
+      "scientific_name": "Bufotes viridis",
+      "candidate_image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Bufotes_viridis.jpg/800px-Bufotes_viridis.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bufotes_viridis.jpg",
+      "candidate_creator": "Aleksandar Đukić",
+      "candidate_license": "CC BY-SA 4.0",
+      "candidate_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_markdown_proposed": "*צילום: Aleksandar Đukić · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bufotes_viridis.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*",
+      "status": "BLOCKED",
+      "action": "DO_NOT_PUBLISH",
+      "image_http": null,
+      "visual_match": "NOT_TESTED",
+      "source_verification": "Recovered prior candidate mapping; no new source validation yet.",
+      "verification_date": null,
+      "reason": "המועמדת צולמה בסרביה, וקיים ספק טקסונומי לגבי ייצוג האוכלוסייה המקומית; נדרש אימות נוסף."
+    },
+    {
+      "entry_id": "Levantine-Blind-Snake",
+      "page": "60-Nature/Reptiles/Levantine-Blind-Snake.md",
+      "name_he": "נחשיל מצוי",
+      "scientific_name": "Xerotyphlops syriacus",
+      "candidate_image_url": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Xerotyphlops_syriacus_28582530.jpg",
+      "candidate_creator": "Nasser Halaweh",
+      "candidate_license": "CC BY 4.0",
+      "candidate_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit_markdown_proposed": "*צילום: Nasser Halaweh · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xerotyphlops_syriacus_28582530.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*",
+      "status": "BLOCKED",
+      "action": "DO_NOT_PUBLISH",
+      "image_http": null,
+      "visual_match": "NOT_TESTED",
+      "source_verification": "Prior mapping withheld exact species identification; no candidate direct image URL; do not publish without taxonomic confirmation.",
+      "verification_date": null,
+      "reason": "נמצאה חלופה שדף המקור שלה כולל שני שמות טקסונומיים שונים; טרם הוכרעה התאמת הזיהוי.",
+      "alternative_source": "https://commons.wikimedia.org/wiki/File:Xerotyphlops_syriacus_28582530.jpg"
+    }
+  ],
+  "instruction": "Only items are publication-approved; KEEP_EXISTING means no changes. Never integrate unverified_candidates.",
+  "scope_note": "כולל סתוונית ירושלים שנוספה מאז מיפוי הבסיס.",
+  "scope_mapping": [
+    {
+      "page": "60-Nature/Birds/Common-Kestrel.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Birds/Common-Swift.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Birds/Eurasian-Blackbird.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Birds/Eurasian-Coot.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Birds/Eurasian-Moorhen.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Birds/Hoopoe.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Birds/House-Sparrow.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Birds/Palestine-Sunbird.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Birds/Spur-Winged-Lapwing.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Birds/Syrian-Woodpecker.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Birds/Tristrams-Starling.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Birds/White-Throated-Kingfisher.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Mammals/Golden-Jackal.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Mammals/Green-Toad.md",
+      "status": "BLOCKED"
+    },
+    {
+      "page": "60-Nature/Mammals/Indian-Crested-Porcupine.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Mammals/Levant-Water-Frog.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Mammals/Mountain-Gazelle.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Mammals/Plain-Tiger.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Mammals/Rock-Hyrax.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Mammals/Southern-White-Breasted-Hedgehog.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Mammals/Striped-Hyena.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Mammals/Two-Tailed-Pasha.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Plants/Aleppo-Pine.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Plants/Caper.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Plants/Carob.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Plants/Crown-Anemone.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Plants/Fig.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Plants/Honeysuckle.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Plants/Jerusalem-Colchicum.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Plants/Mastic.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Plants/Olive.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Plants/Palestine-Oak.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Plants/Persian-Cyclamen.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Plants/Sea-Squill.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Plants/Stevens-Colchicum.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Reptiles/Coin-Marked-Snake.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Reptiles/Common-Chameleon.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Reptiles/Common-Rock-Agama.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Reptiles/Dwarf-Skink.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Reptiles/Fan-Fingered-Gecko.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Reptiles/Large-Whip-Snake.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Reptiles/Levantine-Blind-Snake.md",
+      "status": "BLOCKED"
+    },
+    {
+      "page": "60-Nature/Reptiles/Mediterranean-House-Gecko.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Reptiles/Snake-Eyed-Lizard.md",
+      "status": "IMAGE_PRESENT"
+    },
+    {
+      "page": "60-Nature/Reptiles/Spur-Thighed-Tortoise.md",
+      "status": "IMAGE_PRESENT"
+    }
+  ]
+}
