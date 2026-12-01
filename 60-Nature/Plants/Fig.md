@@ -34,7 +34,7 @@ tags: [nature, plants, jerusalem]
 
 ## תרבות ומסורת
 
-התאנה נמנית עם שבעת המינים ומזוהה עם חקלאות מסורתית.
+התאנה נמנית עם שבעת המינים ומזוהה עם חקלאות מסורתית. בנבואת מיכה, הישיבה של כל אדם תחת גפנו ותחת תאנתו מציירת תמונה של ביטחון ושלווה.
 
 ## שימו לב בשטח
 
@@ -46,6 +46,7 @@ tags: [nature, plants, jerusalem]
 
 ## מקורות
 
+- [ויקיטקסט, מיכה פרק ד](https://he.wikisource.org/wiki/מיכה_ד) — הגפן והתאנה בדימוי השלום.
 - [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI, עותק ארכיוני](https://web.archive.org/web/20251029143801id_/https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 24, 48, בוסתנים וצמחי קירות.
 - [קק״ל, צמח השדה: תאנה](https://www.kkl.org.il/wild-flower/plants/435.aspx) — תיאור העלה והפגה.
 - [קק״ל: פיקוס התאנה, עצי ישראל](https://www.kkl.org.il/education/youth-and-education/study-materials-for-teachers/trees-and-tubishvat/trees_of_israel/israel_posters_and_podcasts/fig/) — מאפייני העץ והמונח פגה
