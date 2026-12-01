@@ -11,7 +11,7 @@ const RouteIndex: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProp
     .sort((left, right) => (left.slug ?? "").localeCompare(right.slug ?? ""))
 
   return (
-    <ul class="route-index">
+    <ol class="route-index">
       {routes.map((file) => (
         <li>
           <a href={resolveRelative(slug, file.slug!)} class="internal">
@@ -19,7 +19,7 @@ const RouteIndex: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProp
           </a>
         </li>
       ))}
-    </ul>
+    </ol>
   )
 }
 

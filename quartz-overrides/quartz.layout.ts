@@ -4,8 +4,8 @@ import siteConfig from "./site.config.json"
 
 const travelExplorer = Component.Explorer({
   title: siteConfig.explorerTitle,
-  filterFn: (node) =>
-    node.slugSegment !== "tags" && !siteConfig.hiddenTopLevel.includes(node.slugSegment),
+  // Quartz serializes this callback for the browser, so it cannot close over siteConfig.
+  filterFn: (node) => !["tags", "Templates", "assets"].includes(node.slugSegment),
 })
 
 const breadcrumbs = Component.Breadcrumbs({

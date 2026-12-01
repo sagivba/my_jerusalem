@@ -149,10 +149,16 @@
 
       .explorer {
         direction: rtl;
-        position: absolute;
+        position: relative;
         min-block-size: 0;
-        order: initial;
+        order: -1;
         overflow: visible;
+        flex: 0 0 44px;
+
+        .mobile-explorer {
+          inline-size: 44px;
+          block-size: 44px;
+        }
 
         .explorer-content {
           position: fixed;
@@ -204,15 +210,26 @@
     }
 
     .page-title {
-      flex: 0 1 auto;
-      overflow: hidden;
+      flex: 1 1 auto;
+      min-inline-size: 0;
+      font-size: clamp(1.15rem, 5vw, 1.6rem);
       margin-inline-end: auto;
     }
 
     .page-header {
-      display: flex;
-      align-items: center;
+      display: block;
       margin: 0;
+    }
+
+    // The Explorer provides the mobile navigation; keep the desktop shortcuts on desktop.
+    .page-header .primary-navigation {
+      display: none;
+    }
+
+    .route-index {
+      padding-inline-start: 1.5rem;
+      padding-inline-end: 0;
+      line-height: 1.65;
     }
 
     .center {
