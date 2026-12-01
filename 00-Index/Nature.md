@@ -43,6 +43,15 @@ tags: [index, nature]
 - [[Armon-Hanatziv-Promenade|טיילת ארמון הנציב]]
 - [[Mount-Scopus-Viewpoint|תצפית הר הצופים]]
 
+## נוף ותהליכים טבעיים
+
+- [[Jerusalem-Hills-Geology|היווצרות הרי ירושלים]]
+- [[Jerusalem-Rock-Types|סלעי ירושלים]] · [[Jerusalem-Fossils|מאובנים]] · [[Jerusalem-Karst|קרסט ומערות]]
+- [[Jerusalem-Geomorphology|רכסים ועמקים]] · [[Jerusalem-Hydrogeology|מי תהום וניקוז]] · [[Jerusalem-Springs|מעיינות]] · [[Jerusalem-Soils|קרקעות]]
+- [[Jerusalem-Mediterranean-Woodland|חורש ים־תיכוני]] · [[Jerusalem-Desert-Transition|המעבר למדבר]] · [[Jerusalem-Urban-Ecology|אקולוגיה עירונית]] · [[Jerusalem-Ecological-Corridors|מסדרונות אקולוגיים]]
+- [[Jerusalem-Terraced-Landscape|טרסות וחקלאות הררית]] · [[Jerusalem-Human-Landscape|חציבה ועיור]] · [[Jerusalem-Forest-Dynamics|יערות, אש ומינים פולשים]] · [[Jerusalem-Nature-Conservation|שימור וניטור]]
+- [[Jerusalem-Natural-History-and-Settlement|הסביבה והיווצרות ירושלים]]
+
 ## מקורות
 
 - [עמק הצבאים: בתי הגידול והמינים](https://www.gazelle-valley.com/our-ecosystem/).
