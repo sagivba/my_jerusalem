@@ -1,7 +1,7 @@
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { resolveRelative } from "../util/path"
 
-import { noteTitle, publicAtlas } from "./atlasData"
+import { noteTitle, publicAtlas, routeIsPreview, routeStopCount } from "./atlasData"
 
 const RouteIndex: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps) => {
   const slug = fileData.slug
@@ -11,13 +11,21 @@ const RouteIndex: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProp
 
   return (
     <ol class="route-index">
-      {routes.map((file) => (
-        <li>
-          <a href={resolveRelative(slug, file.slug)} class="internal">
-            {noteTitle(file)}
-          </a>
-        </li>
-      ))}
+      {routes.map((file) => {
+        const stops = routeStopCount(file)
+        const preview = routeIsPreview(file)
+        return (
+          <li>
+            <a href={resolveRelative(slug, file.slug)} class="internal">
+              {noteTitle(file)}
+            </a>
+            <span class="atlas-route-row-meta">
+              {preview && <strong>גרסה מוקדמת</strong>}
+              {stops !== undefined && <span><bdi>{stops}</bdi> תחנות</span>}
+            </span>
+          </li>
+        )
+      })}
     </ol>
   )
 }

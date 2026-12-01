@@ -1,5 +1,6 @@
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
+import { AtlasPageHeading, AtlasRouteSummary } from "./quartz/components/atlasPages"
 import siteConfig from "./site.config.json"
 
 const travelExplorer = Component.Explorer({
@@ -39,23 +40,24 @@ export const sharedPageComponents: SharedLayout = {
 export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
     breadcrumbs,
+    AtlasPageHeading,
     Component.ArticleTitle(),
+    AtlasRouteSummary,
     Component.VisitStatus(),
-    Component.ContentMeta({ separator: "·" }),
+    Component.ContentMeta({ showComma: false }),
     Component.TagList(),
-    Component.RouteIndex(),
     Component.RouteMap(),
   ],
   left: [travelExplorer],
   right: [
-    Component.Graph(),
     Component.DesktopOnly(Component.TableOfContents()),
+    Component.Graph(),
     Component.Backlinks(),
   ],
 }
 
 export const defaultListPageLayout: PageLayout = {
-  beforeBody: [breadcrumbs, Component.ArticleTitle(), Component.ContentMeta({ separator: "·" })],
+  beforeBody: [breadcrumbs, Component.ArticleTitle(), Component.ContentMeta({ showComma: false })],
   left: [travelExplorer],
   right: [],
 }

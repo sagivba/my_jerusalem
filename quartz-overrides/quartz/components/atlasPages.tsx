@@ -1,0 +1,42 @@
+import type { QuartzComponent } from "./types"
+import { atlasSlugs, routeIsPreview, routeStopCount } from "./atlasData"
+import type { FullSlug } from "../util/path"
+
+const categorySlugs = new Set<FullSlug>([
+  atlasSlugs.places, atlasSlugs.routes, atlasSlugs.architecture, atlasSlugs.nature,
+])
+
+export function isAtlasCategory(slug: FullSlug | undefined) {
+  return slug !== undefined && categorySlugs.has(slug)
+}
+
+export const AtlasPageHeading: QuartzComponent = ({ fileData }) => {
+  const slug = fileData.slug
+  if (!slug || slug === atlasSlugs.home) return null
+  const section = slug.split("/")[0]
+  const themes: Record<string, string> = {
+    "01-Destination": fileData.frontmatter?.type === "place" ? "מקומות ושכונות" : "היסטוריה ואדריכלות",
+    "02-Day-Trips": "סביב ירושלים",
+    "60-Nature": "טבע בירושלים",
+    "70-People": "אנשים בירושלים",
+    "80-Routes": "מסלולי הליכה",
+  }
+  const label = isAtlasCategory(slug) || slug === atlasSlugs.knowledge ? "מפת הידע" : themes[section]
+  return label ? <p class="atlas-page-kicker">{label}</p> : null
+}
+
+export const AtlasRouteSummary: QuartzComponent = ({ fileData }) => {
+  const slug = fileData.slug
+  if (!slug?.startsWith("80-Routes/") || fileData.frontmatter?.type !== "route") return null
+  const note = { ...fileData, slug }
+  const stops = routeStopCount(note)
+  const preview = routeIsPreview(note)
+  if (!preview && stops === undefined) return null
+
+  return (
+    <div class="atlas-route-summary">
+      {preview && <strong>גרסה מוקדמת · תנאי גישה טעונים בדיקה</strong>}
+      {stops !== undefined && <span><bdi>{stops}</bdi> תחנות</span>}
+    </div>
+  )
+}

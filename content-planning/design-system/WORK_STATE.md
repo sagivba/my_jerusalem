@@ -12,3 +12,10 @@
 - Stage 2 local checks passed. The canonical data used for the home and catalog contains 248 knowledge notes, 175 places, 19 routes and 61 nature notes. The built catalog contains exactly 248 unique matching links. All 21 home links resolve, including the five Destination section anchors. The numbered route list retains the same 19 route IDs.
 - Quartz Node 24 build passed. All 38 utility and atlas fixture tests passed. A separate throwaway build included one eligible note and excluded one draft, with the corresponding dashboard, catalog and search-index changes. Chromium checked both themes at 320, 360, 390, 768, 800, 1024, 1200 and 1440 px.
 - Next: verify this PR's CI and deployment, then continue to internal templates against the deployed revision.
+
+## Stage 3 checkpoint
+
+- Stage 2 merged in PR #41 at `b8d6ba40f65f504444360769cc4eb43f233616db`. GitHub Pages run 46620373144 passed and the live homepage counters and catalog were checked.
+- Stage 3 applies the shared design to the category indexes, catalog, numbered route list, articles, route detail, tables and native Quartz search. The reading column, native TOC, Graph and Backlinks are retained where applicable. Verified and early-version route pages retain the existing Leaflet map, links, stop order and elevation profile.
+- Local build, TypeScript check and 38 tests passed. 312 generated HTML paths reconcile against baseline (the catalog is the only new path). The audit checked 12,352 internal links and fragments. All 19 listed routes reconcile with the source coordinates, stop order and profile assets. The protected corpus, runtime pin, Pages workflow and build scripts match the recovery commit.
+- Chromium interaction evidence covers navigation, search, Explorer, theme, TOC, Backlinks, Graph, direct links and browser history, the existing Leaflet map and elevation profiles, and reflow with 200% text sizing. Merge and live deployment are tracked by this stage's pull request.

@@ -363,7 +363,11 @@ html:root {
   }
 
   > #quartz-body {
-    .content-meta { color: var(--atlas-muted); }
+    .content-meta {
+      color: var(--atlas-muted);
+
+      time + span::before { content: " · "; }
+    }
 
     .center article {
       font-size: 1.0625rem;
