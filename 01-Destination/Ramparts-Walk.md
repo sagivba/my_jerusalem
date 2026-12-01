@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 בטיילת החומות מביטים על ירושלים מן הצד ההפוך מזה שמכירים בסמטאות. מן הרחוב רואים פתח וחזית אחת בכל פעם. מעל החומה אפשר לראות יחד חצרות, גגות, כיפות ומבנים מחוץ לעיר, ולהבין את המרחקים שהחומה מפרידה או מחברת ביניהם.
 
+![הטיילת על החומה הצפונית ליד השער החדש](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/The_walls_of_the_old_city_of_jerusalem.JPG/960px-The_walls_of_the_old_city_of_jerusalem.JPG)
+
+*צילום: Lipaphotography · [מקור](https://commons.wikimedia.org/wiki/File:The_walls_of_the_old_city_of_jerusalem.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
 ## שתי תצפיות על גבול העיר
 
 הטיילת היא שימוש תיירותי מודרני במקטעים של [[Ottoman-City-Walls|החומה העות׳מאנית]]. החברה לפיתוח מזרח ירושלים, מפעילת האתר, מבחינה בין מקטע צפוני לדרומי, המזוהים עם סביבת [[Jaffa-Gate|שער יפו]]. כל מקטע פונה לחלק אחר של העיר. התיאור מתאים להבנת התצפיות. את נקודות הכניסה והיציאה בפועל יש לבדוק לפני הביקור.

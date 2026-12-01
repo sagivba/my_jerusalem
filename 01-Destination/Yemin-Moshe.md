@@ -11,6 +11,10 @@ recheck_before_visit: []
 
 הסמטאות של ימין משה יורדות במדרון שמעל [[Hinnom-Valley|גיא בן הינום]], מול חומות [[Old-City|העיר העתיקה]]. קל להתעכב כאן על בתי האבן ועל הנוף, אבל השכונה מספרת גם סיפור פחות גלוי לעין: מי גר כאן, מי נאלץ לעזוב, וכיצד שיקום של בניינים משנה גם את החברה שבתוכם.
 
+![שכונת ימין משה בירושלים](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/PikiWiki_Israel_12676_Yemin_Moshe_neighborhood_in_jerusalem.jpg/960px-PikiWiki_Israel_12676_Yemin_Moshe_neighborhood_in_jerusalem.jpg)
+
+*צילום: ד"ר אבישי טייכר · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_12676_Yemin_Moshe_neighborhood_in_jerusalem.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+
 ## שכונה חדשה ליד משכנות שאננים
 
 בשנת 1892 נחתם הסכם להקמת ימין משה על אדמות מפעל מונטיפיורי, שנים אחרי מותו. לפי מחקר שהתפרסם בכתב העת של בצלאל, המתחם חולק בין שתי חברות, ספרדית ואשכנזית. רחובות יהודית ונתן מזכירים את החלוקה הזו ואת האנשים שהונצחו בשמות הרחובות. [[Mishkenot-Shaananim|משכנות שאננים]], שנבנתה ב־1860, היא מתחם סמוך וקודם, ולא שם אחר לימין משה.

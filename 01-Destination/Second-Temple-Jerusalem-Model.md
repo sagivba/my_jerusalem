@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 ב[[Israel-Museum|מוזיאון ישראל]] אפשר לראות בבת אחת את העיר העליונה, הגיאיות ואת הרחבה הגדולה של הר הבית. הדגם מציע שחזור בקנה מידה 1:50 של ירושלים סביב שנת 66 לספירה, בתחילת המרד הגדול. גודלו מאפשר להשוות בין מבנה יחיד למערך עירוני שלם.
 
+![דגם ירושלים בימי הבית השני במוזיאון ישראל, במבט פנורמי מדרום־מערב](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Holyland_Jerusalem_model_panorama_from_southwest.jpg/960px-Holyland_Jerusalem_model_panorama_from_southwest.jpg)
+
+*צילום: Daniel Case · [מקור](https://commons.wikimedia.org/wiki/File:Holyland_Jerusalem_model_panorama_from_southwest.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).*
+
 ## מחפירה ומספר אל דגם
 
 המלונאי הנס קרוך יזם את הדגם והארכאולוג מיכאל אבי־יונה הנחה את השחזור. אווה אבי־יונה שרטטה תכניות וחזיתות. הצוות שילב ממצאי חפירות עם תיאורי יוסף בן מתתיהו ומקורות נוספים. יורם צפריר המשיך בעדכונים בעקבות תגליות. הדגם עמד תחילה במלון הולילנד והועבר למוזיאון בשנת 2006.
