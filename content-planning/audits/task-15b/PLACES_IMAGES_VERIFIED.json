@@ -5,26 +5,6 @@
   "scope": 187,
   "verified": [
     {
-      "entry_id": "Old-Shaare-Zedek-Hospital",
-      "path": "01-Destination/Old-Shaare-Zedek-Hospital.md",
-      "name_he": "שערי צדק הישן",
-      "source_url": "https://commons.wikimedia.org/wiki/File:116766_jerusalem_the_old_shaare_zedek_building_PikiWiki_Israel.jpg",
-      "creator": "israel zeller ישראל זלר",
-      "license": "CC BY 2.5",
-      "license_url": "https://creativecommons.org/licenses/by/2.5/",
-      "credit_markdown": "צילום: Zeller Zalmanson Pikiwiki Israel (ישראל זלר) · [מקור](https://commons.wikimedia.org/wiki/File:116766_jerusalem_the_old_shaare_zedek_building_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)",
-      "alt_he": "משקוף אבן מעוטר במגן דוד עגול בתוך מבנה שערי צדק הישן",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/116766_jerusalem_the_old_shaare_zedek_building_PikiWiki_Israel.jpg",
-      "checked_on": "2026-12-01",
-      "visual_match": "PASS_SOURCE_AND_VISIBLE_DETAIL",
-      "direct_image_availability": "PASS_DIRECT_RENDER; numeric HTTP code not exposed",
-      "status": "PARTIAL",
-      "implementation_allowed": false,
-      "selection_reason": "פרט אדריכלי פנימי; לא תחליף לצילום חזית לצורך ניווט. מקור מציין כתובת יפו 161; התמונה נפתחה ישירות והמשקוף זוהה.",
-      "implementation": "הוסף תמונה חיצונית עם הקרדיט לפי מדיניות המאגר; ללא קובץ בינארי. שמור תמונה קיימת מאומתת. רק אם implementation_allowed=true; אין להטמיע מועמדת.",
-      "reason": "Direct image retrieved and viewed, source and photograph license confirmed; rights for the interior decorative work and public accessibility were not independently confirmed. Not implemented."
-    },
-    {
       "entry_id": "Generali-Building",
       "path": "01-Destination/Generali-Building.md",
       "name_he": "בניין ג׳נרלי",
@@ -44,6 +24,186 @@
       "implementation": "הוסף תמונה חיצונית עם הקרדיט לפי מדיניות המאגר; ללא קובץ בינארי. שמור תמונה קיימת מאומתת. רק אם implementation_allowed=true; אין להטמיע מועמדת.",
       "image_type": "חזית",
       "rights_in_depicted_work": "Architecture and permanent outdoor sculpture; Wikimedia Commons freedom of panorama Israel, section 23"
+    },
+    {
+      "path": "01-Destination/Italian-Hospital.md",
+      "entry_id": "Italian-Hospital",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Italian_Hospital_in_Jerusalem_-_Ministry_of_Education_Lev_Ram_Building%2C_Jerusalem%2C_Israel_03.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/The_Italian_Hospital_in_Jerusalem_-_Ministry_of_Education_Lev_Ram_Building%2C_Jerusalem%2C_Israel_03.jpg",
+      "creator": "Hoshvilim",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_he": "חזית בית החולים האיטלקי ומגדל האבן הגבוה",
+      "dimensions": [
+        2816,
+        1880
+      ],
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "status": "IMPLEMENTED",
+      "implementation_allowed": true,
+      "checked_on": "2026-12-01",
+      "evidence": "Commons imageinfo metadata, HTTP 200 image/jpeg, Pillow decode and visual inspection; exterior or historic architectural subject."
+    },
+    {
+      "path": "01-Destination/Old-Shaare-Zedek-Hospital.md",
+      "entry_id": "Old-Shaare-Zedek-Hospital",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shaare_Tzedek_-_Bet_Reshut_Hashidur_-_Jerusalem.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Shaare_Tzedek_-_Bet_Reshut_Hashidur_-_Jerusalem.jpg",
+      "creator": "Rimonah Traub",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_he": "חזית בית החולים שערי צדק הישן מאחורי גדר ושער",
+      "dimensions": [
+        4000,
+        3000
+      ],
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "status": "IMPLEMENTED",
+      "implementation_allowed": true,
+      "checked_on": "2026-12-01",
+      "evidence": "Commons imageinfo metadata, HTTP 200 image/jpeg, Pillow decode and visual inspection; exterior or historic architectural subject."
+    },
+    {
+      "path": "01-Destination/Batei-Broida.md",
+      "entry_id": "Batei-Broida",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Batei_Broida.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Batei_Broida.jpg",
+      "creator": "Netanel_h",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_he": "שער אבן מקושת במתחם בתי ברוידא",
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "status": "IMPLEMENTED",
+      "implementation_allowed": true,
+      "checked_on": "2026-12-01",
+      "evidence": "Commons imageinfo metadata, HTTP 200 image/jpeg, Pillow decode and visual inspection; exterior or historic architectural subject."
+    },
+    {
+      "path": "01-Destination/Batei-Rand.md",
+      "entry_id": "Batei-Rand",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D7%A9%D7%9B%D7%95%D7%A0%D7%AA_%D7%91%D7%AA%D7%99_%D7%A8%D7%90%D7%A0%D7%93.JPG",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%9B%D7%95%D7%A0%D7%AA_%D7%91%D7%AA%D7%99_%D7%A8%D7%90%D7%A0%D7%93.JPG",
+      "creator": "Wisey6",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_he": "חצר בתי ראנד ושורת מבני האבן",
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "status": "IMPLEMENTED",
+      "implementation_allowed": true,
+      "checked_on": "2026-12-01",
+      "evidence": "Commons imageinfo metadata, HTTP 200 image/jpeg, Pillow decode and visual inspection; exterior or historic architectural subject."
+    },
+    {
+      "path": "01-Destination/Beit-Mahanayim.md",
+      "entry_id": "Beit-Mahanayim",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13131_Mahanaim_House_in_Jerusalem.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/PikiWiki_Israel_13131_Mahanaim_House_in_Jerusalem.jpg",
+      "creator": "צילום:דר אבישי טייכר",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt_he": "חזית בית מחניים ופתח המבנה",
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "status": "IMPLEMENTED",
+      "implementation_allowed": true,
+      "checked_on": "2026-12-01",
+      "evidence": "Commons imageinfo metadata, HTTP 200 image/jpeg, Pillow decode and visual inspection; exterior or historic architectural subject."
+    },
+    {
+      "path": "01-Destination/Absaloms-Pillar.md",
+      "entry_id": "Absaloms-Pillar",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_4474_Yad_Avshalom.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/PikiWiki_Israel_4474_Yad_Avshalom.jpg",
+      "creator": "אלה פאוסט",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt_he": "יד אבשלום בעמק קדרון",
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "status": "IMPLEMENTED",
+      "implementation_allowed": true,
+      "checked_on": "2026-12-01",
+      "evidence": "Commons imageinfo metadata, HTTP 200 image/jpeg, Pillow decode and visual inspection; exterior or historic architectural subject."
+    },
+    {
+      "path": "01-Destination/Lemel-School.md",
+      "entry_id": "Lemel-School",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13157_Lemel_School_in_Jerusalem.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/PikiWiki_Israel_13157_Lemel_School_in_Jerusalem.jpg",
+      "creator": "צילום:ד\"ר אבישי טייכר",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt_he": "חזית בית הספר למל המעוטרת במגן דוד",
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "status": "IMPLEMENTED",
+      "implementation_allowed": true,
+      "checked_on": "2026-12-01",
+      "evidence": "Commons imageinfo metadata, HTTP 200 image/jpeg, Pillow decode and visual inspection; exterior or historic architectural subject."
+    },
+    {
+      "path": "01-Destination/Cotton-Market.md",
+      "entry_id": "Cotton-Market",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem-Cotton-Market-855.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Jerusalem-Cotton-Market-855.jpg",
+      "creator": "Bukvoed",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_he": "שוק הכותנה בירושלים, דוכנים לאורך מעבר מקורה בקשתות",
+      "dimensions": [
+        5472,
+        3648
+      ],
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "status": "IMPLEMENTED",
+      "implementation_allowed": true,
+      "checked_on": "2026-12-01",
+      "evidence": "Commons imageinfo metadata, HTTP 200 image/jpeg, Pillow decode and visual inspection; exterior or historic architectural subject."
+    },
+    {
+      "path": "01-Destination/Sergei-Courtyard.md",
+      "entry_id": "Sergei-Courtyard",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13203_Sergei_Courtyard_in_Jerusalem.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/PikiWiki_Israel_13203_Sergei_Courtyard_in_Jerusalem.jpg",
+      "creator": "ד״ר אבישי טייכר",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "alt_he": "חזית חצר סרגיי ומגדל האבן העגול בפינת המבנה",
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "status": "IMPLEMENTED",
+      "implementation_allowed": true,
+      "checked_on": "2026-12-01",
+      "evidence": "Commons source and attribution in supplied research; original GET 200 image/jpeg, decoded and viewed. 2011 image depicts temporary work fence."
     }
   ],
   "unverified_candidates": [
@@ -103,8 +263,28 @@
       "implementation_allowed": false,
       "selection_reason": "דף המקור המאונדקס מציין חצר סרגיי ומיקום הצילום, יוצר ורישיון. לא אומת אם התמונה מציגה את הפתח או המגדל; alt טרם נכתב.",
       "implementation": "הוסף תמונה חיצונית עם הקרדיט לפי מדיניות המאגר; ללא קובץ בינארי. שמור תמונה קיימת מאומתת. רק אם implementation_allowed=true; אין להטמיע מועמדת."
+    },
+    {
+      "entry_id": "Old-Shaare-Zedek-Hospital",
+      "path": "01-Destination/Old-Shaare-Zedek-Hospital.md",
+      "name_he": "שערי צדק הישן",
+      "source_url": "https://commons.wikimedia.org/wiki/File:116766_jerusalem_the_old_shaare_zedek_building_PikiWiki_Israel.jpg",
+      "creator": "israel zeller ישראל זלר",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "credit_markdown": "צילום: Zeller Zalmanson Pikiwiki Israel (ישראל זלר) · [מקור](https://commons.wikimedia.org/wiki/File:116766_jerusalem_the_old_shaare_zedek_building_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)",
+      "alt_he": "משקוף אבן מעוטר במגן דוד עגול בתוך מבנה שערי צדק הישן",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/116766_jerusalem_the_old_shaare_zedek_building_PikiWiki_Israel.jpg",
+      "checked_on": "2026-12-01",
+      "visual_match": "PASS_SOURCE_AND_VISIBLE_DETAIL",
+      "direct_image_availability": "PASS_DIRECT_RENDER; numeric HTTP code not exposed",
+      "status": "PARTIAL",
+      "implementation_allowed": false,
+      "selection_reason": "פרט אדריכלי פנימי; לא תחליף לצילום חזית לצורך ניווט. מקור מציין כתובת יפו 161; התמונה נפתחה ישירות והמשקוף זוהה.",
+      "implementation": "הוסף תמונה חיצונית עם הקרדיט לפי מדיניות המאגר; ללא קובץ בינארי. שמור תמונה קיימת מאומתת. רק אם implementation_allowed=true; אין להטמיע מועמדת.",
+      "reason": "Direct image retrieved and viewed, source and photograph license confirmed; rights for the interior decorative work and public accessibility were not independently confirmed. Not implemented."
     }
   ],
-  "notes": "Generali implemented and registered. Shaare Zedek candidate and remaining candidates require further verification. Coverage is partial.",
+  "notes": "PARTIAL: nine new images implemented; remaining research and prior candidates require review.",
   "current_baseline": "df1342a"
 }

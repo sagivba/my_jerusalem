@@ -1,4 +1,6 @@
 # TASK-15B — כיסוי תמונות אתרים ומבנים
+
+עדכון מקבץ המשך: נוספו 9 תמונות מאומתות. דוח זה חלקי; הסטטוסים הקודמים אינם משקפים בהכרח את המחקר המאוחר שבחבילה, ואין להסיק מהם כיסוי מלא.
 תאריך: 2026-12-01 | baseline: `a33b31edf94aa11cf0da684f8cbb3666562a7b95` | PARTIAL
 
 עדכון 2026-12-01: [PR #53](https://github.com/sagivba/my_jerusalem/pull/53) מוזג ל־`main`. צילום חזית בניין ג׳נרלי אומת והוטמע עם קרדיט ורישיון במרשם המרכזי. [פרסום Pages](https://github.com/sagivba/my_jerusalem/actions/runs/46716306626) עבר.
@@ -9,7 +11,7 @@
 
 | נתיב | מצב | קדימות/ממצא |
 |---|---|---|
-| `01-Destination/Absaloms-Pillar.md` | NOT_STARTED | קדימות גבוהה — איתור בשטח/פרט אדריכלי |
+| `01-Destination/Absaloms-Pillar.md` | IMPLEMENTED | צילום מאומת הוטמע ונרשם ברישיון |
 | `01-Destination/Al-Aqsa-Mosque.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
 | `01-Destination/Alliance-School.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
 | `01-Destination/Ancient-Jerusalem-Aqueducts.md` | NOT_APPLICABLE | ערך נושא/טכניקה, לא נקודת זיהוי יחידה |
@@ -17,11 +19,11 @@
 | `01-Destination/Armenian-Quarter.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
 | `01-Destination/Armon-Hanatziv-Promenade.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
 | `01-Destination/Augusta-Victoria.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
-| `01-Destination/Batei-Broida.md` | NOT_STARTED | קדימות גבוהה — איתור בשטח/פרט אדריכלי |
-| `01-Destination/Batei-Rand.md` | NOT_STARTED | קדימות גבוהה — איתור בשטח/פרט אדריכלי |
+| `01-Destination/Batei-Broida.md` | IMPLEMENTED | צילום מאומת הוטמע ונרשם ברישיון |
+| `01-Destination/Batei-Rand.md` | IMPLEMENTED | צילום מאומת הוטמע ונרשם ברישיון |
 | `01-Destination/Beit-Avi-Chai.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
 | `01-Destination/Beit-David.md` | NOT_STARTED | קדימות גבוהה — איתור בשטח/פרט אדריכלי |
-| `01-Destination/Beit-Mahanayim.md` | NOT_STARTED | קדימות גבוהה — איתור בשטח/פרט אדריכלי |
+| `01-Destination/Beit-Mahanayim.md` | IMPLEMENTED | צילום מאומת הוטמע ונרשם ברישיון |
 | `01-Destination/Beit-Shmuel.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
 | `01-Destination/Ben-Yehuda-Street.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
 | `01-Destination/Benei-Hezir-Tomb.md` | NOT_STARTED | קדימות גבוהה — איתור בשטח/פרט אדריכלי |
@@ -42,7 +44,7 @@
 | `01-Destination/Church-of-Mary-Magdalene.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
 | `01-Destination/Church-of-the-Redeemer.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
 | `01-Destination/City-of-David.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
-| `01-Destination/Cotton-Market.md` | NOT_STARTED | קדימות גבוהה — איתור בשטח/פרט אדריכלי |
+| `01-Destination/Cotton-Market.md` | IMPLEMENTED | צילום מאומת הוטמע ונרשם ברישיון |
 | `01-Destination/Courtyard-Neighborhoods.md` | NOT_APPLICABLE | ערך נושא/טכניקה, לא נקודת זיהוי יחידה |
 | `01-Destination/Damascus-Gate.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
 | `01-Destination/David-Street-Market.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
@@ -80,7 +82,7 @@
 | `01-Destination/Historic-Bezalel.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
 | `01-Destination/Hurva-Synagogue.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
 | `01-Destination/Israel-Museum.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
-| `01-Destination/Italian-Hospital.md` | PARTIAL | מועמדת עם מטא-דאטה; אימות ישיר חסר |
+| `01-Destination/Italian-Hospital.md` | IMPLEMENTED | צילום מאומת הוטמע ונרשם ברישיון |
 | `01-Destination/Italian-Jewish-Art-Museum.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
 | `01-Destination/Jaffa-Gate.md` | NOT_STARTED | קדימות גבוהה — איתור בשטח/פרט אדריכלי |
 | `01-Destination/Jaffa-Jerusalem-Railway.md` | NOT_APPLICABLE | ערך נושא/טכניקה, לא נקודת זיהוי יחידה |
@@ -101,7 +103,7 @@
 | `01-Destination/Khan-al-Sultan.md` | NOT_STARTED | קדימות גבוהה — איתור בשטח/פרט אדריכלי |
 | `01-Destination/King-David-Hotel.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
 | `01-Destination/Knesset.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
-| `01-Destination/Lemel-School.md` | NOT_STARTED | קדימות גבוהה — איתור בשטח/פרט אדריכלי |
+| `01-Destination/Lemel-School.md` | IMPLEMENTED | צילום מאומת הוטמע ונרשם ברישיון |
 | `01-Destination/Lifta.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
 | `01-Destination/Lions-Gate.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
 | `01-Destination/Mahane-Israel.md` | NOT_STARTED | קדימות גבוהה — איתור בשטח/פרט אדריכלי |
@@ -134,7 +136,7 @@
 | `01-Destination/Old-Anglican-Hospital.md` | NOT_STARTED | קדימות גבוהה — איתור בשטח/פרט אדריכלי |
 | `01-Destination/Old-City.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
 | `01-Destination/Old-Jerusalem-Railway-Station.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
-| `01-Destination/Old-Shaare-Zedek-Hospital.md` | PARTIAL | פרט אדריכלי מאומת; חזית עדיין חסרה |
+| `01-Destination/Old-Shaare-Zedek-Hospital.md` | IMPLEMENTED | צילום מאומת הוטמע ונרשם ברישיון |
 | `01-Destination/Ottoman-City-Walls.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
 | `01-Destination/Palace-Hotel.md` | NOT_STARTED | קדימות גבוהה — איתור בשטח/פרט אדריכלי |
 | `01-Destination/Pater-Noster-Church.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
@@ -154,7 +156,7 @@
 | `01-Destination/Saint-Peter-in-Gallicantu.md` | NOT_STARTED | קדימות גבוהה — איתור בשטח/פרט אדריכלי |
 | `01-Destination/Second-Temple-Drainage-and-Stepped-Street.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
 | `01-Destination/Second-Temple-Jerusalem-Model.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
-| `01-Destination/Sergei-Courtyard.md` | PARTIAL | מועמדת עם מטא-דאטה; אימות ישיר חסר |
+| `01-Destination/Sergei-Courtyard.md` | IMPLEMENTED | צילום מאומת הוטמע ונרשם ברישיון |
 | `01-Destination/Shaarei-Hesed.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
 | `01-Destination/Shrine-of-the-Book.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
 | `01-Destination/Siloam-Inscription.md` | NOT_STARTED | טרם נערך חיפוש ממוקד |
