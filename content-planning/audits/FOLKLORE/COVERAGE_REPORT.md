@@ -1,66 +1,55 @@
-# פולקלור ושימושים מסורתיים — דוח כיסוי
+# מחקר הפולקלור ושכתוב סעיפי התרבות
 
-בסיס main: c3a16fb15f9f7a2cb7b8fae996caf77ae539fdf8. 45 ערכי מינים; לא כולל דפי אינדקס או נושאים אקולוגיים. המחקר המצורף: 44 ערכים, PARTIAL. עבודה זו חלקית: לא נערך חיפוש עצמאי מקיף לכל מין.
+בסיס הבדיקה: `d9c948eac91fb8383b4b5f5fc3b27469a651b5c0`; המשך ל־PR #54.
 
-המקורות של התוספות מופיעים בכל ערך שנערך. המסורות הקבוצתיות מסומנות ככאלה ואין בהן זיהוי ודאי של המין; הזיקית והסתוונית זוהו ברמת מין במקורות. סעיפי התרבות הקיימים נשמרו ולא נבדקו מחדש במלואם.
+כיסוי נוכחי: 1/45 ערכי מינים; 1 נוסחים הוכנו לשילוב.
 
-| ערך | מצב | מקור / פער |
+הבדיקה כוללת מסורות, אגדות, סמליות ושימושים מסורתיים, לפי המין והאזור שבמקור. מסורות על קבוצה רחבה אינן ראיה למין המקומי; שימוש היסטורי אינו המלצה מעשית. היעדר תוספת מעיד רק על מה שלא אומת בחיפוש זה.
+
+| ערך | מצב | מה נבדק ומה לא הוטמע |
 |---|---|---|
-| בז מצוי (`60-Nature/Birds/Common-Kestrel.md`) | ללא תוספת | נבדק הערך הקיים. לא הושלמה בחינת המסורות והשימושים ממקורות עצמאיים; אין להסיק שלא קיימת מסורת. |
-| סיס חומות (`60-Nature/Birds/Common-Swift.md`) | סעיף קיים נשמר; ללא תוספת | לשמור את הפסקה הקיימת על ירמיהו ח, ז ואת הסתייגות הזיהוי המקראי; לא נמצאה כאן תוספת מאומתת. |
-| שחרור (`60-Nature/Birds/Eurasian-Blackbird.md`) | ללא תוספת | נבדק הערך הקיים. לא הושלמה בחינת המסורות והשימושים ממקורות עצמאיים; אין להסיק שלא קיימת מסורת. |
-| אגמית מצויה (`60-Nature/Birds/Eurasian-Coot.md`) | ללא תוספת | נבדק הערך הקיים. לא הושלמה בחינת המסורות והשימושים ממקורות עצמאיים; אין להסיק שלא קיימת מסורת. |
-| סופית מצויה (`60-Nature/Birds/Eurasian-Moorhen.md`) | ללא תוספת | במחקר הקודם לא אותר סיפור מיני מבוסס; לא הושלם חיפוש עצמאי חדש. |
-| דוכיפת (`60-Nature/Birds/Hoopoe.md`) | נוסף; סעיף קיים נשמר | https://quran.com/27/20-28 |
-| דרור הבית (`60-Nature/Birds/House-Sparrow.md`) | ללא תוספת | נבדק הערך הקיים. לא הושלמה בחינת המסורות והשימושים ממקורות עצמאיים; אין להסיק שלא קיימת מסורת. |
-| צופית בוהקת (`60-Nature/Birds/Palestine-Sunbird.md`) | ללא תוספת | נבדק הערך הקיים. לא הושלמה בחינת המסורות והשימושים ממקורות עצמאיים; אין להסיק שלא קיימת מסורת. |
-| סיקסק (`60-Nature/Birds/Spur-Winged-Lapwing.md`) | ללא תוספת | נבדק הערך הקיים. לא הושלמה בחינת המסורות והשימושים ממקורות עצמאיים; אין להסיק שלא קיימת מסורת. |
-| נקר סורי (`60-Nature/Birds/Syrian-Woodpecker.md`) | ללא תוספת | נבדק הערך הקיים. לא הושלמה בחינת המסורות והשימושים ממקורות עצמאיים; אין להסיק שלא קיימת מסורת. |
-| טריסטרמית (`60-Nature/Birds/Tristrams-Starling.md`) | ללא תוספת | במחקר הקודם לא אותר סיפור מיני מבוסס; אין להחליף אותו בסיפור על זרזיר אחר. |
-| שלדג לבן־חזה (`60-Nature/Birds/White-Throated-Kingfisher.md`) | ללא תוספת | נבדק הערך הקיים. לא הושלמה בחינת המסורות והשימושים ממקורות עצמאיים; אין להסיק שלא קיימת מסורת. |
-| תן זהוב (`60-Nature/Mammals/Golden-Jackal.md`) | נוסף | https://www.metmuseum.org/art/collection/search/547742 |
-| קרפדה ירוקה (`60-Nature/Mammals/Green-Toad.md`) | ללא תוספת | מחקר הריף מציג מסורות על קרפדות; דרוש אימות המין וההקשר לפני שיוך למין המקומי. |
-| דורבן מצוי (`60-Nature/Mammals/Indian-Crested-Porcupine.md`) | ללא תוספת | נבדק הערך הקיים. לא הושלמה בחינת המסורות והשימושים ממקורות עצמאיים; אין להסיק שלא קיימת מסורת. |
-| צפרדע נחלים (`60-Nature/Mammals/Levant-Water-Frog.md`) | נוסף | https://www.clevelandart.org/print/art/1980.123 |
-| צבי ישראלי (צבי ארץ־ישראלי) (`60-Nature/Mammals/Mountain-Gazelle.md`) | ללא תוספת | תוספת מוצעת לא הוטמעה: נדרש אימות מקור וטענה מול התוכן הקיים; https://www.sefaria.org/Pesikta_DeRav_Kahana.5?no_applink=1 |
-| דנאית הדורה (`60-Nature/Mammals/Plain-Tiger.md`) | ללא תוספת | תוספת מוצעת לא הוטמעה: נדרש אימות מקור וטענה מול התוכן הקיים; https://www.metmuseum.org/art/collection/search/188954 |
-| שפן סלעים (`60-Nature/Mammals/Rock-Hyrax.md`) | ללא תוספת | תוספת מוצעת לא הוטמעה: נדרש אימות מקור וטענה מול התוכן הקיים; https://mechon-mamre.org/i/t/k/k26a4.htm |
-| קיפוד מצוי (`60-Nature/Mammals/Southern-White-Breasted-Hedgehog.md`) | נוסף | https://www.metmuseum.org/art/collection/search/545175 |
-| צבוע מפוספס (`60-Nature/Mammals/Striped-Hyena.md`) | ללא תוספת | מאמר Frembgen 1998 אותר עם תקציר על מאגיה במערב ודרום אסיה; גוף המאמר ועמודיו לא אומתו. אין לפרסם תוספת לפני בדיקת המקור. https://asianethnology.org/downloads/ae/pdf/a1246.pdf |
-| קיסרית הקטלב (`60-Nature/Mammals/Two-Tailed-Pasha.md`) | ללא תוספת | מוטיב פרפרים כללי זמין בערך דנאית; לא ליצור כפילות ולא לטעון זיקה ספציפית. |
-| אורן ירושלים (`60-Nature/Plants/Aleppo-Pine.md`) | ללא תוספת | מקור קק״ל על שרף ומאפייני הצמח נבדק חלקית; לא הושלם תיעוד שימושים היסטוריים ומסורות. |
-| צלף קוצני במובן הרחב (`60-Nature/Plants/Caper.md`) | סעיף קיים נשמר; ללא תוספת | תוספת מוצעת לא הוטמעה: נדרש אימות מקור וטענה מול התוכן הקיים; https://www.sefaria.org/Berakhot.36a |
-| חרוב מצוי (`60-Nature/Plants/Carob.md`) | נוסף; סעיף קיים נשמר | https://www.kkl.org.il/wild-flower/heritage_and_folklore_plants/plants-in-folklore/767.aspx |
-| כלנית מצויה (`60-Nature/Plants/Crown-Anemone.md`) | ללא תוספת | נבדק הערך הקיים. לא הושלמה בחינת המסורות והשימושים ממקורות עצמאיים; אין להסיק שלא קיימת מסורת. |
-| תאנה (`60-Nature/Plants/Fig.md`) | סעיף קיים נשמר; ללא תוספת | תוספת מוצעת לא הוטמעה: נדרש אימות מקור וטענה מול התוכן הקיים; https://www.sefaria.org/Sheet.146223 |
-| יערה איטלקית (`60-Nature/Plants/Honeysuckle.md`) | ללא תוספת | תוספת מוצעת לא הוטמעה: נדרש אימות מקור וטענה מול התוכן הקיים; https://www.english.cam.ac.uk/research/plantlife/tristan-iseults-honeysuckle-hazel-marie-de-frances-chevrefoil-12th-century/ |
-| סתוונית ירושלים (`60-Nature/Plants/Jerusalem-Colchicum.md`) | ללא תוספת | ערך חדש לעומת המחקר; לא נערך מחקר נפרד למין זה |
-| אלת המסטיק (`60-Nature/Plants/Mastic.md`) | סעיף קיים נשמר; ללא תוספת | תוספת מוצעת לא הוטמעה: נדרש אימות מקור וטענה מול התוכן הקיים; https://ich.unesco.org/en/RL/know-how-of-cultivating-mastic-on-the-island-of-chios-00993 https://www.kkl.org.il/wild-flower/plants/268.aspx?ID=268 |
-| זית אירופי (`60-Nature/Plants/Olive.md`) | סעיף קיים נשמר; ללא תוספת | תוספת מוצעת לא הוטמעה: נדרש אימות מקור וטענה מול התוכן הקיים; https://www.kkl.org.il/wild-flower/plants/202.aspx?ID=202 |
-| אלון מצוי (`60-Nature/Plants/Palestine-Oak.md`) | ללא תוספת | נבדק הערך הקיים. לא הושלמה בחינת המסורות והשימושים ממקורות עצמאיים; אין להסיק שלא קיימת מסורת. |
-| רקפת מצויה (`60-Nature/Plants/Persian-Cyclamen.md`) | סעיף קיים נשמר; ללא תוספת | תוספת מוצעת לא הוטמעה: נדרש אימות מקור וטענה מול התוכן הקיים; https://www.kkl.org.il/wild-flower/heritage_and_folklore_plants/plants-in-folklore/767.aspx https://www.kkl.org.il/wild-flower/plants/61.aspx?ID=61 |
-| חצב מצוי (`60-Nature/Plants/Sea-Squill.md`) | נוסף | https://www.teva.org.il/news/urban_nature/70678 |
-| סתוונית היורה (`60-Nature/Plants/Stevens-Colchicum.md`) | נוסף | https://www.kkl.org.il/wild-flower/heritage_and_folklore_plants/plants-in-folklore/526.aspx |
-| זעמן מטבעות (`60-Nature/Reptiles/Coin-Marked-Snake.md`) | ללא תוספת | נבדק הערך הקיים. לא הושלמה בחינת המסורות והשימושים ממקורות עצמאיים; אין להסיק שלא קיימת מסורת. |
-| זיקית ים־תיכונית (`60-Nature/Reptiles/Common-Chameleon.md`) | נוסף | https://doi.org/10.1186/s13002-021-00466-9 |
-| חרדון מצוי (`60-Nature/Reptiles/Common-Rock-Agama.md`) | ללא תוספת | נבדק הערך הקיים. לא הושלמה בחינת המסורות והשימושים ממקורות עצמאיים; אין להסיק שלא קיימת מסורת. |
-| חומט גמד (`60-Nature/Reptiles/Dwarf-Skink.md`) | ללא תוספת | במחקר הקודם לא אותרה מסורת מיני מבוססת. |
-| מניפנית מצויה (`60-Nature/Reptiles/Fan-Fingered-Gecko.md`) | ללא תוספת | נבדק הערך הקיים. לא הושלמה בחינת המסורות והשימושים ממקורות עצמאיים; אין להסיק שלא קיימת מסורת. |
-| זעמן שחור (`60-Nature/Reptiles/Large-Whip-Snake.md`) | ללא תוספת | נבדק הערך הקיים. לא הושלמה בחינת המסורות והשימושים ממקורות עצמאיים; אין להסיק שלא קיימת מסורת. |
-| נחשיל מצוי (התיעוד הירושלמי) (`60-Nature/Reptiles/Levantine-Blind-Snake.md`) | ללא תוספת | הערך עוסק ב-Xerotyphlops; זיהוי תצפיות מקומיות לאחר פיצול מינים לא הוכרע. |
-| שממית בתים (`60-Nature/Reptiles/Mediterranean-House-Gecko.md`) | ללא תוספת | נבדק הערך הקיים. לא הושלמה בחינת המסורות והשימושים ממקורות עצמאיים; אין להסיק שלא קיימת מסורת. |
-| לטאה זריזה (`60-Nature/Reptiles/Snake-Eyed-Lizard.md`) | ללא תוספת | במחקר הקודם לא אותרה מסורת מיני מבוססת. |
-| צב יבשה מצוי (`60-Nature/Reptiles/Spur-Thighed-Tortoise.md`) | נוסף | https://classics.mit.edu/Aesop/fab.1.1.html |
-
-## פערים ומעקב
-
-- אין לפרש היעדר תוספת כראיה להעדר מסורת. המחקר המקורי המלא לא היה בחבילה; התוצר המשלים והמיפוי שימשו נקודת התחלה.
-- הצעות שלא שולבו עדיין טעונות בדיקת מקור מלא, תחולת המין והצלבה מול הערך. חלק מהמקורות לא הציגו טקסט בעת הבדיקה, או הציגו רק חלק מהטענות; למשל Sefaria, Cambridge ו־UNESCO.
-- הצעות על יעלת הטריסטן, פסיכה, ומינים אחרים מחייבות בדיקת מקור מפורשת; מסורות כלליות אינן משויכות למין מסוים.
-- לא בוצעה סקירה עצמאית מקיפה למינים ללא תוספת, כולל סתוונית ירושלים שנוספה מאז בסיס המחקר. יש להשלים רק כשנדרש, ללא חזרה על מה ששולב.
-
-## בדיקות
-
-- Node.js 24: הבנייה לפי CI עם `--concurrency 1` הצליחה: 300 קובצי Markdown, 343 קובצי פלט. ניסיון קודם עם שני תהליכים נכשל בזמן parsing עם `.for is not iterable`; סקריפטי הבנייה הותאמו לברירת המחדל של CI, ובניית Bash רגילה עברה. סקריפט PowerShell לא הורץ בסביבה זו.
-- `npm test` נכשל ביצירת Unix socket בסביבה (EPERM); הרצה ישירה עם `node --import tsx --test` עברה: 38 בדיקות.
-- ב־9 הערכים נערכו בדיקות YAML, שימור תמונות, קרדיטים, WikiLinks וקישורים קיימים; בדיקת `git diff --check` עברה. הבנייה מעבדת Markdown; בדיקת דפדפן לא בוצעה. לא נערכה בדיקה מחודשת לכל הקישורים החיצוניים הישנים.
+| בז מצוי (`60-Nature/Birds/Common-Kestrel.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| סיס חומות (`60-Nature/Birds/Common-Swift.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| שחרור (`60-Nature/Birds/Eurasian-Blackbird.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| אגמית מצויה (`60-Nature/Birds/Eurasian-Coot.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| סופית מצויה (`60-Nature/Birds/Eurasian-Moorhen.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| דוכיפת (`60-Nature/Birds/Hoopoe.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| דרור הבית (`60-Nature/Birds/House-Sparrow.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| צופית בוהקת (`60-Nature/Birds/Palestine-Sunbird.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| סיקסק (`60-Nature/Birds/Spur-Winged-Lapwing.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| נקר סורי (`60-Nature/Birds/Syrian-Woodpecker.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| טריסטרמית (`60-Nature/Birds/Tristrams-Starling.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| שלדג לבן־חזה (`60-Nature/Birds/White-Throated-Kingfisher.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| תן זהוב (`60-Nature/Mammals/Golden-Jackal.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| קרפדה ירוקה (`60-Nature/Mammals/Green-Toad.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| דורבן מצוי (`60-Nature/Mammals/Indian-Crested-Porcupine.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| צפרדע נחלים (`60-Nature/Mammals/Levant-Water-Frog.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| צבי ישראלי (צבי ארץ־ישראלי) (`60-Nature/Mammals/Mountain-Gazelle.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| דנאית הדורה (`60-Nature/Mammals/Plain-Tiger.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| שפן סלעים (`60-Nature/Mammals/Rock-Hyrax.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| קיפוד מצוי (`60-Nature/Mammals/Southern-White-Breasted-Hedgehog.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| צבוע מפוספס (`60-Nature/Mammals/Striped-Hyena.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| קיסרית הקטלב (`60-Nature/Mammals/Two-Tailed-Pasha.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| אורן ירושלים (`60-Nature/Plants/Aleppo-Pine.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| צלף קוצני במובן הרחב (`60-Nature/Plants/Caper.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| חרוב מצוי (`60-Nature/Plants/Carob.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| כלנית מצויה (`60-Nature/Plants/Crown-Anemone.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| תאנה (`60-Nature/Plants/Fig.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| יערה איטלקית (`60-Nature/Plants/Honeysuckle.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| סתוונית ירושלים (`60-Nature/Plants/Jerusalem-Colchicum.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| אלת המסטיק (`60-Nature/Plants/Mastic.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| זית אירופי (`60-Nature/Plants/Olive.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| אלון מצוי (`60-Nature/Plants/Palestine-Oak.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| רקפת מצויה (`60-Nature/Plants/Persian-Cyclamen.md`) | שוכתב | אגדת ציז׳יק המלאה (בחירת הכתר, החורבן והרכנת הפרחים) ושם עממי בערבית; מסורת הזעמטוט תועדה במחקר שדה ברמת המין, בלי הוראות הכנה. אין לייחס את האגדה או את המאכל לירושלים כממצא היסטורי. |
+| חצב מצוי (`60-Nature/Plants/Sea-Squill.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| סתוונית היורה (`60-Nature/Plants/Stevens-Colchicum.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| זעמן מטבעות (`60-Nature/Reptiles/Coin-Marked-Snake.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| זיקית ים־תיכונית (`60-Nature/Reptiles/Common-Chameleon.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| חרדון מצוי (`60-Nature/Reptiles/Common-Rock-Agama.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| חומט גמד (`60-Nature/Reptiles/Dwarf-Skink.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| מניפנית מצויה (`60-Nature/Reptiles/Fan-Fingered-Gecko.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| זעמן שחור (`60-Nature/Reptiles/Large-Whip-Snake.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| נחשיל מצוי (התיעוד הירושלמי) (`60-Nature/Reptiles/Levantine-Blind-Snake.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| שממית בתים (`60-Nature/Reptiles/Mediterranean-House-Gecko.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| לטאה זריזה (`60-Nature/Reptiles/Snake-Eyed-Lizard.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
+| צב יבשה מצוי (`60-Nature/Reptiles/Spur-Thighed-Tortoise.md`) | ממתין לבדיקה | טרם הושלמה בדיקה. |
