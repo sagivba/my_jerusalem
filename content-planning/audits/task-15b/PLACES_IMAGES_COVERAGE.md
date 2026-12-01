@@ -3,11 +3,11 @@
 בסיס: `3fecd8d3d4d3732bed98210304b8662a41d2e3be` · 187 ערכים · צילום אחד קיים מ־[PR #53](https://github.com/sagivba/my_jerusalem/pull/53). תשע תמונות קודמות נשמרו בבדיקה ושולבו ללא כפילות מתוך [PR #56](https://github.com/sagivba/my_jerusalem/pull/56). לא נוספו קבצים בינאריים.
 
 
-`EXISTING`: 1, `NOT_APPLICABLE`: 16, `NOT_STARTED`: 161, `PR56_INTEGRATED`: 9.
+`ADDED`: 9, `EXISTING`: 1, `NOT_APPLICABLE`: 16, `NOT_STARTED`: 152, `PR56_INTEGRATED`: 9.
 
 | נתיב | מצב | נימוק ותיעוד חיפוש |
 |---|---|---|
-| `01-Destination/Absaloms-Pillar.md` | PR56_INTEGRATED | התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש. · [בדיקה 1](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_4474_Yad_Avshalom.jpg) |
+| `01-Destination/Absaloms-Pillar.md` | PR56_INTEGRATED | התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש. · [בדיקה 1](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_4474_Yad_Avshalom.jpg) · [בדיקה 2](https://commons.wikimedia.org/wiki/Category:Tomb_of_Absalom) · [בדיקה 3](https://commons.wikimedia.org/wiki/File:Absalom%E2%80%99s_tomb_in_Kidron_Valley.JPG) |
 | `01-Destination/Al-Aqsa-Mosque.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Alliance-School.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Ancient-Jerusalem-Aqueducts.md` | NOT_APPLICABLE | ערך נושא המתאר שיטה, רשת או טיפוס אדריכלי, ללא נקודת זיהוי יחידה. לא בוצע חיפוש צילום זיהוי. · [בדיקה 1](https://github.com/sagivba/my_jerusalem/blob/3fecd8d3d4d3732bed98210304b8662a41d2e3be/01-Destination/Ancient-Jerusalem-Aqueducts.md) |
@@ -20,14 +20,14 @@
 | `01-Destination/Beit-Avi-Chai.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Beit-David.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Beit-Mahanayim.md` | PR56_INTEGRATED | התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש. · [בדיקה 1](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13131_Mahanaim_House_in_Jerusalem.jpg) |
-| `01-Destination/Beit-Shmuel.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
+| `01-Destination/Beit-Shmuel.md` | ADDED | מבט על המבנה הייעודי וכיפת הזכוכית המובהקת; קטגוריית המבנה, שמו ותיאורו בדף. · [בדיקה 1](https://commons.wikimedia.org/wiki/Category:Beit_Shmuel_-_Mercaz_Shimshon) · [בדיקה 2](https://commons.wikimedia.org/wiki/File:MercazShimshon.jpg) |
 | `01-Destination/Ben-Yehuda-Street.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Benei-Hezir-Tomb.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Bethphage.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Bible-Hill.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Bible-Lands-Museum.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Bikur-Holim-Hospital.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
-| `01-Destination/Bloomfield-Science-Museum.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
+| `01-Destination/Bloomfield-Science-Museum.md` | ADDED | מבט לצד המבנה מן הרחוב, ללא תלות בפריט תערוכה זמני. · [בדיקה 1](https://commons.wikimedia.org/wiki/Category:Bloomfield_Science_Museum_Jerusalem) · [בדיקה 2](https://commons.wikimedia.org/wiki/File:%D7%9E%D7%95%D7%96%D7%99%D7%90%D7%95%D7%9F_%D7%94%D7%9E%D7%93%D7%A2_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_-1.jpg) |
 | `01-Destination/Bukharan-Quarter.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Burnt-House.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Butchers-Market.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
@@ -39,8 +39,8 @@
 | `01-Destination/Church-of-Holy-Sepulchre.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Church-of-Mary-Magdalene.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Church-of-the-Redeemer.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
-| `01-Destination/City-of-David.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
-| `01-Destination/Cotton-Market.md` | PR56_INTEGRATED | התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש. · [בדיקה 1](https://commons.wikimedia.org/wiki/File:Jerusalem-Cotton-Market-855.jpg) |
+| `01-Destination/City-of-David.md` | ADDED | מראה אתר החפירה ולא מגדל דוד או דגם; קטגוריית מבנה האבן המדורג והתיאור זיהו את האתר. · [בדיקה 1](https://commons.wikimedia.org/wiki/Category:Stepped_Stone_Structure) · [בדיקה 2](https://commons.wikimedia.org/wiki/File:City_of_David,_Old_City_of_Jerusalem,_Israel.jpg) |
+| `01-Destination/Cotton-Market.md` | PR56_INTEGRATED | התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש. · [בדיקה 1](https://commons.wikimedia.org/wiki/File:Jerusalem-Cotton-Market-855.jpg) · [בדיקה 2](https://commons.wikimedia.org/wiki/Category:Cotton_Merchants'_Market) |
 | `01-Destination/Courtyard-Neighborhoods.md` | NOT_APPLICABLE | ערך נושא/טכניקה, לא נקודת זיהוי יחידה |
 | `01-Destination/Damascus-Gate.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/David-Street-Market.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
@@ -59,7 +59,7 @@
 | `01-Destination/Even-Israel.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Four-Sephardic-Synagogues.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Friends-of-Zion-Museum.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
-| `01-Destination/Garden-of-Gethsemane.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
+| `01-Destination/Garden-of-Gethsemane.md` | ADDED | מראה מקרוב של עצי הזית המזוהים עם הגן, לא צילום כנסיית כל העמים או גן אחר. · [בדיקה 1](https://commons.wikimedia.org/wiki/Category:Garden_of_Gethsemane) · [בדיקה 2](https://commons.wikimedia.org/wiki/File:Olive_trees_in_the_traditional_garden_of_Gethsemane_%286409564287%29.jpg) |
 | `01-Destination/Gazelle-Valley.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Generali-Building.md` | EXISTING | תמונת חזית קיימת מ־PR #53 נשמרה; הקובץ הישיר נפתח ופוענח מחדש. · [בדיקה 1](https://commons.wikimedia.org/wiki/File:%D7%91%D7%A0%D7%99%D7%9F_%D7%92%27%D7%A0%D7%A8%D7%9C%D7%99_%D7%9E%D7%94%D7%A6%D7%93.jpg) |
 | `01-Destination/German-Colony.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
@@ -68,13 +68,13 @@
 | `01-Destination/Golden-Gate.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Goldsmiths-Market.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Government-House.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
-| `01-Destination/Greek-Colony.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
+| `01-Destination/Greek-Colony.md` | ADDED | דוגמה מזוהה במפורש למבנה מהמושבה היוונית, לא תצלום של כלל השכונה. · [בדיקה 1](https://commons.wikimedia.org/wiki/File:Greek_colony_Jerusalem_007.JPG) |
 | `01-Destination/Hebrew-University-Mount-Scopus.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Herodian-Quarter.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Herods-Gate.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Hinnom-Suspension-Bridge.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Hinnom-Valley-Farm.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
-| `01-Destination/Hinnom-Valley.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
+| `01-Destination/Hinnom-Valley.md` | ADDED | מבט רחב על הגיא; המקור מציין את כיוון הצילום ואת שכונת אבו תור. · [בדיקה 1](https://commons.wikimedia.org/wiki/Category:Valley_of_Hinnom) · [בדיקה 2](https://commons.wikimedia.org/wiki/File:Hinnom_valley_panorama_a_%286403859823%29.jpg) |
 | `01-Destination/Historic-Bezalel.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Hurva-Synagogue.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Israel-Museum.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
@@ -86,9 +86,9 @@
 | `01-Destination/Jerusalem-Bird-Observatory.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Jerusalem-Botanical-Gardens.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Jerusalem-Cinematheque.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
-| `01-Destination/Jerusalem-First-Power-Station.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
+| `01-Destination/Jerusalem-First-Power-Station.md` | ADDED | שער המתחם וקירות האבן בתצלום מהמרחב הציבורי; דף הקובץ מזהה במפורש את התחנה. · [בדיקה 1](https://commons.wikimedia.org/wiki/File:First_power_station_-_Jerusalem_1.jpg) · [בדיקה 2](https://commons.wikimedia.org/wiki/File:First_power_station_-_Jerusalem_2.jpg) |
 | `01-Destination/Jerusalem-Forest.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
-| `01-Destination/Jerusalem-Government-Quarter.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
+| `01-Destination/Jerusalem-Government-Quarter.md` | ADDED | תצלום התמצאות היסטורי מ־2013, לא תיעוד מצבם העדכני של פרויקטים בקריה. · [בדיקה 1](https://commons.wikimedia.org/wiki/Category:Government_District%2C_Jerusalem) · [בדיקה 2](https://commons.wikimedia.org/wiki/File:WikiAir_IL-13-06_021_-_Kiryat_HaMemshala.JPG) |
 | `01-Destination/Jerusalem-Metropolitan-Park.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Jerusalem-Natural-History-Museum.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Jerusalem-Stone.md` | NOT_APPLICABLE | ערך נושא/טכניקה, לא נקודת זיהוי יחידה |
@@ -181,7 +181,7 @@
 | `01-Destination/Underground-Prisoners-Museum.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Valley-of-the-Cross.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Via-Dolorosa.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
-| `01-Destination/Wall-Builders-Garden.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
+| `01-Destination/Wall-Builders-Garden.md` | ADDED | מבט מהגן על החומה והשרידים שלמרגלותיה; שם הקובץ, מיקום המצלמה ומספר אתר מורשת מאשרים את ההתאמה. · [בדיקה 1](https://commons.wikimedia.org/wiki/File:%D7%92%D7%9F_%D7%91%D7%95%D7%A0%D7%99_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_1.JPG) |
 | `01-Destination/Warren-Shaft.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Western-Wall-Tunnels.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |
 | `01-Destination/Western-Wall.md` | NOT_STARTED | טרם נקלט תיעוד החיפוש. |

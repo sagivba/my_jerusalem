@@ -628,6 +628,16 @@ images:
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [5472, 3648]
+  - page: "01-Destination/Jerusalem-First-Power-Station.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/First_power_station_-_Jerusalem_2.jpg/960px-First_power_station_-_Jerusalem_2.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:First_power_station_-_Jerusalem_2.jpg"
+    creator: "Danny Gershoni"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    verification_date: "2026-12-01"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 540]
   - page: "01-Destination/Lemel-School.md"
     image_url: "https://upload.wikimedia.org/wikipedia/commons/a/a4/PikiWiki_Israel_13157_Lemel_School_in_Jerusalem.jpg"
     source_url: "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13157_Lemel_School_in_Jerusalem.jpg"
@@ -638,6 +648,76 @@ images:
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [2048, 1536]
+  - page: "01-Destination/Wall-Builders-Garden.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/%D7%92%D7%9F_%D7%91%D7%95%D7%A0%D7%99_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_1.JPG/960px-%D7%92%D7%9F_%D7%91%D7%95%D7%A0%D7%99_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_1.JPG"
+    source_url: "https://commons.wikimedia.org/wiki/File:%D7%92%D7%9F_%D7%91%D7%95%D7%A0%D7%99_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_1.JPG"
+    creator: "Hadaxy"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    verification_date: "2026-12-01"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 720]
+  - page: "01-Destination/Beit-Shmuel.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/MercazShimshon.jpg/960px-MercazShimshon.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:MercazShimshon.jpg"
+    creator: "Magister at Hebrew Wikipedia"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    verification_date: "2026-12-01"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 696]
+  - page: "01-Destination/Bloomfield-Science-Museum.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/%D7%9E%D7%95%D7%96%D7%99%D7%90%D7%95%D7%9F_%D7%94%D7%9E%D7%93%D7%A2_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_-1.jpg/960px-%D7%9E%D7%95%D7%96%D7%99%D7%90%D7%95%D7%9F_%D7%94%D7%9E%D7%93%D7%A2_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_-1.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:%D7%9E%D7%95%D7%96%D7%99%D7%90%D7%95%D7%9F_%D7%94%D7%9E%D7%93%D7%A2_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_-1.jpg"
+    creator: "פארוק"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    verification_date: "2026-12-01"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 540]
+  - page: "01-Destination/City-of-David.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/City_of_David,_Old_City_of_Jerusalem,_Israel.jpg/960px-City_of_David,_Old_City_of_Jerusalem,_Israel.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:City_of_David,_Old_City_of_Jerusalem,_Israel.jpg"
+    creator: "Hoshvilim"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    verification_date: "2026-12-01"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 540]
+  - page: "01-Destination/Garden-of-Gethsemane.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Olive_trees_in_the_traditional_garden_of_Gethsemane_%286409564287%29.jpg/960px-Olive_trees_in_the_traditional_garden_of_Gethsemane_%286409564287%29.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Olive_trees_in_the_traditional_garden_of_Gethsemane_%286409564287%29.jpg"
+    creator: "Ian Scott"
+    license: "CC BY-SA 2.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+    verification_date: "2026-12-01"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 720]
+  - page: "01-Destination/Greek-Colony.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Greek_colony_Jerusalem_007.JPG/960px-Greek_colony_Jerusalem_007.JPG"
+    source_url: "https://commons.wikimedia.org/wiki/File:Greek_colony_Jerusalem_007.JPG"
+    creator: "Hanay"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    verification_date: "2026-12-01"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 720]
+  - page: "01-Destination/Hinnom-Valley.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Hinnom_valley_panorama_a_%286403859823%29.jpg/960px-Hinnom_valley_panorama_a_%286403859823%29.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Hinnom_valley_panorama_a_%286403859823%29.jpg"
+    creator: "Ian Scott"
+    license: "CC BY-SA 2.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+    verification_date: "2026-12-01"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 720]
   - page: "01-Destination/Italian-Hospital.md"
     image_url: "https://upload.wikimedia.org/wikipedia/commons/6/61/The_Italian_Hospital_in_Jerusalem_-_Ministry_of_Education_Lev_Ram_Building%2C_Jerusalem%2C_Israel_03.jpg"
     source_url: "https://commons.wikimedia.org/wiki/File:The_Italian_Hospital_in_Jerusalem_-_Ministry_of_Education_Lev_Ram_Building%2C_Jerusalem%2C_Israel_03.jpg"
@@ -648,6 +728,16 @@ images:
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [2816, 1880]
+  - page: "01-Destination/Jerusalem-Government-Quarter.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/WikiAir_IL-13-06_021_-_Kiryat_HaMemshala.JPG/960px-WikiAir_IL-13-06_021_-_Kiryat_HaMemshala.JPG"
+    source_url: "https://commons.wikimedia.org/wiki/File:WikiAir_IL-13-06_021_-_Kiryat_HaMemshala.JPG"
+    creator: "Neukoln"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    verification_date: "2026-12-01"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 640]
   - page: "01-Destination/Old-Shaare-Zedek-Hospital.md"
     image_url: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Shaare_Tzedek_-_Bet_Reshut_Hashidur_-_Jerusalem.jpg"
     source_url: "https://commons.wikimedia.org/wiki/File:Shaare_Tzedek_-_Bet_Reshut_Hashidur_-_Jerusalem.jpg"

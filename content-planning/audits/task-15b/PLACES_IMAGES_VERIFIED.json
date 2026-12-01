@@ -3,7 +3,8 @@
   "scope": 187,
   "totals": {
     "PR56_INTEGRATED": 9,
-    "NOT_STARTED": 161,
+    "NOT_STARTED": 152,
+    "ADDED": 9,
     "NOT_APPLICABLE": 16,
     "EXISTING": 1
   },
@@ -120,6 +121,27 @@
       "bytes": 2819314
     },
     {
+      "path": "01-Destination/Jerusalem-First-Power-Station.md",
+      "name_he": "תחנת הכוח הראשונה בירושלים",
+      "source_url": "https://commons.wikimedia.org/wiki/File:First_power_station_-_Jerusalem_2.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/First_power_station_-_Jerusalem_2.jpg/960px-First_power_station_-_Jerusalem_2.jpg",
+      "creator": "Danny Gershoni",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_he": "שער הברזל ומבני האבן של תחנת הכוח הראשונה בירושלים במבט מהרחוב",
+      "view": "שער המתחם וקירות האבן בתצלום מהמרחב הציבורי; דף הקובץ מזהה במפורש את התחנה.",
+      "status": "ADDED",
+      "checked_on": "2026-12-01",
+      "selection_reason": "שער המתחם וקירות האבן בתצלום מהמרחב הציבורי; דף הקובץ מזהה במפורש את התחנה.",
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        540
+      ],
+      "bytes": null
+    },
+    {
       "path": "01-Destination/Lemel-School.md",
       "entry_id": "Lemel-School",
       "source_url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13157_Lemel_School_in_Jerusalem.jpg",
@@ -140,6 +162,111 @@
       "evidence": "Commons imageinfo metadata, HTTP 200 image/jpeg, Pillow decode and visual inspection; exterior or historic architectural subject.",
       "selection_reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
       "bytes": 693868
+    },
+    {
+      "path": "01-Destination/Wall-Builders-Garden.md",
+      "name_he": "גן בוני החומה",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D7%92%D7%9F_%D7%91%D7%95%D7%A0%D7%99_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_1.JPG",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/%D7%92%D7%9F_%D7%91%D7%95%D7%A0%D7%99_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_1.JPG/960px-%D7%92%D7%9F_%D7%91%D7%95%D7%A0%D7%99_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_1.JPG",
+      "creator": "Hadaxy",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_he": "החומה המערבית של העיר העתיקה מעל המדשאה ושרידי האבן בגן בוני החומה",
+      "view": "מבט מהגן על החומה והשרידים שלמרגלותיה; שם הקובץ, מיקום המצלמה ומספר אתר מורשת מאשרים את ההתאמה.",
+      "status": "ADDED",
+      "checked_on": "2026-12-01",
+      "selection_reason": "מבט מהגן על החומה והשרידים שלמרגלותיה; שם הקובץ, מיקום המצלמה ומספר אתר מורשת מאשרים את ההתאמה.",
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        720
+      ],
+      "bytes": null
+    },
+    {
+      "path": "01-Destination/Beit-Shmuel.md",
+      "name_he": "בית שמואל",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MercazShimshon.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/MercazShimshon.jpg/960px-MercazShimshon.jpg",
+      "creator": "Magister at Hebrew Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_he": "חזית בית שמואל ומרכז שמשון בירושלים, עם הכיפה המזוגגת מעל מבנה האבן",
+      "view": "מבט על המבנה הייעודי וכיפת הזכוכית המובהקת; קטגוריית המבנה, שמו ותיאורו בדף.",
+      "status": "ADDED",
+      "checked_on": "2026-12-01",
+      "selection_reason": "מבט על המבנה הייעודי וכיפת הזכוכית המובהקת; קטגוריית המבנה, שמו ותיאורו בדף.",
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        696
+      ],
+      "bytes": null
+    },
+    {
+      "path": "01-Destination/Bloomfield-Science-Museum.md",
+      "name_he": "מוזיאון המדע ע״ש בלומפילד",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D7%9E%D7%95%D7%96%D7%99%D7%90%D7%95%D7%9F_%D7%94%D7%9E%D7%93%D7%A2_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_-1.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/%D7%9E%D7%95%D7%96%D7%99%D7%90%D7%95%D7%9F_%D7%94%D7%9E%D7%93%D7%A2_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_-1.jpg/960px-%D7%9E%D7%95%D7%96%D7%99%D7%90%D7%95%D7%9F_%D7%94%D7%9E%D7%93%D7%A2_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_-1.jpg",
+      "creator": "פארוק",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_he": "מבנה האבן של מוזיאון המדע ע״ש בלומפילד, בצד הרחוב בגבעת רם",
+      "view": "מבט לצד המבנה מן הרחוב, ללא תלות בפריט תערוכה זמני.",
+      "status": "ADDED",
+      "checked_on": "2026-12-01",
+      "selection_reason": "מבט לצד המבנה מן הרחוב, ללא תלות בפריט תערוכה זמני.",
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        540
+      ],
+      "bytes": null
+    },
+    {
+      "path": "01-Destination/City-of-David.md",
+      "name_he": "עיר דוד",
+      "source_url": "https://commons.wikimedia.org/wiki/File:City_of_David,_Old_City_of_Jerusalem,_Israel.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/City_of_David,_Old_City_of_Jerusalem,_Israel.jpg/960px-City_of_David,_Old_City_of_Jerusalem,_Israel.jpg",
+      "creator": "Hoshvilim",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_he": "שרידי מבנה האבן המדורג בחפירות עיר דוד במבט מן הצד",
+      "view": "מראה אתר החפירה ולא מגדל דוד או דגם; קטגוריית מבנה האבן המדורג והתיאור זיהו את האתר.",
+      "status": "ADDED",
+      "checked_on": "2026-12-01",
+      "selection_reason": "מראה אתר החפירה ולא מגדל דוד או דגם; קטגוריית מבנה האבן המדורג והתיאור זיהו את האתר.",
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        540
+      ],
+      "bytes": null
+    },
+    {
+      "path": "01-Destination/Garden-of-Gethsemane.md",
+      "name_he": "גת שמנים",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Olive_trees_in_the_traditional_garden_of_Gethsemane_%286409564287%29.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Olive_trees_in_the_traditional_garden_of_Gethsemane_%286409564287%29.jpg/960px-Olive_trees_in_the_traditional_garden_of_Gethsemane_%286409564287%29.jpg",
+      "creator": "Ian Scott",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_he": "גזעים מפותלים של עצי הזית בגן גת שמנים",
+      "view": "מראה מקרוב של עצי הזית המזוהים עם הגן, לא צילום כנסיית כל העמים או גן אחר.",
+      "status": "ADDED",
+      "checked_on": "2026-12-01",
+      "selection_reason": "מראה מקרוב של עצי הזית המזוהים עם הגן, לא צילום כנסיית כל העמים או גן אחר.",
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        720
+      ],
+      "bytes": null
     },
     {
       "entry_id": "Generali-Building",
@@ -170,6 +297,48 @@
       "bytes": 934337
     },
     {
+      "path": "01-Destination/Greek-Colony.md",
+      "name_he": "המושבה היוונית",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Greek_colony_Jerusalem_007.JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Greek_colony_Jerusalem_007.JPG/960px-Greek_colony_Jerusalem_007.JPG",
+      "creator": "Hanay",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_he": "קיר האבן והדלת הכחולה של המועדון היווני ברחוב יהושע בן נון",
+      "view": "דוגמה מזוהה במפורש למבנה מהמושבה היוונית, לא תצלום של כלל השכונה.",
+      "status": "ADDED",
+      "checked_on": "2026-12-01",
+      "selection_reason": "דוגמה מזוהה במפורש למבנה מהמושבה היוונית, לא תצלום של כלל השכונה.",
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        720
+      ],
+      "bytes": null
+    },
+    {
+      "path": "01-Destination/Hinnom-Valley.md",
+      "name_he": "גיא בן הינום",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hinnom_valley_panorama_a_%286403859823%29.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Hinnom_valley_panorama_a_%286403859823%29.jpg/960px-Hinnom_valley_panorama_a_%286403859823%29.jpg",
+      "creator": "Ian Scott",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_he": "גיא בן הינום במבט מצפון, עם המדרונות הבנויים המקיפים אותו",
+      "view": "מבט רחב על הגיא; המקור מציין את כיוון הצילום ואת שכונת אבו תור.",
+      "status": "ADDED",
+      "checked_on": "2026-12-01",
+      "selection_reason": "מבט רחב על הגיא; המקור מציין את כיוון הצילום ואת שכונת אבו תור.",
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        720
+      ],
+      "bytes": null
+    },
+    {
       "path": "01-Destination/Italian-Hospital.md",
       "entry_id": "Italian-Hospital",
       "source_url": "https://commons.wikimedia.org/wiki/File:The_Italian_Hospital_in_Jerusalem_-_Ministry_of_Education_Lev_Ram_Building%2C_Jerusalem%2C_Israel_03.jpg",
@@ -190,6 +359,27 @@
       "evidence": "Commons imageinfo metadata, HTTP 200 image/jpeg, Pillow decode and visual inspection; exterior or historic architectural subject.",
       "selection_reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
       "bytes": 974518
+    },
+    {
+      "path": "01-Destination/Jerusalem-Government-Quarter.md",
+      "name_he": "קריית הממשלה, קריית בן־גוריון וקריית הלאום",
+      "source_url": "https://commons.wikimedia.org/wiki/File:WikiAir_IL-13-06_021_-_Kiryat_HaMemshala.JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/WikiAir_IL-13-06_021_-_Kiryat_HaMemshala.JPG/960px-WikiAir_IL-13-06_021_-_Kiryat_HaMemshala.JPG",
+      "creator": "Neukoln",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_he": "קריית הממשלה בגבעת רם במבט אווירי, בין כבישים ושטחים ירוקים",
+      "view": "תצלום התמצאות היסטורי מ־2013, לא תיעוד מצבם העדכני של פרויקטים בקריה.",
+      "status": "ADDED",
+      "checked_on": "2026-12-01",
+      "selection_reason": "תצלום התמצאות היסטורי מ־2013, לא תיעוד מצבם העדכני של פרויקטים בקריה.",
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        640
+      ],
+      "bytes": null
     },
     {
       "path": "01-Destination/Old-Shaare-Zedek-Hospital.md",
@@ -323,7 +513,9 @@
       "status": "PR56_INTEGRATED",
       "reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
       "searches": [
-        "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_4474_Yad_Avshalom.jpg"
+        "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_4474_Yad_Avshalom.jpg",
+        "https://commons.wikimedia.org/wiki/Category:Tomb_of_Absalom",
+        "https://commons.wikimedia.org/wiki/File:Absalom%E2%80%99s_tomb_in_Kidron_Valley.JPG"
       ],
       "previous_photo": false
     },
@@ -385,7 +577,8 @@
       "status": "PR56_INTEGRATED",
       "reason": "התמונה אומתה ונכללה בענף העבודה מתוך PR #56; הקובץ הישיר נפתח ופוענח מחדש.",
       "searches": [
-        "https://commons.wikimedia.org/wiki/File:Jerusalem-Cotton-Market-855.jpg"
+        "https://commons.wikimedia.org/wiki/File:Jerusalem-Cotton-Market-855.jpg",
+        "https://commons.wikimedia.org/wiki/Category:Cotton_Merchants'_Market"
       ],
       "previous_photo": false
     },
@@ -438,9 +631,12 @@
       "path": "01-Destination/Jerusalem-First-Power-Station.md",
       "name_he": "תחנת הכוח הראשונה בירושלים",
       "name": "Jerusalem First Power Station",
-      "status": "NOT_STARTED",
-      "reason": "טרם נקלט תיעוד החיפוש.",
-      "searches": [],
+      "status": "ADDED",
+      "reason": "שער המתחם וקירות האבן בתצלום מהמרחב הציבורי; דף הקובץ מזהה במפורש את התחנה.",
+      "searches": [
+        "https://commons.wikimedia.org/wiki/File:First_power_station_-_Jerusalem_1.jpg",
+        "https://commons.wikimedia.org/wiki/File:First_power_station_-_Jerusalem_2.jpg"
+      ],
       "previous_photo": false
     },
     {
@@ -548,9 +744,11 @@
       "path": "01-Destination/Wall-Builders-Garden.md",
       "name_he": "גן בוני החומה",
       "name": "Wall-Builders-Garden",
-      "status": "NOT_STARTED",
-      "reason": "טרם נקלט תיעוד החיפוש.",
-      "searches": [],
+      "status": "ADDED",
+      "reason": "מבט מהגן על החומה והשרידים שלמרגלותיה; שם הקובץ, מיקום המצלמה ומספר אתר מורשת מאשרים את ההתאמה.",
+      "searches": [
+        "https://commons.wikimedia.org/wiki/File:%D7%92%D7%9F_%D7%91%D7%95%D7%A0%D7%99_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_1.JPG"
+      ],
       "previous_photo": false
     },
     {
@@ -658,9 +856,12 @@
       "path": "01-Destination/Beit-Shmuel.md",
       "name_he": "בית שמואל",
       "name": "Beit Shmuel",
-      "status": "NOT_STARTED",
-      "reason": "טרם נקלט תיעוד החיפוש.",
-      "searches": [],
+      "status": "ADDED",
+      "reason": "מבט על המבנה הייעודי וכיפת הזכוכית המובהקת; קטגוריית המבנה, שמו ותיאורו בדף.",
+      "searches": [
+        "https://commons.wikimedia.org/wiki/Category:Beit_Shmuel_-_Mercaz_Shimshon",
+        "https://commons.wikimedia.org/wiki/File:MercazShimshon.jpg"
+      ],
       "previous_photo": false
     },
     {
@@ -712,9 +913,12 @@
       "path": "01-Destination/Bloomfield-Science-Museum.md",
       "name_he": "מוזיאון המדע ע״ש בלומפילד",
       "name": "Bloomfield Science Museum",
-      "status": "NOT_STARTED",
-      "reason": "טרם נקלט תיעוד החיפוש.",
-      "searches": [],
+      "status": "ADDED",
+      "reason": "מבט לצד המבנה מן הרחוב, ללא תלות בפריט תערוכה זמני.",
+      "searches": [
+        "https://commons.wikimedia.org/wiki/Category:Bloomfield_Science_Museum_Jerusalem",
+        "https://commons.wikimedia.org/wiki/File:%D7%9E%D7%95%D7%96%D7%99%D7%90%D7%95%D7%9F_%D7%94%D7%9E%D7%93%D7%A2_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_-1.jpg"
+      ],
       "previous_photo": false
     },
     {
@@ -820,9 +1024,12 @@
       "path": "01-Destination/City-of-David.md",
       "name_he": "עיר דוד",
       "name": "City of David",
-      "status": "NOT_STARTED",
-      "reason": "טרם נקלט תיעוד החיפוש.",
-      "searches": [],
+      "status": "ADDED",
+      "reason": "מראה אתר החפירה ולא מגדל דוד או דגם; קטגוריית מבנה האבן המדורג והתיאור זיהו את האתר.",
+      "searches": [
+        "https://commons.wikimedia.org/wiki/Category:Stepped_Stone_Structure",
+        "https://commons.wikimedia.org/wiki/File:City_of_David,_Old_City_of_Jerusalem,_Israel.jpg"
+      ],
       "previous_photo": false
     },
     {
@@ -984,9 +1191,12 @@
       "path": "01-Destination/Garden-of-Gethsemane.md",
       "name_he": "גת שמנים",
       "name": "Garden of Gethsemane",
-      "status": "NOT_STARTED",
-      "reason": "טרם נקלט תיעוד החיפוש.",
-      "searches": [],
+      "status": "ADDED",
+      "reason": "מראה מקרוב של עצי הזית המזוהים עם הגן, לא צילום כנסיית כל העמים או גן אחר.",
+      "searches": [
+        "https://commons.wikimedia.org/wiki/Category:Garden_of_Gethsemane",
+        "https://commons.wikimedia.org/wiki/File:Olive_trees_in_the_traditional_garden_of_Gethsemane_(6409564287).jpg"
+      ],
       "previous_photo": false
     },
     {
@@ -1040,9 +1250,11 @@
       "path": "01-Destination/Greek-Colony.md",
       "name_he": "המושבה היוונית",
       "name": "Greek Colony",
-      "status": "NOT_STARTED",
-      "reason": "טרם נקלט תיעוד החיפוש.",
-      "searches": [],
+      "status": "ADDED",
+      "reason": "דוגמה מזוהה במפורש למבנה מהמושבה היוונית, לא תצלום של כלל השכונה.",
+      "searches": [
+        "https://commons.wikimedia.org/wiki/File:Greek_colony_Jerusalem_007.JPG"
+      ],
       "previous_photo": false
     },
     {
@@ -1094,9 +1306,12 @@
       "path": "01-Destination/Hinnom-Valley.md",
       "name_he": "גיא בן הינום",
       "name": "Hinnom-Valley",
-      "status": "NOT_STARTED",
-      "reason": "טרם נקלט תיעוד החיפוש.",
-      "searches": [],
+      "status": "ADDED",
+      "reason": "מבט רחב על הגיא; המקור מציין את כיוון הצילום ואת שכונת אבו תור.",
+      "searches": [
+        "https://commons.wikimedia.org/wiki/Category:Valley_of_Hinnom",
+        "https://commons.wikimedia.org/wiki/File:Hinnom_valley_panorama_a_(6403859823).jpg"
+      ],
       "previous_photo": false
     },
     {
@@ -1206,9 +1421,12 @@
       "path": "01-Destination/Jerusalem-Government-Quarter.md",
       "name_he": "קריית הממשלה, קריית בן־גוריון וקריית הלאום",
       "name": "Jerusalem Government Quarter",
-      "status": "NOT_STARTED",
-      "reason": "טרם נקלט תיעוד החיפוש.",
-      "searches": [],
+      "status": "ADDED",
+      "reason": "תצלום התמצאות היסטורי מ־2013, לא תיעוד מצבם העדכני של פרויקטים בקריה.",
+      "searches": [
+        "https://commons.wikimedia.org/wiki/Category:Government_District%2C_Jerusalem",
+        "https://commons.wikimedia.org/wiki/File:WikiAir_IL-13-06_021_-_Kiryat_HaMemshala.JPG"
+      ],
       "previous_photo": false
     },
     {
