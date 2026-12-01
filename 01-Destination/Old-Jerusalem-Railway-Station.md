@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, כניסה למבנים]
 
 בשנת 1892 קיבלה ירושלים שער כניסה חדש ליד החאן, בקצה מסילת יפו–ירושלים. מי שהגיע ליפו דרך הים יכול היה להמשיך לעיר ברכבת. יחד עם הנוסעים עברו על המסילה מטענים ואספקה, ולוח הזמנים החל לקבוע מתי יוצאים ומתי מגיעים לעיר ההררית.
 
+![מבנה האבן והרציף המקורה ליד שרידי המסילה בתחנת הרכבת הישנה בירושלים](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Old_train_station_of_Jerusalem_with_shops_and_restaurants.jpg/960px-Old_train_station_of_Jerusalem_with_shops_and_restaurants.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Jcornelius · [מקור](https://commons.wikimedia.org/wiki/File:Old_train_station_of_Jerusalem_with_shops_and_restaurants.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## תחנה כמכלול עבודה
 
 בניין התחנה כלל אגף מרכזי בן שתי קומות ואגפים נמוכים משני צדדיו. הצורה קשורה לדגמים אירופיים של תחנות רכבת ולמסורות בנייה שנראו גם ב[[German-Colony|מושבה הגרמנית]] הסמוכה. בתקופת המנדט נוספו מחסנים ונערכו שינויים. תחנה נזקקה לרציף, מסילה, מרחב למטענים ומבני שירות. צורת הגגות וגודל האגפים מרמזים על חלוקת עבודה, וייעודו של חדר יחיד דורש תכנית או תיעוד היסטורי.

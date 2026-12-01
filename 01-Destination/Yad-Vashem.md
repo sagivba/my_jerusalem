@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 המוזיאון לתולדות השואה חוצה את מדרון הר הזיכרון. מסלול האבן והבטון מוביל אל חללי תצוגה, ובמקומות מסוימים האור הטבעי חוזר למרכז המבט. המוזיאון הוא חלק ממוסד שעוסק גם באיסוף עדויות, בשימור שמות, במחקר ובהנצחה.
 
+![רחבת הכניסה והמוזיאון לתולדות השואה ביד ושם במבט חיצוני](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Yad_Vashem_exterior_by_David_Shankbone.jpg/960px-Yad_Vashem_exterior_by_David_Shankbone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: David Shankbone · [מקור](https://commons.wikimedia.org/wiki/File:Yad_Vashem_exterior_by_David_Shankbone.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
 ## תיעוד של אנשים וקהילות
 
 יד ושם הוקם מכוח חוק הכנסת מ־1953. פעילותו כוללת מחקר, חינוך, תיעוד קורבנות וקהילות והכרה בחסידי אומות העולם. דף עד שמולא בידי קרוב או מכר יכול לשמור שם, מקום, קשר משפחתי ותצלום. כדי לעבור מדף יחיד למחקר על אדם יש להשוות כתיבים, תאריכים ומקורות. מכתבים, יומנים וחפצים אישיים מוסיפים לתיעוד האופן שבו אדם או משפחה חיו לפני השואה ובמהלכה.

@@ -11,6 +11,10 @@ recheck_before_visit: []
 
 בין רחוב יפו למדרחוב בן יהודה מסתתרת מערכת של סמטאות קטנות, בנייני אבן ופתחים שפונים אל המעבר. נחלת שבעה משמשת היום מוקד עירוני פעיל, אבל ראשיתה הייתה ניסיון של קבוצת ירושלמים לבנות לעצמה מקום מגורים מחוץ לחומות.
 
+![גגות בתי האבן בשכונת נחלת שבעה במרכז ירושלים](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Nahalat_Shiv%27a-Jerusalem.jpg/960px-Nahalat_Shiv%27a-Jerusalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Yair Haklai · [מקור](https://commons.wikimedia.org/wiki/File:Nahalat_Shiv%27a-Jerusalem.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
 ## שבעה שותפים ודרך אחת החוצה
 
 השכונה נוסדה ב־1869 בידי שבעה מבני היישוב האשכנזי הוותיק. בין המייסדים היו יואל משה סלומון, יוסף ריבלין ויהושע ילין. השם אינו מנציח איש בשם שבעה; הוא מציין את מספר השותפים. על פי התיאור במטח, הקבוצה ביקשה להתמודד עם הצפיפות ותנאי המגורים בעיר העתיקה ולקדם יוזמת בנייה מקומית, ללא תלות מלאה ביוזם מבחוץ.

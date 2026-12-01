@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 בין [[Siloam-Pool|בריכת השילוח]] למרחב הציבורי שמדרום להר הבית נמצאו חלקים של רחוב מרוצף ותעלת ניקוז. ברחוב אפשר היה לנוע בין תחתית העיר למפלס גבוה יותר. התעלה טיפלה בזרימה בכיוון ההפוך ואיפשרה למי נגר לעבור מתחת לחלק מן המרחב המרוצף.
 
+![אבני הריצוף והמדרגות של דרך עולי הרגל בעיר דוד, מתחת לקירוי המודרני](https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/City_of_David_Jerusalem_Avney_Moreshet_d696153d.jpg/500px-City_of_David_Jerusalem_Avney_Moreshet_d696153d.jpg)
+
+*צילום: שלמה רודד · [מקור](https://commons.wikimedia.org/wiki/File:City_of_David_Jerusalem_Avney_Moreshet_d696153d.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+
 ## דרך ציבורית ומים במפלס נמוך
 
 הרחוב המדורג מכונה לעיתים דרך עולי הרגל. תוואי הדרך והקרבה למתחם המקדש מספקים בסיס לשחזור של תנועת קהל, וחלק מן המשתמשים יכלו להגיע אליו גם לצורכי יומיום. בחפירות לאורך השלוחה וליד [[Davidson-Center-Archaeological-Park|הגן הארכאולוגי]] תועדו קטעי דרך, תעלה מקומרת ושלבי בנייה מעל התעלה. יש לקרוא כל מקטע לפי החפירה שבה נחשף.

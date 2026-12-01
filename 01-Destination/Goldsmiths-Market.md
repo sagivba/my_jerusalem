@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 סוק אל־ח׳וואג׳את הוא השוק המזרחי מבין שלוש סמטאות מקורות ומקבילות. שמו העברי, שוק הצורפים, מזוהה עם מלאכה מסוימת. לשם הערבי יש גם זיקה לכינוי של סוחרים ונכבדים. שני השמות משקפים דרכים שונות שבהן שפות וציבורים תיארו את המרחב המסחרי.
 
+![מעבר מקורה עם קשתות תקרה ודלת ירוקה בשוק הצורפים בעיר העתיקה](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Jerusalem-Old-City-Inscriptions-KCSB-15518.jpg/960px-Jerusalem-Old-City-Inscriptions-KCSB-15518.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Bukvoed · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem-Old-City-Inscriptions-KCSB-15518.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
 ## מה חנות מספרת על שוק שלם
 
 בחפירת הצלה ב־2019, שפורסמה על ידי דוד יגר מרשות העתיקות ב־2024, נבדקה חנות בשוק. אפשר לקשור באמצעותה שכבות מקומיות להתפתחות מערכת השווקים, ששינתה את חתך הרחוב הקדום של [[Cardo|הקארדו]]. תכנית וחומרי בנייה מלמדים על חלוקת השטח לחנויות, ומסמכים מסחריים נדרשים כדי לזהות מי השתמש בכל חנות ואילו סחורות נמכרו בה לאורך זמן.

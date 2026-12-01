@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 בדרך אל אולמות בית המשפט העליון בגבעת רם עוברים בין מדרגות, קירות אבן ופתחים שדרכם נכנס אור. ככל שמתקדמים, משתנים הנוף וגודלם של החללים. כדאי להסתכל על הבניין לא רק מבחוץ, אלא גם על הדרך שהאדריכלים תכננו למי שעובר בתוכו.
 
+![מבנה האבן של בית המשפט העליון בירושלים במבט מבחוץ](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Israel_Supreme_Court.jpg/960px-Israel_Supreme_Court.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: israeltourism · [מקור](https://commons.wikimedia.org/wiki/File:Israel_Supreme_Court.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+
 ## ממגרש הרוסים למשכן קבוע
 
 אחרי הקמת המדינה פעל בית המשפט העליון ב[[Russian-Compound|מגרש הרוסים]]. דורותי דה רוטשילד הציעה ב־1984 להקים בית קבע בסיוע יד הנדיב. רם כרמי ועדה כרמי־מלמד זכו בתחרות ב־1986. המשכן נחנך ב־1992. תיעוד משרד האדריכלים מציין גם השלמה ושלבים נוספים אחר כך. במוסד מתקיימים דיוני ערעור, והוא יושב גם כבית המשפט הגבוה לצדק.
