@@ -8,3 +8,4 @@
 *.ts text eol=lf
 *.tsx text eol=lf
 *.scss text eol=lf
+content-planning/audits/TASK-13/internal_link_issues.csv -text whitespace=cr-at-eol
