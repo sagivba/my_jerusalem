@@ -61,8 +61,8 @@
 דרישות:
 
 - Git
-- Node.js 20+
-- npm 9.3.1+
+- Node.js 24 LTS, כמו ב־GitHub Actions
+- npm שמגיע עם Node.js
 
 Linux / WSL / macOS:
 
@@ -98,7 +98,7 @@ bash scripts/serve-site.sh
 
 `Settings -> Pages -> Build and deployment -> Source -> GitHub Actions`
 
-Push ל־`main` או `Run workflow` יבנו את האתר ויפרסמו אותו. ה־workflow מחשב אוטומטית `owner.github.io/repository-name`, לכן בדרך כלל אין צורך לערוך `baseUrl` לצורך GitHub Pages.
+Push ל־`main` או `Run workflow` יבנו את האתר ויפרסמו אותו. Pull Request שמכוון ל־`main` מריץ Build בלבד. ה־workflow מחשב אוטומטית `owner.github.io/repository-name`, לכן בדרך כלל אין צורך לערוך `baseUrl` לצורך GitHub Pages.
 
 ## 6. מבנה התוכן
 
