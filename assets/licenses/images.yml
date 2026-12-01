@@ -139,3 +139,442 @@ images:
     image_bytes: 199109
     published_page_http: 200
     visual_species_match: true
+  - page: "60-Nature/Birds/Tristrams-Starling.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Onychognathus_tristramii_-_female.JPG/960px-Onychognathus_tristramii_-_female.JPG"
+    source_url: "https://commons.wikimedia.org/wiki/File:Onychognathus_tristramii_-_female.JPG"
+    creator: "Eitan Ferman"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 720]
+    image_bytes: 186712
+    visual_species_match: true
+  - page: "60-Nature/Birds/White-Throated-Kingfisher.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Halcyon_smyrnensis,_Israel.jpg/960px-Halcyon_smyrnensis,_Israel.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Halcyon_smyrnensis,_Israel.jpg"
+    creator: "מינוזיג"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 640]
+    image_bytes: 88224
+    visual_species_match: true
+  - page: "60-Nature/Mammals/Golden-Jackal.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Golden_Jackal_Tel_Aviv.jpg/960px-Golden_Jackal_Tel_Aviv.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Golden_Jackal_Tel_Aviv.jpg"
+    creator: "JulianAlper"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 853]
+    image_bytes: 265817
+    visual_species_match: true
+  - page: "60-Nature/Mammals/Indian-Crested-Porcupine.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Indian_crested_porcupine_(Hystrix_indica).jpg/960px-Indian_crested_porcupine_(Hystrix_indica).jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Indian_crested_porcupine_(Hystrix_indica).jpg"
+    creator: "Davidvraju"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 652]
+    image_bytes: 207776
+    visual_species_match: true
+  - page: "60-Nature/Mammals/Levant-Water-Frog.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Pelophylax_bedriagae.jpg/960px-Pelophylax_bedriagae.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Pelophylax_bedriagae.jpg"
+    creator: "DinaKuzia"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 711]
+    image_bytes: 223372
+    visual_species_match: true
+  - page: "60-Nature/Mammals/Mountain-Gazelle.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Gazella_gazella_gazella.jpg/960px-Gazella_gazella_gazella.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Gazella_gazella_gazella.jpg"
+    creator: "מינוזיג"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 640]
+    image_bytes: 140059
+    visual_species_match: true
+  - page: "60-Nature/Mammals/Plain-Tiger.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Danaus_chrysippus_butterfly.jpg/960px-Danaus_chrysippus_butterfly.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Danaus_chrysippus_butterfly.jpg"
+    creator: "The open draft"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 641]
+    image_bytes: 51636
+    visual_species_match: true
+  - page: "60-Nature/Mammals/Rock-Hyrax.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Procavia_capensis_syriaca.jpg/960px-Procavia_capensis_syriaca.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Procavia_capensis_syriaca.jpg"
+    creator: "מינוזיג"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 640]
+    image_bytes: 156994
+    visual_species_match: true
+  - page: "60-Nature/Mammals/Southern-White-Breasted-Hedgehog.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Erinaceus_concolor_202662874.jpg/960px-Erinaceus_concolor_202662874.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Erinaceus_concolor_202662874.jpg"
+    creator: "Jan Ebr"
+    license: "CC BY 4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 889]
+    image_bytes: 205662
+    visual_species_match: true
+  - page: "60-Nature/Mammals/Striped-Hyena.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/%D7%A8%D7%95%D7%AA%D7%99_%D7%94%D7%A6%D7%91%D7%95%D7%A2%D7%94.jpg/960px-%D7%A8%D7%95%D7%AA%D7%99_%D7%94%D7%A6%D7%91%D7%95%D7%A2%D7%94.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:%D7%A8%D7%95%D7%AA%D7%99_%D7%94%D7%A6%D7%91%D7%95%D7%A2%D7%94.jpg"
+    creator: "Ariel Fields"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 741]
+    image_bytes: 153065
+    visual_species_match: true
+  - page: "60-Nature/Mammals/Two-Tailed-Pasha.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Charaxes_jasius_741812953.jpg/960px-Charaxes_jasius_741812953.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Charaxes_jasius_741812953.jpg"
+    creator: "João Valença"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 1280]
+    image_bytes: 361661
+    visual_species_match: true
+  - page: "60-Nature/Plants/Aleppo-Pine.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Pinus_halepensis_kz01.jpg/960px-Pinus_halepensis_kz01.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Pinus_halepensis_kz01.jpg"
+    creator: "Krzysztof Ziarnek, Kenraiz"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 1344]
+    image_bytes: 273415
+    visual_species_match: true
+  - page: "60-Nature/Plants/Caper.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Capparis_Spinosa.jpg/960px-Capparis_Spinosa.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Capparis_Spinosa.jpg"
+    creator: "Roberto Ricci"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 720]
+    image_bytes: 140965
+    visual_species_match: true
+  - page: "60-Nature/Plants/Carob.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Ceratonia_siliqua_kz4.jpg/960px-Ceratonia_siliqua_kz4.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Ceratonia_siliqua_kz4.jpg"
+    creator: "Krzysztof Ziarnek, Kenraiz"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 640]
+    image_bytes: 282554
+    visual_species_match: true
+  - page: "60-Nature/Plants/Crown-Anemone.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Anemone-Coronaria-MK-ZE-Calanit001.jpg/960px-Anemone-Coronaria-MK-ZE-Calanit001.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Anemone-Coronaria-MK-ZE-Calanit001.jpg"
+    creator: "MathKnight וצחי אבנור"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 977]
+    image_bytes: 94138
+    visual_species_match: true
+  - page: "60-Nature/Plants/Fig.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Ficus_carica._Figal.jpg/960px-Ficus_carica._Figal.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Ficus_carica._Figal.jpg"
+    creator: "SABENCIA Guillermo César Ruiz"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 720]
+    image_bytes: 255627
+    visual_species_match: true
+  - page: "60-Nature/Plants/Honeysuckle.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Lonicera_etrusca_2017-04-30_8857.jpg/960px-Lonicera_etrusca_2017-04-30_8857.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Lonicera_etrusca_2017-04-30_8857.jpg"
+    creator: "Salicyna"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 720]
+    image_bytes: 134204
+    visual_species_match: true
+  - page: "60-Nature/Plants/Mastic.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Pistacia_lentiscus._Llentiscu.jpg/960px-Pistacia_lentiscus._Llentiscu.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Pistacia_lentiscus._Llentiscu.jpg"
+    creator: "SABENCIA Guillermo César Ruiz"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 720]
+    image_bytes: 244698
+    visual_species_match: true
+  - page: "60-Nature/Plants/Olive.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Olive_leaves_and_fruit.jpg/960px-Olive_leaves_and_fruit.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Olive_leaves_and_fruit.jpg"
+    creator: "Prahlad balaji"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 671]
+    image_bytes: 315041
+    visual_species_match: true
+  - page: "60-Nature/Plants/Palestine-Oak.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Quercus_calliprinos.jpg/960px-Quercus_calliprinos.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Quercus_calliprinos.jpg"
+    creator: "Davidbena"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 640]
+    image_bytes: 407665
+    visual_species_match: true
+  - page: "60-Nature/Plants/Persian-Cyclamen.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Cyclamen_persicum_-_Persian_cyclamen.jpg/960px-Cyclamen_persicum_-_Persian_cyclamen.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Cyclamen_persicum_-_Persian_cyclamen.jpg"
+    creator: "Zeynel Cebeci"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 661]
+    image_bytes: 297448
+    visual_species_match: true
+  - page: "60-Nature/Plants/Sea-Squill.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Drimia_aphylla_kz02.jpg/960px-Drimia_aphylla_kz02.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Drimia_aphylla_kz02.jpg"
+    creator: "Krzysztof Ziarnek, Kenraiz"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 640]
+    image_bytes: 144932
+    visual_species_match: true
+  - page: "60-Nature/Plants/Stevens-Colchicum.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Colchicum_stevenii.JPG/960px-Colchicum_stevenii.JPG"
+    source_url: "https://commons.wikimedia.org/wiki/File:Colchicum_stevenii.JPG"
+    creator: "איתן פרמן"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 759]
+    image_bytes: 321188
+    visual_species_match: true
+  - page: "60-Nature/Reptiles/Coin-Marked-Snake.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Hemorrhois_nummifer.JPG/960px-Hemorrhois_nummifer.JPG"
+    source_url: "https://commons.wikimedia.org/wiki/File:Hemorrhois_nummifer.JPG"
+    creator: "Musa geçit"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 539]
+    image_bytes: 214791
+    visual_species_match: true
+  - page: "60-Nature/Reptiles/Common-Chameleon.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Chameleon_in_close-up.jpg/960px-Chameleon_in_close-up.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Chameleon_in_close-up.jpg"
+    creator: "Mkrc85"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 1440]
+    image_bytes: 190954
+    visual_species_match: true
+  - page: "60-Nature/Reptiles/Common-Rock-Agama.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Laudakia_vulgaris.jpg/960px-Laudakia_vulgaris.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Laudakia_vulgaris.jpg"
+    creator: "peterwchen"
+    license: "CC BY 4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 720]
+    image_bytes: 255836
+    visual_species_match: true
+  - page: "60-Nature/Reptiles/Dwarf-Skink.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Ablepharus_Rueppellii_(young).JPG/960px-Ablepharus_Rueppellii_(young).JPG"
+    source_url: "https://commons.wikimedia.org/wiki/File:Ablepharus_Rueppellii_(young).JPG"
+    creator: "HLron"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 523]
+    image_bytes: 120029
+    visual_species_match: true
+  - page: "60-Nature/Reptiles/Fan-Fingered-Gecko.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Ptyodactylus_guttatus_28582049.jpg/960px-Ptyodactylus_guttatus_28582049.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Ptyodactylus_guttatus_28582049.jpg"
+    creator: "Nasser Halaweh"
+    license: "CC BY 4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 720]
+    image_bytes: 206960
+    visual_species_match: true
+  - page: "60-Nature/Reptiles/Large-Whip-Snake.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Portrait_of_Dolichophis_jugularis.jpg/960px-Portrait_of_Dolichophis_jugularis.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Portrait_of_Dolichophis_jugularis.jpg"
+    creator: "Thereptilehun"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 640]
+    image_bytes: 88813
+    visual_species_match: true
+  - page: "60-Nature/Reptiles/Mediterranean-House-Gecko.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Hemidactylus_turcicus_from_below.jpg/960px-Hemidactylus_turcicus_from_below.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Hemidactylus_turcicus_from_below.jpg"
+    creator: "Ijon"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 720]
+    image_bytes: 226866
+    visual_species_match: true
+  - page: "60-Nature/Reptiles/Snake-Eyed-Lizard.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Ophisops_elegans_CBTha004.JPG/960px-Ophisops_elegans_CBTha004.JPG"
+    source_url: "https://commons.wikimedia.org/wiki/File:Ophisops_elegans_CBTha004.JPG"
+    creator: "Donkey shot"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 1280]
+    image_bytes: 348017
+    visual_species_match: true
+  - page: "60-Nature/Reptiles/Spur-Thighed-Tortoise.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Testudo_graeca.jpg/960px-Testudo_graeca.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Testudo_graeca.jpg"
+    creator: "Guy Haimovitch"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 720]
+    image_bytes: 145636
+    visual_species_match: true
+  - page: "60-Nature/Plants/Jerusalem-Colchicum.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Colchicum_hierosolymitanum_1.jpg/960px-Colchicum_hierosolymitanum_1.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Colchicum_hierosolymitanum_1.jpg"
+    creator: "Gideon Pisanty (Gidip) גדעון פיזנטי"
+    license: "CC BY 3.0"
+    license_url: "https://creativecommons.org/licenses/by/3.0/"
+    verification_date: "2026-12-01"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 1201]
+    image_bytes: 230000
+    visual_species_match: true
+  - page: "01-Destination/Generali-Building.md"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/4/4f/%D7%91%D7%A0%D7%99%D7%9F_%D7%92%27%D7%A0%D7%A8%D7%9C%D7%99_%D7%9E%D7%94%D7%A6%D7%93.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:%D7%91%D7%A0%D7%99%D7%9F_%D7%92%27%D7%A0%D7%A8%D7%9C%D7%99_%D7%9E%D7%94%D7%A6%D7%93.jpg"
+    creator: "הרוזן מירושלים"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-01"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [3264, 2448]

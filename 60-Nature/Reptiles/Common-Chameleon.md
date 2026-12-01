@@ -11,6 +11,10 @@ tags: [nature, reptiles, jerusalem]
 
 [[Reptiles|זוחלים]] · [[Nature|טבע בירושלים]]
 
+![צילום של זיקית ים־תיכונית](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Chameleon_in_close-up.jpg/960px-Chameleon_in_close-up.jpg)
+
+*צילום: Mkrc85 · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chameleon_in_close-up.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 הזיקית היא לא רק בעל חיים שיכול לשנות צבע. התנועה האיטית, עיניים המסוגלות לסרוק כיוונים שונים וזנב לופת מאפשרים לה להשתמש בענפים כמו במערכת שבילים. צבע לבדו אינו מספר אם היא רגועה או מאוימת, ואינו סיבה לבדוק את תגובתה באמצעות מגע.
 
 **שם מדעי:** *Chamaeleo chamaeleon*  

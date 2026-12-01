@@ -11,6 +11,10 @@ tags: [nature, reptiles, jerusalem]
 
 [[Reptiles|זוחלים]] · [[Nature|טבע בירושלים]]
 
+![צילום של זעמן שחור](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Portrait_of_Dolichophis_jugularis.jpg/960px-Portrait_of_Dolichophis_jugularis.jpg)
+
+*צילום: Thereptilehun · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Dolichophis_jugularis.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 נחש גדול הוא חלק ממערכת הטריפה של שטח פתוח. נוכחותו ב[[Gazelle-Valley|עמק הצבאים]] נרשמה בסקר המקומי, ואינה מעידה שהוא מחפש קרבה לאנשים. עבור המטייל העיקר הוא להכיר את עצם האפשרות למפגש ולנהוג בבטחה.
 
 **שם מדעי:** *Dolichophis jugularis*  

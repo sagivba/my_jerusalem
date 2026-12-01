@@ -11,6 +11,10 @@ tags: [nature, reptiles, jerusalem]
 
 [[Reptiles|זוחלים]] · [[Nature|טבע בירושלים]]
 
+![צילום של שממית בתים](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Hemidactylus_turcicus_from_below.jpg/960px-Hemidactylus_turcicus_from_below.jpg)
+
+*צילום: Ijon · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hemidactylus_turcicus_from_below.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ליד מנורה על קיר בשעות הלילה עשויים להתאסף חרקים. לפעמים אפשר להבחין שם גם בשממית בתים, לטאה קטנה שפעילה בחשכה ועשויה לנצל את המזון הזמין. אין צורך להדליק תאורה נוספת כדי לצפות בה; תאורה חזקה עלולה לשבש את חיי הלילה.
 
 **שם מדעי:** *Hemidactylus turcicus*  

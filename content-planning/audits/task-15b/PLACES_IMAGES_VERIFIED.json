@@ -105,6 +105,6 @@
       "implementation": "הוסף תמונה חיצונית עם הקרדיט לפי מדיניות המאגר; ללא קובץ בינארי. שמור תמונה קיימת מאומתת. רק אם implementation_allowed=true; אין להטמיע מועמדת."
     }
   ],
-  "notes": "Generali implemented; Shaare Zedek image is a previously verified candidate not implemented in this batch. Other candidates remain unverified. Registry update deferred due to concurrent task scope.",
+  "notes": "Generali implemented and registered. Shaare Zedek candidate and remaining candidates require further verification. Coverage is partial.",
   "current_baseline": "df1342a"
 }

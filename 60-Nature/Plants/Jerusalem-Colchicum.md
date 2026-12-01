@@ -11,6 +11,10 @@ tags: [nature, plants, jerusalem]
 
 [[Plants|צמחייה]] · [[Nature|טבע בירושלים]]
 
+![פרחים של סתוונית ירושלים](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Colchicum_hierosolymitanum_1.jpg/960px-Colchicum_hierosolymitanum_1.jpg)
+
+*צילום: Gideon Pisanty (Gidip) גדעון פיזנטי · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colchicum_hierosolymitanum_1.jpg) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).*
+
 בסוף הסתיו אפשר לפעמים לראות צרור פרחים ורודים־סגולים יוצא מן הקרקע החשופה. לסתוונית ירושלים יש פקעת תת־קרקעית שממנה יכולים לצאת פרחים רבים בזה אחר זה. לכן באותו מקבץ עשויים להיראות יחד פרח שרק נפתח ופרח שכבר נובל.
 
 **שם מדעי:** *Colchicum hierosolymitanum*

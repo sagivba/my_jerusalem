@@ -11,6 +11,10 @@ tags: [nature, birds, jerusalem]
 
 [[Birds|ציפורים]] · [[Nature|טבע בירושלים]]
 
+![צילום של טריסטרמית](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Onychognathus_tristramii_-_female.JPG/960px-Onychognathus_tristramii_-_female.JPG)
+
+*צילום: Eitan Ferman · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Onychognathus_tristramii_-_female.JPG) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 מי שמכיר טריסטרמיות מנופי מדבר יהודה עשוי להיות מופתע מן ההקשר הירושלמי. העיר נמצאת על מעבר גאוגרפי, ולכן גם ציפורים המזוהות עם מצוקים ומדבר יכולות להופיע במרחב בנוי. זה אינו אומר שהן שכיחות בכל שכונה.
 
 **שם מדעי:** *Onychognathus tristramii*  

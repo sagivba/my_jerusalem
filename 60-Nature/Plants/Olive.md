@@ -11,6 +11,10 @@ tags: [nature, plants, jerusalem]
 
 [[Plants|צמחייה]] · [[Nature|טבע בירושלים]]
 
+![צילום של זית אירופי](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Olive_leaves_and_fruit.jpg/960px-Olive_leaves_and_fruit.jpg)
+
+*צילום: Prahlad balaji · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Olive_leaves_and_fruit.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 יש בירושלים עצים שכדאי לקרוא אותם כמו מבנה עתיק. הזית הוא אחד מהם: הגזע מסתעף, מתעוות ומתעבה, והנוף שמסביבו יכול ללמד על קרקע שעובדה בעבר. אלא שמראה מרשים אינו תעודת לידה. אין לקבוע שעץ מסוים בן מאות או אלפי שנים רק מפני שהוא מסוקס.
 
 **שם מדעי:** *Olea europaea*  
