@@ -201,7 +201,7 @@ index b431c53..5cc41a2 100644
      mobileExplorer.classList.remove("hide-until-loaded")
    }
 diff --git a/quartz/components/scripts/search.inline.ts b/quartz/components/scripts/search.inline.ts
-index 1f4c009..fa2b053 100644
+index 1f4c009..050d9ac 100644
 --- a/quartz/components/scripts/search.inline.ts
 +++ b/quartz/components/scripts/search.inline.ts
 @@ -15,7 +15,8 @@ interface Item {
@@ -234,7 +234,105 @@ index 1f4c009..fa2b053 100644
    if (!sidebar) return
 
    const searchButton = searchElement.querySelector(".search-button") as HTMLButtonElement
-@@ -332,8 +337,8 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data:
+@@ -197,7 +202,6 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data:
+     searchBar.focus()
+   }
+
+-  let currentHover: HTMLInputElement | null = null
+   async function shortcutHandler(e: HTMLElementEventMap["keydown"]) {
+     if (e.key === "k" && (e.ctrlKey || e.metaKey) && !e.shiftKey) {
+       e.preventDefault()
+@@ -215,52 +219,35 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data:
+       return
+     }
+
+-    if (currentHover) {
+-      currentHover.classList.remove("focus")
+-    }
+-
+-    // If search is active, then we will render the first result and display accordingly
+     if (!container.classList.contains("active")) return
++    const active = document.activeElement
++    if (active !== searchBar && !results.contains(active)) return
++
++    const cards = [...results.querySelectorAll<HTMLAnchorElement>("a.result-card[href]")]
++    const focused = cards.indexOf(active as HTMLAnchorElement)
++
+     if (e.key === "Enter") {
+-      // If result has focus, navigate to that one, otherwise pick first result
+-      if (results.contains(document.activeElement)) {
+-        const active = document.activeElement as HTMLInputElement
+-        if (active.classList.contains("no-match")) return
+-        await displayPreview(active)
+-        active.click()
+-      } else {
+-        const anchor = document.getElementsByClassName("result-card")[0] as HTMLInputElement | null
+-        if (!anchor || anchor.classList.contains("no-match")) return
+-        await displayPreview(anchor)
+-        anchor.click()
+-      }
+-    } else if (e.key === "ArrowUp" || (e.shiftKey && e.key === "Tab")) {
+-      e.preventDefault()
+-      if (results.contains(document.activeElement)) {
+-        // If an element in results-container already has focus, focus previous one
+-        const currentResult = currentHover
+-          ? currentHover
+-          : (document.activeElement as HTMLInputElement | null)
+-        const prevResult = currentResult?.previousElementSibling as HTMLInputElement | null
+-        currentResult?.classList.remove("focus")
+-        prevResult?.focus()
+-        if (prevResult) currentHover = prevResult
+-        await displayPreview(prevResult)
+-      }
+-    } else if (e.key === "ArrowDown" || e.key === "Tab") {
+-      e.preventDefault()
+-      // The results should already been focused, so we need to find the next one.
+-      // The activeElement is the search bar, so we need to find the first result and focus it.
+-      if (document.activeElement === searchBar || currentHover !== null) {
+-        const firstResult = currentHover
+-          ? currentHover
+-          : (document.getElementsByClassName("result-card")[0] as HTMLInputElement | null)
+-        const secondResult = firstResult?.nextElementSibling as HTMLInputElement | null
+-        firstResult?.classList.remove("focus")
+-        secondResult?.focus()
+-        if (secondResult) currentHover = secondResult
+-        await displayPreview(secondResult)
++      const target = cards[focused] ?? cards[0]
++      if (target) {
++        e.preventDefault()
++        target.click()
+       }
++      return
++    }
++
++    const backward = e.key === "ArrowUp" || (e.key === "Tab" && e.shiftKey)
++    const forward = e.key === "ArrowDown" || (e.key === "Tab" && !e.shiftKey)
++    if (!backward && !forward) return
++    e.preventDefault()
++
++    const nextIndex = backward ? (focused < 0 ? cards.length - 1 : focused - 1) : focused + 1
++    const next = cards[nextIndex]
++    if (next) {
++      results.querySelector(".result-card.focus")?.classList.remove("focus")
++      next.focus()
++      await displayPreview(next)
++    } else if (e.key === "Tab") {
++      searchBar.focus()
+     }
+   }
+
+@@ -301,9 +288,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data:
+     itemTile.classList.add("result-card")
+     itemTile.id = slug
+     itemTile.href = resolveUrl(slug).toString()
+-    itemTile.innerHTML = `<h3>${title}</h3>${htmlTags}${
+-      enablePreview && window.innerWidth > 600 ? "" : `<p>${content}</p>`
+-    }`
++    itemTile.innerHTML = `<h3>${title}</h3>${htmlTags}<p${enablePreview ? ' class="preview"' : ""}>${content}</p>`
+     itemTile.addEventListener("click", (event) => {
+       if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
+       hideSearch()
+@@ -332,8 +317,8 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data:
      removeAllChildren(results)
      if (finalResults.length === 0) {
        results.innerHTML = `<a class="result-card no-match">
@@ -245,7 +343,15 @@ index 1f4c009..fa2b053 100644
        </a>`
      } else {
        results.append(...finalResults.map(resultToHTML))
-@@ -408,7 +413,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data:
+@@ -346,7 +331,6 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data:
+       // focus on first result, then also dispatch preview immediately
+       const firstChild = results.firstElementChild as HTMLElement
+       firstChild.classList.add("focus")
+-      currentHover = firstChild as HTMLInputElement
+       await displayPreview(firstChild)
+     }
+   }
+@@ -408,7 +392,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data:
            query: query,
            // return at least 10000 documents, so it is enough to filter them by tag (implemented in flexsearch)
            limit: Math.max(numSearchResults, 10000),
@@ -254,7 +360,7 @@ index 1f4c009..fa2b053 100644
            tag: tag,
          })
          for (let searchResult of searchResults) {
-@@ -429,7 +434,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data:
+@@ -429,7 +413,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data:
        searchResults = await index.searchAsync({
          query: currentSearchTerm,
          limit: numSearchResults,
@@ -263,7 +369,7 @@ index 1f4c009..fa2b053 100644
        })
      }
 
-@@ -441,6 +446,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data:
+@@ -441,6 +425,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data:
      // order titles ahead of content
      const allIds: Set<number> = new Set([
        ...getByField("title"),
