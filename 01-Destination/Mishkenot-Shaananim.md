@@ -11,9 +11,9 @@ recheck_before_visit: []
 
 מן המדרון שמול חומות [[Old-City|העיר העתיקה]] קל לראות את הבית הארוך של משכנות שאננים ואת [[Montefiore-Windmill|טחנת הרוח]]. קשה יותר לדמיין כמה יוצא דופן היה לגור כאן כשהמרחב שמחוץ לחומות עוד לא היה רצף עירוני בנוי. משכנות שאננים ו[[Yemin-Moshe|ימין משה]] סמוכות זו לזו, אבל אינן אותה שכונה: משכנות שאננים קדמה לה בכשלושה עשורים.
 
-![בית אבן עם זוג חלונות מקושתים במשכנות שאננים](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Mishkenot_Shaananim_-_house.jpg/960px-Mishkenot_Shaananim_-_house.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![בית האבן הארוך של משכנות שאננים, עם שורת קשתות וגן לאורך החזית](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Mishkenot_Shaananim.jpg/960px-Mishkenot_Shaananim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*צילום: Mendeleyev · [מקור](https://commons.wikimedia.org/wiki/File:Mishkenot_Shaananim_-_house.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+*צילום: Olevy · [מקור](https://commons.wikimedia.org/wiki/File:Mishkenot_Shaananim.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
 
 ## בית חולים שלא הוקם ושכונה שנבנתה
 

@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 ![מורדות הר הזיתים המכוסים שורות מצבות אבן של בית הקברות היהודי](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/JERUSALEM_Mount_of_Olives_Cemetery.JPG/960px-JERUSALEM_Mount_of_Olives_Cemetery.JPG)
 
-*צילום: Matthias Kopp · [מקור](https://commons.wikimedia.org/wiki/File:JERUSALEM_Mount_of_Olives_Cemetery.JPG) · [Public domain](https://commons.wikimedia.org/wiki/Template:PD-self).*
+*צילום: Matthias Kopp · [מקור](https://commons.wikimedia.org/wiki/File:JERUSALEM_Mount_of_Olives_Cemetery.JPG) · [Public domain](https://commons.wikimedia.org/wiki/File:JERUSALEM_Mount_of_Olives_Cemetery.JPG#Licensing).*
 
 ## מערות קדומות ומצבות מאוחרות
 

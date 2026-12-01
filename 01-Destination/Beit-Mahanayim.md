@@ -15,7 +15,7 @@ recheck_before_visit: [גישה, נגישות, כניסה למבנים]
 
 ![חזית בית מחניים ופתח המבנה](https://upload.wikimedia.org/wikipedia/commons/4/4a/PikiWiki_Israel_13131_Mahanaim_House_in_Jerusalem.jpg)
 
-צילום: צילום:דר אבישי טייכר · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13131_Mahanaim_House_in_Jerusalem.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5)
+צילום: ד״ר אבישי טייכר · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13131_Mahanaim_House_in_Jerusalem.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5)
 
 ## שני בתים ובנקאי אחד
 

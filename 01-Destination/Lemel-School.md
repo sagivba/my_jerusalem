@@ -15,7 +15,7 @@ recheck_before_visit: [גישה, נגישות, כניסה למבנים]
 
 ![חזית בית הספר למל המעוטרת במגן דוד](https://upload.wikimedia.org/wikipedia/commons/a/a4/PikiWiki_Israel_13157_Lemel_School_in_Jerusalem.jpg)
 
-צילום: צילום:ד"ר אבישי טייכר · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13157_Lemel_School_in_Jerusalem.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5)
+צילום: ד״ר אבישי טייכר · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13157_Lemel_School_in_Jerusalem.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5)
 
 ## חינוך, תרומה ומחלוקת
 

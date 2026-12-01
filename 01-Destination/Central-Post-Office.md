@@ -11,9 +11,9 @@ recheck_before_visit: []
 
 ברחוב יפו, ליד [[Generali-Building|בניין ג׳נרלי והאריה המכונף]], ניצב בניין שתוכנן כדי להיראות כמו מוסד ציבורי חשוב. בשנות המנדט דואר, טלגרף וטלפון היו חלק מתשתית הקשר של העיר, והבניין העניק להם מקום בולט במרכזה.
 
-![שלט המורשת הכחול של בית הדואר המרכזי ברחוב יפו](https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Central_Post_Office_-_Jaffa_road_-_Jerusalem_1.jpg/500px-Central_Post_Office_-_Jaffa_road_-_Jerusalem_1.jpg)
+![חזית בית הדואר המרכזי ברחוב יפו, ובה שערי האבן המקושתים וסמל הדואר האדום](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Jerusalem_Central_Post_Office_P1050617.JPG/960px-Jerusalem_Central_Post_Office_P1050617.JPG)
 
-*צילום: Danny Gershoni · [מקור](https://commons.wikimedia.org/wiki/File:Central_Post_Office_-_Jaffa_road_-_Jerusalem_1.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+*צילום: Djampa · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem_Central_Post_Office_P1050617.JPG) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 ## הסיפור והבניין
 

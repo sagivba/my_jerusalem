@@ -12,9 +12,9 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 התצפית מהר הזיתים נותנת הזדמנות להבין את ירושלים גם מבחינה גאוגרפית. בין הרכס לעיר העתיקה עובר נחל קדרון, ומעבר לעמק עולים מדרונות [[City-of-David|עיר דוד]] וחומת [[Temple-Mount|הר הבית]]. ממזרח נראים בית הקברות, כנסיות ומתחמי מגורים. צפונה ממשיך הרכס לכיוון אוגוסטה ויקטוריה והר הצופים, וממזרח יורדות דרכים אל בית עניה ומדבר יהודה. במבט על הנוף אפשר להבין מדוע דרכי הגישה לעיר, העלייה לרגל ומקומות הקבורה נפגשו כאן.
 
-![הר הזיתים והמדרון הבנוי בירושלים, במבט מעבר לעצים](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Har_Hazeitim_IMG_3399.JPG/960px-Har_Hazeitim_IMG_3399.JPG)
+![תצלום אווירי של הר הזיתים, עם שורות הקברים על המדרון באור נמוך](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/ISR-2013-Aerial-Jerusalem-Mount_of_Olives_02.jpg/960px-ISR-2013-Aerial-Jerusalem-Mount_of_Olives_02.jpg)
 
-*צילום: Deror Avi · [מקור](https://commons.wikimedia.org/wiki/File:Har_Hazeitim_IMG_3399.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).*
+*צילום: Godot13 · [מקור](https://commons.wikimedia.org/wiki/File:ISR-2013-Aerial-Jerusalem-Mount_of_Olives_02.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).*
 
 ## הר אחד ומסורות שונות
 

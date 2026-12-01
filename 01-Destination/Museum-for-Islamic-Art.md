@@ -12,9 +12,9 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 במוזיאון שב[[Talbiya|טלביה]] פוגשים כתבי יד, כלי חרס ומתכת, אריגים ולצדם אוסף שעונים. יש כאן הזדמנות להתבונן בשני סוגים שונים של מלאכת מחשבת: באמנות האסלאמית אפשר לראות כיצד משתלבים הצורה והכתב, ובשעונים האירופיים את הדיוק שנדרש כדי ליצור מנגנון זעיר.
 
-![חזית האבן המקומרת של המוזיאון לאמנות האסלאם בירושלים](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/L._A._Mayer_Institute_P4110088.JPG/960px-L._A._Mayer_Institute_P4110088.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20080412163459)
+![חזית המוזיאון לאמנות האסלאם עם קשתות הכניסה והכיתוב](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Islam_art_museum1.JPG/960px-Islam_art_museum1.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20081212133839)
 
-*צילום: Deror avi · [מקור](https://commons.wikimedia.org/wiki/File:L._A._Mayer_Institute_P4110088.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+*צילום: Adiel lo · [מקור](https://commons.wikimedia.org/wiki/File:Islam_art_museum1.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
 
 ## מורה, תלמידה ומוזיאון
 

@@ -12,9 +12,9 @@ recheck_before_visit: [גישה, נגישות, כניסה למבנים]
 
 בין בית האבן ברחוב חזקיהו המלך למנזר סן סימון אפשר לקרוא שלוש שכבות של קטמון הוותיקה. המנזר משמר מסורת נוצרית. הווילות מספרות על התרחבותה של ירושלים דרומה ועל חיי המשפחות הערביות שחיו כאן. השיכונים ושינויי השימוש בבתים מעידים על מה שקרה לשכונה אחרי מלחמת 1948.
 
-![חזית האבן של מנזר סן סימון בשכונת קטמון בירושלים](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/PikiWiki_Israel_12865_st._simon_monastery_in_katamon.jpg/960px-PikiWiki_Israel_12865_st._simon_monastery_in_katamon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![הכיפה ומגדל הפעמונים של מנזר סן סימון מאחורי חומת אבן ועצים](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/PikiWiki_Israel_12865_st._simon_monastery_in_katamon.jpg/960px-PikiWiki_Israel_12865_st._simon_monastery_in_katamon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*צילום: ד"ר אבישי טייכר · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_12865_st._simon_monastery_in_katamon.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+*צילום: ד״ר אבישי טייכר (PikiWiki Israel) · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_12865_st._simon_monastery_in_katamon.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
 
 ## משפחות ומגרשים בשולי העיר
 
