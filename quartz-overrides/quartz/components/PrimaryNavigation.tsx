@@ -5,46 +5,41 @@ import siteConfig from "../../site.config.json"
 // @ts-expect-error Quartz's .inline loader imports this client script as a string at build time.
 import script from "./scripts/primaryNavigation.inline"
 
-type NavigationItem = { label: string; slug: string }
-const navigationItems = siteConfig.navigation as NavigationItem[]
-
 const PrimaryNavigation: QuartzComponent = ({ cfg, fileData }: QuartzComponentProps) => {
   const current = fileData.slug ?? ("index" as FullSlug)
   const basePath = new URL(`https://${cfg.baseUrl ?? "example.com"}`).pathname.replace(/\/?$/, "/")
+  const href = (slug: FullSlug) =>
+    current === "404"
+      ? `${basePath}${slug === "index" ? "" : slug}`
+      : resolveRelative(current, slug)
+
   return (
-    <nav class="primary-navigation" dir="rtl" aria-label={"\u05e0\u05d9\u05d5\u05d5\u05d8 \u05e8\u05d0\u05e9\u05d9"}>
-      <button
-        class="primary-navigation-toggle"
-        type="button"
-        aria-expanded="false"
-        aria-controls="primary-navigation-items"
-      >
-        <span>{"\u05ea\u05e4\u05e8\u05d9\u05d8"}</span>
-        <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24">
-          <path d="M4 6h16M4 12h16M4 18h16" />
+    <>
+      <a class="skip-to-content" data-router-ignore href="#main-content">דילוג לתוכן הראשי</a>
+      <a class="atlas-brand internal" href={href("index" as FullSlug)}>
+        <svg viewBox="0 0 36 40" width="30" height="34" fill="none" stroke="currentColor"
+          stroke-width="2" aria-hidden="true">
+          <path d="M3 37V18Q18 0 33 18V37M10 37V22Q18 10 26 22V37M1 37H35M18 1V8" />
         </svg>
-      </button>
-      <ul id="primary-navigation-items">
-        {navigationItems.map(({ label, slug }) => {
-          const target = slug as FullSlug
-          const href =
-            fileData.slug === "404"
-              ? `${basePath}${target === "index" ? "" : target}`
-              : resolveRelative(current, target)
-          return (
+        <span>{siteConfig.siteTitle}</span>
+      </a>
+      <nav class="primary-navigation" aria-label="ניווט ראשי">
+        <button class="primary-navigation-toggle" type="button"
+          aria-expanded="false" aria-controls="primary-navigation-items">
+          תפריט
+        </button>
+        <ul id="primary-navigation-items">
+          {siteConfig.navigation.map(({ label, slug }) => (
             <li>
-              <a
-                href={href}
-                class="internal"
-                aria-current={fileData.slug === target ? "page" : undefined}
-              >
+              <a href={href(slug as FullSlug)} class="internal"
+                aria-current={current === slug ? "page" : undefined}>
                 {label}
               </a>
             </li>
-          )
-        })}
-      </ul>
-    </nav>
+          ))}
+        </ul>
+      </nav>
+    </>
   )
 }
 

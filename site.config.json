@@ -12,8 +12,12 @@
       "slug": "index"
     },
     {
-      "label": "ירושלים",
+      "label": "מקומות",
       "slug": "00-Index/Destination"
+    },
+    {
+      "label": "מסלולי הליכה",
+      "slug": "00-Index/Routes"
     },
     {
       "label": "אדריכלות",
@@ -22,10 +26,6 @@
     {
       "label": "טבע",
       "slug": "00-Index/Nature"
-    },
-    {
-      "label": "מסלולי הליכה בירושלים",
-      "slug": "00-Index/Routes"
     }
   ]
 }

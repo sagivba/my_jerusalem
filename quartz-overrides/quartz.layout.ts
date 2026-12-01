@@ -26,7 +26,7 @@ const breadcrumbs = Component.Breadcrumbs({
 
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
-  header: [Component.PrimaryNavigation()],
+  header: [Component.PrimaryNavigation(), Component.Search(), Component.Darkmode()],
   afterBody: [],
   footer: Component.Footer({
     links: {
@@ -46,17 +46,7 @@ export const defaultContentPageLayout: PageLayout = {
     Component.RouteIndex(),
     Component.RouteMap(),
   ],
-  left: [
-    Component.PageTitle(),
-    Component.MobileOnly(Component.Spacer()),
-    Component.Flex({
-      components: [
-        { Component: Component.Search(), grow: true },
-        { Component: Component.Darkmode() },
-      ],
-    }),
-    travelExplorer,
-  ],
+  left: [travelExplorer],
   right: [
     Component.Graph(),
     Component.DesktopOnly(Component.TableOfContents()),
@@ -66,16 +56,6 @@ export const defaultContentPageLayout: PageLayout = {
 
 export const defaultListPageLayout: PageLayout = {
   beforeBody: [breadcrumbs, Component.ArticleTitle(), Component.ContentMeta({ separator: "·" })],
-  left: [
-    Component.PageTitle(),
-    Component.MobileOnly(Component.Spacer()),
-    Component.Flex({
-      components: [
-        { Component: Component.Search(), grow: true },
-        { Component: Component.Darkmode() },
-      ],
-    }),
-    travelExplorer,
-  ],
+  left: [travelExplorer],
   right: [],
 }

@@ -22,8 +22,8 @@ export default ((opts?: Options) => {
   const year = new Intl.DateTimeFormat("en", { timeZone: "Asia/Jerusalem", year: "numeric" }).format(builtAt)
 
   const Footer: QuartzComponent = ({ displayClass, cfg }: QuartzComponentProps) => (
-    <footer class={`${displayClass ?? ""}`}>
-      <p dir="rtl">עדכון האתר האחרון: <time datetime={builtAt.toISOString()}>{displayDate}</time> (שעון ישראל)</p>
+    <footer class={`atlas-footer ${displayClass ?? ""}`} dir="rtl">
+      <p dir="rtl">פרסום האתר האחרון: <time datetime={builtAt.toISOString()}>{displayDate}</time> (שעון ישראל)</p>
       <p>
         {i18n(cfg.locale).components.footer.createdWith}{" "}
         <a href="https://quartz.jzhao.xyz/">Quartz v{version}</a> © {year}

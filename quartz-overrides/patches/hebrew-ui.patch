@@ -1,6 +1,169 @@
+diff --git a/quartz/components/Breadcrumbs.tsx b/quartz/components/Breadcrumbs.tsx
+index d0faeab..4c6acf0 100644
+--- a/quartz/components/Breadcrumbs.tsx
++++ b/quartz/components/Breadcrumbs.tsx
+@@ -14,6 +14,7 @@ interface BreadcrumbOptions {
+    * Symbol between crumbs
+    */
+   spacerSymbol: string
++  folderLabels?: Record<string, string>
+   /**
+    * Name of first crumb
+    */
+@@ -104,6 +105,8 @@ export default ((opts?: Partial<BreadcrumbOptions>) => {
+         currentPath = joinSegments(currentPath, slugParts[i])
+         const includeTrailingSlash = !isTagPath || i < slugParts.length - 1
+
++        curPathSegment = options.folderLabels?.[currentPath] ?? curPathSegment
++
+         // Format and add current crumb
+         const crumb = formatCrumb(
+           curPathSegment,
+@@ -123,7 +126,7 @@ export default ((opts?: Partial<BreadcrumbOptions>) => {
+     }
+
+     return (
+-      <nav class={classNames(displayClass, "breadcrumb-container")} aria-label="breadcrumbs">
++      <nav class={classNames(displayClass, "breadcrumb-container")} aria-label="מיקום באתר">
+         {crumbs.map((crumb, index) => (
+           <div class="breadcrumb-element">
+             <a href={crumb.path}>{crumb.displayName}</a>
+diff --git a/quartz/components/Explorer.tsx b/quartz/components/Explorer.tsx
+index 56784f1..b423cb9 100644
+--- a/quartz/components/Explorer.tsx
++++ b/quartz/components/Explorer.tsx
+@@ -77,22 +77,10 @@ export default ((userOpts?: Partial<Options>) => {
+           type="button"
+           class="explorer-toggle mobile-explorer hide-until-loaded"
+           data-mobile={true}
++          aria-expanded={false}
+           aria-controls="explorer-content"
+         >
+-          <svg
+-            xmlns="http://www.w3.org/2000/svg"
+-            width="24"
+-            height="24"
+-            viewBox="0 0 24 24"
+-            stroke-width="2"
+-            stroke-linecap="round"
+-            stroke-linejoin="round"
+-            class="lucide-menu"
+-          >
+-            <line x1="4" x2="20" y1="12" y2="12" />
+-            <line x1="4" x2="20" y1="6" y2="6" />
+-            <line x1="4" x2="20" y1="18" y2="18" />
+-          </svg>
++          {opts.title ?? i18n(cfg.locale).components.explorer.title}
+         </button>
+         <button
+           type="button"
+@@ -116,7 +104,7 @@ export default ((userOpts?: Partial<Options>) => {
+             <polyline points="6 9 12 15 18 9"></polyline>
+           </svg>
+         </button>
+-        <div class="explorer-content" aria-expanded={false}>
++        <div class="explorer-content" id="explorer-content">
+           <OverflowList class="explorer-ul" />
+         </div>
+         <template id="template-file">
+diff --git a/quartz/components/Graph.tsx b/quartz/components/Graph.tsx
+index 907372e..abe1492 100644
+--- a/quartz/components/Graph.tsx
++++ b/quartz/components/Graph.tsx
+@@ -68,7 +68,7 @@ export default ((opts?: Partial<GraphOptions>) => {
+         <h3>{i18n(cfg.locale).components.graph.title}</h3>
+         <div class="graph-outer">
+           <div class="graph-container" data-cfg={JSON.stringify(localGraph)}></div>
+-          <button class="global-graph-icon" aria-label="Global Graph">
++          <button class="global-graph-icon" aria-label="פתח גרף אתר">
+             <svg
+               version="1.1"
+               xmlns="http://www.w3.org/2000/svg"
+diff --git a/quartz/components/renderPage.tsx b/quartz/components/renderPage.tsx
+index 19324f5..48c83d6 100644
+--- a/quartz/components/renderPage.tsx
++++ b/quartz/components/renderPage.tsx
+@@ -236,15 +236,15 @@ export function renderPage(
+       <Head {...componentData} />
+       <body data-slug={slug}>
+         <div id="quartz-root" class="page">
++          <Header {...componentData}>
++            {header.map((HeaderComponent) => (
++              <HeaderComponent {...componentData} />
++            ))}
++          </Header>
+           <Body {...componentData}>
+             {LeftComponent}
+-            <div class="center">
++            <main class="center" id="main-content" tabIndex={-1}>
+               <div class="page-header">
+-                <Header {...componentData}>
+-                  {header.map((HeaderComponent) => (
+-                    <HeaderComponent {...componentData} />
+-                  ))}
+-                </Header>
+                 <div class="popover-hint">
+                   {beforeBody.map((BodyComponent) => (
+                     <BodyComponent {...componentData} />
+@@ -258,7 +258,7 @@ export function renderPage(
+                   <BodyComponent {...componentData} />
+                 ))}
+               </div>
+-            </div>
++            </main>
+             {RightComponent}
+             <Footer {...componentData} />
+           </Body>
+diff --git a/quartz/components/scripts/explorer.inline.ts b/quartz/components/scripts/explorer.inline.ts
+index b431c53..2e31012 100644
+--- a/quartz/components/scripts/explorer.inline.ts
++++ b/quartz/components/scripts/explorer.inline.ts
+@@ -23,11 +23,10 @@ let currentExplorerState: Array<FolderState>
+ function toggleExplorer(this: HTMLElement) {
+   const nearestExplorer = this.closest(".explorer") as HTMLElement
+   if (!nearestExplorer) return
+-  nearestExplorer.classList.toggle("collapsed")
+-  nearestExplorer.setAttribute(
+-    "aria-expanded",
+-    nearestExplorer.getAttribute("aria-expanded") === "true" ? "false" : "true",
+-  )
++  const expanded = !nearestExplorer.classList.toggle("collapsed")
++  nearestExplorer.querySelectorAll(".explorer-toggle").forEach((button) => {
++    button.setAttribute("aria-expanded", String(expanded))
++  })
+ }
+
+ function toggleFolder(evt: MouseEvent) {
+@@ -264,13 +263,22 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
+
+   // if mobile hamburger is visible, collapse by default
+   for (const explorer of document.getElementsByClassName("explorer")) {
+-    const mobileExplorer = explorer.querySelector(".mobile-explorer")
++    const mobileExplorer = explorer.querySelector<HTMLButtonElement>(".mobile-explorer")
+     if (!mobileExplorer) return
+
+     if (mobileExplorer.checkVisibility()) {
+       explorer.classList.add("collapsed")
+-      explorer.setAttribute("aria-expanded", "false")
++      mobileExplorer.setAttribute("aria-expanded", "false")
++    }
++    const closeOnEscape = (event: KeyboardEvent) => {
++      if (event.key === "Escape" && mobileExplorer.checkVisibility() &&
++          !explorer.classList.contains("collapsed")) {
++        toggleExplorer.call(mobileExplorer)
++        mobileExplorer.focus()
++      }
+     }
++    document.addEventListener("keydown", closeOnEscape)
++    window.addCleanup(() => document.removeEventListener("keydown", closeOnEscape))
+
+     mobileExplorer.classList.remove("hide-until-loaded")
+   }
+diff --git a/quartz/components/scripts/search.inline.ts b/quartz/components/scripts/search.inline.ts
+index 1f4c009..fa2b053 100644
 --- a/quartz/components/scripts/search.inline.ts
 +++ b/quartz/components/scripts/search.inline.ts
-@@ -15,7 +15,8 @@
+@@ -15,7 +15,8 @@ interface Item {
  type SearchType = "basic" | "tags"
  let searchType: SearchType = "basic"
  let currentSearchTerm: string = ""
@@ -10,28 +173,38 @@
  let index = new FlexSearch.Document<Item>({
    charset: "latin:extra",
    encode: encoder,
-@@ -25,6 +26,10 @@
-     index: [
-       {
+@@ -27,6 +28,10 @@ let index = new FlexSearch.Document<Item>({
          field: "title",
-+        tokenize: "forward",
-+      },
-+      {
-+        field: "slug",
          tokenize: "forward",
        },
++      {
++        field: "slug",
++        tokenize: "forward",
++      },
        {
-@@ -332,7 +337,7 @@
+         field: "content",
+         tokenize: "forward",
+@@ -147,7 +152,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data:
+   const container = searchElement.querySelector(".search-container") as HTMLElement
+   if (!container) return
+
+-  const sidebar = container.closest(".sidebar") as HTMLElement
++  const sidebar = container.closest(".sidebar, header") as HTMLElement
+   if (!sidebar) return
+
+   const searchButton = searchElement.querySelector(".search-button") as HTMLButtonElement
+@@ -332,8 +337,8 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data:
      removeAllChildren(results)
      if (finalResults.length === 0) {
        results.innerHTML = `<a class="result-card no-match">
 -          <h3>No results.</h3>
-+          <h3>לא נמצאו תוצאות</h3>
 -          <p>Try another search term?</p>
++          <h3>לא נמצאו תוצאות</h3>
 +          <p>נסו מילות חיפוש אחרות.</p>
        </a>`
      } else {
-@@ -408,7 +413,7 @@
+       results.append(...finalResults.map(resultToHTML))
+@@ -408,7 +413,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data:
            query: query,
            // return at least 10000 documents, so it is enough to filter them by tag (implemented in flexsearch)
            limit: Math.max(numSearchResults, 10000),
@@ -40,7 +213,7 @@
            tag: tag,
          })
          for (let searchResult of searchResults) {
-@@ -429,7 +434,7 @@
+@@ -429,7 +434,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data:
        searchResults = await index.searchAsync({
          query: currentSearchTerm,
          limit: numSearchResults,
@@ -49,7 +222,7 @@
        })
      }
 
-@@ -441,6 +446,7 @@
+@@ -441,6 +446,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data:
      // order titles ahead of content
      const allIds: Set<number> = new Set([
        ...getByField("title"),
@@ -57,43 +230,3 @@
        ...getByField("content"),
        ...getByField("tags"),
      ])
---- a/quartz/components/Breadcrumbs.tsx
-+++ b/quartz/components/Breadcrumbs.tsx
-@@ -14,6 +14,7 @@
-    * Symbol between crumbs
-    */
-   spacerSymbol: string
-+  folderLabels?: Record<string, string>
-   /**
-    * Name of first crumb
-    */
-@@ -104,6 +105,8 @@
-         currentPath = joinSegments(currentPath, slugParts[i])
-         const includeTrailingSlash = !isTagPath || i < slugParts.length - 1
-
-+        curPathSegment = options.folderLabels?.[currentPath] ?? curPathSegment
-+
-         // Format and add current crumb
-         const crumb = formatCrumb(
-           curPathSegment,
-@@ -123,7 +126,7 @@
-     }
-
-     return (
--      <nav class={classNames(displayClass, "breadcrumb-container")} aria-label="breadcrumbs">
-+      <nav class={classNames(displayClass, "breadcrumb-container")} aria-label="מיקום באתר">
-         {crumbs.map((crumb, index) => (
-           <div class="breadcrumb-element">
-             <a href={crumb.path}>{crumb.displayName}</a>
-
---- a/quartz/components/Graph.tsx
-+++ b/quartz/components/Graph.tsx
-@@ -68,7 +68,7 @@
-         <h3>{i18n(cfg.locale).components.graph.title}</h3>
-         <div class="graph-outer">
-           <div class="graph-container" data-cfg={JSON.stringify(localGraph)}></div>
--          <button class="global-graph-icon" aria-label="Global Graph">
-+          <button class="global-graph-icon" aria-label="פתח גרף אתר">
-             <svg
-               version="1.1"
-               xmlns="http://www.w3.org/2000/svg"
