@@ -7,14 +7,14 @@
 
 | תוצאה | רשומות |
 |---|---:|
-| APPLIED | 109 |
+| APPLIED | 110 |
 | ALREADY_PRESENT | 0 |
-| BLOCKED | 1 |
+| BLOCKED | 0 |
 | סך הכול | 110 |
 
-רשומה 9 חסומה: בגבעת התנ״ך נועדה ההחלפה לקשר את סתוונית היורה אל `60-Nature/Plants/Stevens-Colchicum.md`, שאינו קיים בגרסת הבסיס. העוגן נשאר כפי שהוא. ניתן לחזור לרשומה אם יעד זה יתווסף ויפורסם. קישור 140 הוטמע לפי ההנחיה בחבילה. תיקון G-002 מחוץ להיקף.
+רשומה 9 נחסמה בסבב הראשון משום שה־JSON הצביע על `01-Destination/Stevens-Colchicum.md`. הערך כבר היה קיים בגרסת הבסיס בנתיב `60-Nature/Plants/Stevens-Colchicum.md`. בהמשך הטיפול בסתווניות ובעמק המצלבה הוטמעה ההחלפה המדויקת, עם יעד שנבדק בתוצרי הבנייה. קישור 140 הוטמע לפי ההנחיה בחבילה. תיקון G-002 מחוץ להיקף.
 
-## אימות מקומי
+## אימות מקומי בסבב הראשון
 
 - בניית Quartz v4.5.0 עם Node.js 24.22.3 עברה לפני ואחרי ההטמעה באמצעות `bash scripts/build-site.sh --concurrency 1`.
 - כל 109 הקישורים החדשים הופיעו בכיתוב המאושר, פעם אחת ליעד הנכון בגוף הדף ובאינדקס הקישורים של Quartz. הטקסט הגלוי של כל 92 הדפים שהשתנו זהה לזה של גרסת הבסיס.
@@ -22,6 +22,12 @@
 - רשימות 312 דפי ה־HTML ו־277 פריטי אינדקס התוכן זהות לפני ואחרי. כל 22 הטיוטות נעדרות מן התוצרים ומאינדקס התוכן.
 - הסרה של תחביר ה־WikiLink החדש בכל החלפה משחזרת בדיוק את העוגן המקורי. היפוך 109 ההחלפות בסדר הפוך משחזר את 92 קובצי המקור בשלמותם. מעבר להחלפות ולתיעוד המעקב, ה־diff נקי. `git diff --check` עבר.
 - כל 38 בדיקות Quartz וההתאמות למאגר עברו בהרצה באמצעות `node --import tsx --test` על קובצי הבדיקה. הפקודה `npm test` נעצרה תחילה ב־`EPERM` ביצירת שקע IPC של tsx בסביבה המקומית. בדיקת TypeScript עם `tsc --noEmit` עברה.
+
+## אימות לאחר השלמת רשומה 9 ועדכון ערכי הסתווניות
+
+- בניית Quartz עברה. כל 110 הקישורים שבחבילה אומתו ב־HTML ב־92 דפים עם כיתוב ויעד תואמים. הטקסט הגלוי של 92 הדפים נשאר זהה לטקסט בגרסת הבסיס.
+- בסריקת 313 דפי HTML נמצאו 12,941 קישורים מקומיים ו־38 הפניות לתמונות מקומיות, ללא יעד או עוגן חסרים. כל 22 הטיוטות אינן בתוצרים. דף סתוונית ירושלים הוא הדף החדש היחיד.
+- אומת שניתן להגיע מעמק המצלבה לערכים הנפרדים של שני המינים, מכל אחד מהם בחזרה לעמק, ומאינדקס הצמחייה לערך החדש.
 
 ## תוצאות לפי רשומה
 
@@ -32,7 +38,7 @@
 | 6 | `01-Destination/Benei-Hezir-Tomb.md` | `01-Destination/Absaloms-Pillar.md` | APPLIED |  |
 | 7 | `01-Destination/Bethphage.md` | `01-Destination/Old-City.md` | APPLIED |  |
 | 8 | `01-Destination/Bible-Hill.md` | `01-Destination/Old-City.md` | APPLIED |  |
-| 9 | `01-Destination/Bible-Hill.md` | `01-Destination/Stevens-Colchicum.md` | BLOCKED | קובץ היעד חסר. |
+| 9 | `01-Destination/Bible-Hill.md` | `60-Nature/Plants/Stevens-Colchicum.md` | APPLIED | הנתיב שבחבילה שויך לתיקייה שגויה. היעד הקיים והקישור אליו אומתו בבנייה. |
 | 13 | `01-Destination/Courtyard-Neighborhoods.md` | `01-Destination/Even-Israel.md` | APPLIED |  |
 | 14 | `01-Destination/Courtyard-Neighborhoods.md` | `01-Destination/Nahalat.md` | APPLIED |  |
 | 16 | `01-Destination/Damascus-Gate.md` | `01-Destination/Jaffa-Gate.md` | APPLIED |  |
