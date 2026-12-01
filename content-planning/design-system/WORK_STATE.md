@@ -19,3 +19,9 @@
 - Stage 3 applies the shared design to the category indexes, catalog, numbered route list, articles, route detail, tables and native Quartz search. The reading column, native TOC, Graph and Backlinks are retained where applicable. Verified and early-version route pages retain the existing Leaflet map, links, stop order and elevation profile.
 - Local build, TypeScript check and 38 tests passed. 312 generated HTML paths reconcile against baseline (the catalog is the only new path). The audit checked 12,352 internal links and fragments. All 19 listed routes reconcile with the source coordinates, stop order and profile assets. The protected corpus, runtime pin, Pages workflow and build scripts match the recovery commit.
 - Chromium interaction evidence covers navigation, search, Explorer, theme, TOC, Backlinks, Graph, direct links and browser history, the existing Leaflet map and elevation profiles, and reflow with 200% text sizing. Merge and live deployment are tracked by this stage's pull request.
+
+## Acceptance follow-up
+
+- PR #43 resolved mobile search layout, keyboard focus and route TOC contrast. Pages run 46643525801 published commit `43a23cb54a8d3708200f90cf98ad5ea228dc6a55`. Live Chromium checks verified the search at 320, 390, 800 and 1440 px in both themes, including Tab, Shift+Tab, Enter and Escape.
+- This follow-up places the existing route TOC above the map and article with mobile access. Article TOCs remain in their desktop sidebar. Route content, map data and profile assets are unchanged. Publication and live checks for this follow-up are tracked in its pull request.
+- The independent report also notes small chart labels on mobile (F04). That usability improvement is outside the three prioritized fixes.

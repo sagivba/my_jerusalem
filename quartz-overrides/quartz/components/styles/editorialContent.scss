@@ -485,7 +485,22 @@
   }
 }
 
-.page > #quartz-body:has(.atlas-route-summary, .route-map) {
+.atlas-route-toc {
+  margin-block: 1rem;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--atlas-border);
+  border-radius: 6px;
+  background: var(--atlas-surface);
+
+  .toc { min-block-size: 0; }
+  .toc-content.collapsed { display: none; }
+
+  .toc-header {
+    min-block-size: 44px;
+    inline-size: 100%;
+    text-align: start;
+  }
+
   .toc-content a {
     color: var(--secondary);
     opacity: 1;
@@ -499,7 +514,7 @@
     .explorer.collapsed > .explorer-content { display: none; }
   }
 
-  .page > #quartz-body:has(.atlas-page-kicker):not(:has(.atlas-category, .atlas-route-summary, .route-map, .knowledge-catalog)) {
+  .page > #quartz-body:has(.atlas-page-kicker):not(:has(.atlas-category, .atlas-route-summary, .atlas-route-toc, .route-map, .knowledge-catalog)) {
     grid-template-columns: minmax(10rem, 16rem) minmax(0, 47.5rem);
     grid-template-rows: auto auto auto;
     grid-template-areas: "grid-sidebar-left grid-sidebar-left" "grid-sidebar-right grid-center" "grid-footer grid-footer";
