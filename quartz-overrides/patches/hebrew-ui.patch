@@ -80,10 +80,10 @@ index 907372e..abe1492 100644
                version="1.1"
                xmlns="http://www.w3.org/2000/svg"
 diff --git a/quartz/components/renderPage.tsx b/quartz/components/renderPage.tsx
-index 19324f5..48c83d6 100644
+index 19324f5..560d61d 100644
 --- a/quartz/components/renderPage.tsx
 +++ b/quartz/components/renderPage.tsx
-@@ -236,15 +236,15 @@ export function renderPage(
+@@ -236,21 +236,23 @@ export function renderPage(
        <Head {...componentData} />
        <body data-slug={slug}>
          <div id="quartz-root" class="page">
@@ -95,17 +95,31 @@ index 19324f5..48c83d6 100644
            <Body {...componentData}>
              {LeftComponent}
 -            <div class="center">
-+            <main class="center" id="main-content" tabIndex={-1}>
-               <div class="page-header">
+-              <div class="page-header">
 -                <Header {...componentData}>
 -                  {header.map((HeaderComponent) => (
 -                    <HeaderComponent {...componentData} />
 -                  ))}
 -                </Header>
-                 <div class="popover-hint">
-                   {beforeBody.map((BodyComponent) => (
-                     <BodyComponent {...componentData} />
-@@ -258,7 +258,7 @@ export function renderPage(
+-                <div class="popover-hint">
+-                  {beforeBody.map((BodyComponent) => (
+-                    <BodyComponent {...componentData} />
+-                  ))}
++            <main class="center" id="main-content" tabIndex={-1}>
++              {slug !== "index" && (
++                <div class="page-header">
++                  <div class="popover-hint">
++                    {beforeBody.map((BodyComponent) => (
++                      <BodyComponent {...componentData} />
++                    ))}
++                  </div>
+                 </div>
+-              </div>
++              )}
+               <Content {...componentData} />
+               <hr />
+               <div class="page-footer">
+@@ -258,7 +260,7 @@ export function renderPage(
                    <BodyComponent {...componentData} />
                  ))}
                </div>
@@ -115,7 +129,7 @@ index 19324f5..48c83d6 100644
              <Footer {...componentData} />
            </Body>
 diff --git a/quartz/components/scripts/explorer.inline.ts b/quartz/components/scripts/explorer.inline.ts
-index b431c53..2e31012 100644
+index b431c53..665413b 100644
 --- a/quartz/components/scripts/explorer.inline.ts
 +++ b/quartz/components/scripts/explorer.inline.ts
 @@ -23,11 +23,10 @@ let currentExplorerState: Array<FolderState>
@@ -134,7 +148,7 @@ index b431c53..2e31012 100644
  }
 
  function toggleFolder(evt: MouseEvent) {
-@@ -264,13 +263,22 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
+@@ -264,13 +263,25 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
 
    // if mobile hamburger is visible, collapse by default
    for (const explorer of document.getElementsByClassName("explorer")) {
@@ -142,10 +156,14 @@ index b431c53..2e31012 100644
 +    const mobileExplorer = explorer.querySelector<HTMLButtonElement>(".mobile-explorer")
      if (!mobileExplorer) return
 
-     if (mobileExplorer.checkVisibility()) {
+-    if (mobileExplorer.checkVisibility()) {
++    const compact = document.querySelector(".atlas-home, .knowledge-catalog") !== null
++    if (mobileExplorer.checkVisibility() || compact) {
        explorer.classList.add("collapsed")
 -      explorer.setAttribute("aria-expanded", "false")
-+      mobileExplorer.setAttribute("aria-expanded", "false")
++      for (const button of explorer.querySelectorAll(".explorer-toggle")) {
++        button.setAttribute("aria-expanded", "false")
++      }
 +    }
 +    const closeOnEscape = (event: KeyboardEvent) => {
 +      if (event.key === "Escape" && mobileExplorer.checkVisibility() &&
