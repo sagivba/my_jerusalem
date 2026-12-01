@@ -1,5 +1,6 @@
 import type { QuartzComponent } from "./types"
 import { atlasSlugs, routeIsPreview, routeStopCount } from "./atlasData"
+import type { QuartzPluginData } from "../plugins/vfile"
 import type { FullSlug } from "../util/path"
 
 const categorySlugs = new Set<FullSlug>([
@@ -25,9 +26,13 @@ export const AtlasPageHeading: QuartzComponent = ({ fileData }) => {
   return label ? <p class="atlas-page-kicker">{label}</p> : null
 }
 
+export function isAtlasRoute(fileData: QuartzPluginData) {
+  return fileData.slug?.startsWith("80-Routes/") === true && fileData.frontmatter?.type === "route"
+}
+
 export const AtlasRouteSummary: QuartzComponent = ({ fileData }) => {
   const slug = fileData.slug
-  if (!slug?.startsWith("80-Routes/") || fileData.frontmatter?.type !== "route") return null
+  if (!slug || !isAtlasRoute(fileData)) return null
   const note = { ...fileData, slug }
   const stops = routeStopCount(note)
   const preview = routeIsPreview(note)

@@ -1,6 +1,8 @@
+import { h } from "preact"
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
-import { AtlasPageHeading, AtlasRouteSummary } from "./quartz/components/atlasPages"
+import type { QuartzComponent } from "./quartz/components/types"
+import { AtlasPageHeading, AtlasRouteSummary, isAtlasRoute } from "./quartz/components/atlasPages"
 import siteConfig from "./site.config.json"
 
 const travelExplorer = Component.Explorer({
@@ -25,6 +27,17 @@ const breadcrumbs = Component.Breadcrumbs({
   },
 })
 
+const TableOfContents = Component.TableOfContents()
+const RouteTableOfContents: QuartzComponent = ({ fileData, ...props }) => {
+  if (!isAtlasRoute(fileData) || !fileData.toc?.length) return null
+  return h("div", { class: "atlas-route-toc" }, h(TableOfContents, { fileData, ...props }))
+}
+const ArticleTableOfContents: QuartzComponent = (props) =>
+  isAtlasRoute(props.fileData) ? null : h(TableOfContents, props)
+
+Object.assign(RouteTableOfContents, TableOfContents)
+Object.assign(ArticleTableOfContents, TableOfContents)
+
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [Component.PrimaryNavigation(), Component.Search(), Component.Darkmode()],
@@ -46,11 +59,12 @@ export const defaultContentPageLayout: PageLayout = {
     Component.VisitStatus(),
     Component.ContentMeta({ showComma: false }),
     Component.TagList(),
+    RouteTableOfContents,
     Component.RouteMap(),
   ],
   left: [travelExplorer],
   right: [
-    Component.DesktopOnly(Component.TableOfContents()),
+    Component.DesktopOnly(ArticleTableOfContents),
     Component.Graph(),
     Component.Backlinks(),
   ],
