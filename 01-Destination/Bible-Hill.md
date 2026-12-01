@@ -12,6 +12,10 @@ nature_review: reviewed
 
 ליד צומת עמוס ומתחם התחנה הישנה נותרה גבעה קטנה שבולטת דווקא מפני שלא כולה בנויה. מן הגבעה אפשר להביט אל [[Old-City|העיר העתיקה]] ואל הנוף שממזרח לה. השם „גבעת התנ״ך” קשור, לפי החברה להגנת הטבע, לתכנית מן העבר להקים כאן מרכז לתקופת התנ״ך, שלא יצאה לפועל.
 
+![השטח הפתוח בגבעת התנ״ך ולצדו מבני אבן](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bible_Hill_P1140821.JPG/1280px-Bible_Hill_P1140821.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail)
+
+*צילום: Deror_avi · [מקור](https://commons.wikimedia.org/wiki/File:Bible_Hill_P1140821.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
 ## שימו לב:
 
 המראה משתנה עם העונה. החברה להגנת הטבע מתארת חצבים לקראת הסתיו, סתווניות בסתיו ופריחה נוספת בחורף ובאביב. זו הזמנה להתבונן ולא הבטחה למצוא מין מסוים ביום הביקור: עיתוי הפריחה מושפע ממזג האוויר ומשתנה משנה לשנה.

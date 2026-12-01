@@ -13,6 +13,10 @@ recheck_before_visit: [גישה, נגישות, שעות וטקסים]
 
 בין [[Jaffa-Gate|שער יפו]] ל[[Zion-Gate|שער ציון]] ניכרת בחלק מן הרחובות מעטפת אבן סגורה יחסית. חצרות ושערים שייכים כאן למתחם שפעל בעת ובעונה אחת כמנזר, מרכז חינוך ומקום מגורים. הכתובות הארמניות והאריחים הנראים לאורך הדרך מצביעים על מקומה של שפה ושל מלאכת יד בחיי הקהילה.
 
+![קשתות האבן ברחוב הפטריארכיה הארמנית בעיר העתיקה](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Old_Jerusalem_Armenian_quarter_Armenian_Patriarchate_street_arches.jpg/960px-Old_Jerusalem_Armenian_quarter_Armenian_Patriarchate_street_arches.jpg)
+
+*צילום: Sahar853 · [מקור](https://commons.wikimedia.org/wiki/File:Old_Jerusalem_Armenian_quarter_Armenian_Patriarchate_street_arches.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
 ## קהילה סביב מנזר
 
 נוכחות ארמנית בירושלים נקשרה לנזירות ולעלייה לרגל כבר בשלהי העת העתיקה. המבנה המוסדי המוכר כיום התגבש בהדרגה במשך מאות שנים סביב מנזר וקתדרלת יעקב הקדוש, מקום מושבה של הפטריארכיה הארמנית. הקהילה משתייכת לכנסייה האפוסטולית הארמנית, בעלת מסורת תפילה וספרות בארמנית. היא מקיימת פולחן גם ב[[Church-of-Holy-Sepulchre|כנסיית הקבר]], מחוץ לרובע.

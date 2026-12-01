@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, מצב השבילים]
 
 מטיילות האס, שרובר וגולדמן, לאורך הרכס בדרום ירושלים, רואים את [[Old-City|העיר העתיקה]], הר ציון ו[[Mount-of-Olives|הר הזיתים]] יחד עם המדרונות והערוצים שביניהם. זו הזדמנות להבין את מבנה העיר: מן הרחוב קשה להבחין כיצד הגבעות והעמקים מתחברים זה לזה.
 
+![מבט מלמעלה על שבילי טיילת ארמון הנציב והטרסות שלה](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/ArmonHanatzivPromenadeMar022022_02.jpg/1280px-ArmonHanatzivPromenadeMar022022_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail)
+
+*צילום: Hagai Agmon-Snir · [מקור](https://commons.wikimedia.org/wiki/File:ArmonHanatzivPromenadeMar022022_02.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## נוף מתוכנן מעל תשתית מים
 
 נטיעות, מדשאות, גושי אבן ומשטחי תצפית עוצבו לשימוש הציבור. המדרונות הסמוכים שונים מן הנוף המטופח, וחלקם חשופים ויבשים יותר. מתחת לרכס עוברת מנהרה של [[Ancient-Jerusalem-Aqueducts|אמת המים התחתונה]]. הטופוגרפיה שעושה את המקום נוח לתצפית הציבה גם אתגר להולכת מים: כדי לשמור על המפלס היה צורך להעביר את האמה בתוך הרכס או לאורך קווי הגובה המתאימים.

@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 על מדרון הר ציון ניצבת כנסייה המזוהה עם תרנגול. גליקנטו הוא שם לטיני המתייחס לקריאתו של התרנגול בסיפור שבו פטרוס מכחיש את היכרותו עם ישוע. במעבר מן הכנסייה אל החללים החצובים שמתחתיה אפשר לראות איך מסורת על פחד וחרטה קיבלה צורה אדריכלית.
 
+![כנסיית פטרוס אין גליקנטו וכיפתה, לצד מדרגות ומעקה](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Jerusalem_-_San_Pietro_in_Gallicantu.jpg/500px-Jerusalem_-_San_Pietro_in_Gallicantu.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20141227152124)
+
+*צילום: Marco Plassio · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem_-_San_Pietro_in_Gallicantu.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
 ## הקריאה ששינתה את הסיפור
 
 לפי הבשורות, אחרי מעצר ישוע הכחיש פטרוס את היכרותו עמו עד שקריאת התרנגול הזכירה לו את מה שישוע חזה. אצל מרקוס נזכרות גם שתי קריאות, ובבשורות האחרות הדגש שונה. המסורת המקומית מזהה בסביבת הכנסייה את בית קיפא הכוהן הגדול. כמה חללים מתחתיה נקשרו במסורת לכליאתו של ישוע, וגם במקומות אחרים בהר ציון התקיימו זיהויים של בית קיפא.

@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 בכנסייה הקטנה שבמורד [[Mount-of-Olives|הר הזיתים]] החלון שמעבר למזבח ממסגר את ירושלים. דומינוס פלוויט פירושו ״האדון בכה״. האדריכל אנטוניו ברלוצי נתן לנוף תפקיד בתוך המבנה, כאילו המתפלל מביט אל העיר יחד עם הדמות שבסיפור.
 
+![חזית כנסיית דומינוס פלוויט וכיפתה דמוית הדמעה](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Dominus_Flevit_Church_-_exterior_view.jpg/1280px-Dominus_Flevit_Church_-_exterior_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail)
+
+*צילום: Alon Alush · [מקור](https://commons.wikimedia.org/wiki/File:Dominus_Flevit_Church_-_exterior_view.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## הבכי על ירושלים
 
 בבשורה על פי לוקס ישוע רואה את ירושלים, בוכה ומתאר את האסון העתיד לפקוד אותה. המסורת הנוצרית קוראת את הפסוקים גם על רקע חורבן שנת 70. הזיהוי של מקום הבכי עם נקודה זו על ההר נזכר אצל הקוסטודיה מסוף המאה ה־13 או מראשית המאה ה־14. הכנסייה של ברלוצי נחנכה לפי המקור ב־1956. העיר שנראית היום מבעד לחלון כוללת שכבות מאוחרות בהרבה מן הסיפור.

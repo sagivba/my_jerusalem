@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 בקפלת העלייה שב[[Mount-of-Olives|הר הזיתים]] כדאי להסתכל תחילה על המבנה מבחוץ: שמונה פאות ופרטי אבן מגולפים. בפנים מתכנס החלל הקטן סביב אבן אחת. במהלך תולדות הקפלה השתנתה גם צורת הכיסוי מעליה, פרט חשוב להבנת המבנה.
 
+![קפלת העלייה לשמים בהר הזיתים, עם הכיפה ומעטפת הקשתות בחצר האבן](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Chapel_of_the_Ascension_in_Jerusalem.jpg/960px-Chapel_of_the_Ascension_in_Jerusalem.jpg)
+
+*צילום: David Castor · [מקור](https://commons.wikimedia.org/wiki/File:Chapel_of_the_Ascension_in_Jerusalem.jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
+
 ## מן האימבומון לקפלה מכוסה
 
 מעשי השליחים מתארים את עליית ישוע לשמים ואת שוב התלמידים מהר הזיתים. בבשורה על פי לוקס מסופר על האירוע בסביבת בית עניה. בימי אגריה כבר היה בהר אתר המכונה אימבומון. מקורות צלייניים מתארים מבנה קדום שהמרכז שלו פתוח לשמים. הקפלה המכוסה הנראית כיום כוללת גרעין צלבני ותוספות מאוחרות.

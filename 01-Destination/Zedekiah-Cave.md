@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 בפתח הסמוך ל[[Damascus-Gate|שער שכם]] יורדים אל מחצבה גדולה מתחת לעיר העתיקה. בתוך החלל נשארו סימנים של הפרדת גושי אבן ועמודים שנשארו בסלע. יש למקום שם מקראי מוכר, והסימנים שבדפנות מספקים תיעוד מסוג אחר, של עבודה ממושכת להפקת אבני בנייה.
 
+![מבט מתוך פתח מערת צדקיהו, עם מדרגות ותקרת סלע חצובה](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Jerusalem_Zed%27s_cave_entrance_%286035867493%29.jpg/960px-Jerusalem_Zed%27s_cave_entrance_%286035867493%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20140901204648)
+
+*צילום: brionv · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem_Zed%27s_cave_entrance_%286035867493%29.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
+
 ## סיפור בריחה וממצאים מחפירה
 
 ספר מלכים מתאר את בריחת צדקיהו בעת חורבן ירושלים. מסורת מאוחרת קושרת אותה למערה, אך המקרא אינו מזהה את החלל הזה כמסלול הבריחה. גם הקישור בין אבני המערה למקדש שלמה נשען על מסורת או פרשנות. אין מעקב ודאי מאבן שנחצבה בחלל ועד למבנה שהשתמש בה.
