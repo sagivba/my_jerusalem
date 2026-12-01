@@ -1,21 +1,20 @@
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { resolveRelative } from "../util/path"
 
+import { noteTitle, publicAtlas } from "./atlasData"
+
 const RouteIndex: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps) => {
   const slug = fileData.slug
   if (slug !== "00-Index/Routes") return null
 
-  const routes = allFiles
-    .filter((file) => file.slug?.startsWith("80-Routes/") && file.frontmatter?.type === "route"
-      && file.frontmatter?.draft === false)
-    .sort((left, right) => (left.slug ?? "").localeCompare(right.slug ?? ""))
+  const { routes } = publicAtlas(allFiles)
 
   return (
     <ol class="route-index">
       {routes.map((file) => (
         <li>
-          <a href={resolveRelative(slug, file.slug!)} class="internal">
-            {String(file.frontmatter?.name_he ?? file.frontmatter?.title)}
+          <a href={resolveRelative(slug, file.slug)} class="internal">
+            {noteTitle(file)}
           </a>
         </li>
       ))}
