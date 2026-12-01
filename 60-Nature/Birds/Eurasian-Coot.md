@@ -36,6 +36,16 @@ tags: [nature, birds, jerusalem]
 
 האגמית משתמשת בשטחי המים הפתוחים. לצופה, התנועה במרכז הבריכה היא רמז שימושי נוסף לצד מגן המצח הלבן, אך לא תחליף לסימני הזיהוי.
 
+## תרבות ומסורת
+
+### קרחת שאינה קרחת
+
+אם מישהו באנגליה מתואר כ־*bald as a coot*, הכוונה היא שהוא קרח לגמרי. לאגמית שבביטוי דווקא יש נוצות על הראש. מה שמשך את העין הוא הלוחית הלבנה שמעל המקור. על הרקע הכהה של הראש היא בולטת היטב גם מרחוק, כפי שאפשר לראות באגמית השוחה באגם [[Gazelle-Valley|עמק הצבאים]].
+
+### ציפור או דג?
+
+בספר הבישול שלו תיאר פלגרינו ארטוזי ציד אגמיות באגם מסצ׳וקולי שבטוסקנה ותבשיל שהכינו מהן. הוא כינה את האגמית, בחיוך, ״ציפור־דג״: לפי עדותו נהגו לאכול אותה גם בימים שבהם נמנעו מבשר לפי המסורת הקתולית. כך ראה זאת מחבר ספר בישול איטלקי, לא כלל הנוגע לעופות מים בכל מקום.
+
 ## שימו לב בשטח
 
 שבו בשקט מול האגם והשוו את תנוחת הציפה, צבע המקור והמרחק מהגדות. אל תזרקו לחם או שאריות מזון. צפו מרחוק בלבד.
@@ -49,3 +59,5 @@ tags: [nature, birds, jerusalem]
 - [עמק הצבאים, Our ecosystem](https://www.gazelle-valley.com/our-ecosystem/) — נוכחות אגמיות באגם המרכזי.
 - [Avibase, רשימת ציפורים אזורית Jerusalem / West Bank; לא ראיית תצפית בעיר](https://avibase.bsc-eoc.org/checklist.jsp?region=PSwbjs) — טקסונומיה ורשימה אזורית.
 - [קק״ל: מגדיר בעלי חיים בבריכות החורף](https://www.kkl.org.il/education/files/Education_and_training/sessions_for_teachers_guides/water/winter-ponds/Animals_field_guide.pdf) — זיהוי, תנועה ובית גידול.
+- [The Wildlife Trusts: אגמית מצויה](https://www.wildlifetrusts.org/wildlife-explorer/birds/wading-birds/coot) — הביטוי האנגלי, לוחית המצח וזיהוי המין.
+- [פלגרינו ארטוזי: La scienza in cucina, סעיף 275](https://www.edscuola.it/archivio/antologia/millelibri/Artusi/0010010.html) — העדות ההיסטורית לשימוש הקולינרי ב־Fulica atra ולמנהג הימנעות מבשר.

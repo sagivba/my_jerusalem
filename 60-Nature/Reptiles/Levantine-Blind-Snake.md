@@ -32,6 +32,10 @@ tags: [nature, reptiles, jerusalem]
 
 גופו הצר מתאים לתנועה בתוך הקרקע ובחללים קטנים. את מה שאי אפשר לראות מן השביל משאירים שלם: הפיכת אבנים כדי לחפש נחשיל פוגעת במסתור שלו.
 
+## תרבות ומסורת
+
+באזור אורדו וגירסון שעל חוף הים השחור בטורקיה תיעדו חוקרי פולקלור אמונה הקוראת את העתיד לפי מפגש עם נחש באביב: מפגש באפריל או במאי עם ״נחש עיוור״ היוצא מתרדמת החורף מבשר שנה שבה הדברים ישתבשו, ואילו מפגש עם נחש ארסי מבשר דווקא שנה טובה. השם העממי הטורקי מזוהה שם עם נחשיל מן הסוג *Xerotyphlops*. זהו סיפור מטורקיה, ולא עדות על הנחשיל שתועד בירושלים.
+
 ## שימו לב בשטח
 
 אם הוא נראה במרחב פתוח, הניחו לו לנוע ללא התערבות. אל תנסו להוכיח שאינו מסוכן באמצעות מגע. אין להעביר אותו ממקום למקום.
@@ -44,3 +48,6 @@ tags: [nature, reptiles, jerusalem]
 - [The Reptile Database: Xerotyphlops syriacus](https://reptile-database.reptarium.cz/front.front/species?genus=xerotyphlops&species=syriacus) — תפוצה ושיוך מוצע; הטקסט המאונדקס נקרא, פתיחה ישירה נכשלה.
 - [רט״ג, האביב מגיע והנחשים מתעוררים](https://www.parks.org.il/new/snakes/) — כללי זהירות.
 - [Kornilios ועמיתים, 2020: פיצול מכלול הנחשילים](https://pubmed.ncbi.nlm.nih.gov/32771550/) — הבסיס המחקרי להפרדת המינים.
+- [Karasu ו־Yaşar, אמונות וטקסים עממיים באזור אורדו וגירסון](https://dergipark.org.tr/en/download/article-file/4031237#page=5) — תיעוד האמונה ותצלום הנחש העיוור.
+- [AdaMerOs Herptil Türkiye, Kör Yılan](https://www.turkherptil.org/IcerikDetay.asp?IcerikKatId=42&TurId=598) — זיהוי השם העממי הטורקי עם X. vermicularis.
+- [Kornilios ואחרים, מחקר הפיצול של קבוצת הנחשילים](https://scholarworks.aub.edu.lb/server/api/core/bitstreams/23fc097a-64b3-467a-91c4-2db549fb8879/content#page=4) — בסיס טקסונומי להבחנה בין הנחשיל הלבנטיני למינים קרובים.
