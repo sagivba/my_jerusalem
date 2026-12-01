@@ -1,0 +1,98 @@
+{
+  "route_id": "JWR-14",
+  "reviewed_at": "2026-12-01",
+  "distance_m": 2268.3,
+  "duration_s": 1815,
+  "difficulty": "D2",
+  "ascent_m": 43.92,
+  "descent_m": 68.22,
+  "dem_sha256": "29baca4a170117c090c2ab1f2a4ade53ed1dd085cdbbfaa005631049462221cf",
+  "archive_request": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/35.2337249,31.783022;35.230557,31.7816847;35.2307717,31.7806761;35.23225,31.776806;35.233783,31.777947;35.2331971,31.7777403;35.2324355,31.7795533;35.2320334,31.7799998;35.2347104,31.7804952;35.2363777,31.7807548;35.2369656,31.780907?steps=true&overview=full&geometries=geojson&annotations=nodes",
+  "stop_anchors": [
+    {
+      "page": "Herods-Gate",
+      "label": "שער הפרחים",
+      "lat": 31.783024,
+      "lon": 35.233724
+    },
+    {
+      "page": "Damascus-Gate",
+      "label": "שער שכם",
+      "lat": 31.78168,
+      "lon": 35.230563
+    },
+    {
+      "page": "Muslim-Quarter",
+      "label": "הרובע המוסלמי",
+      "lat": 31.780676,
+      "lon": 35.230772
+    },
+    {
+      "page": null,
+      "label": "רחוב השלשלת",
+      "lat": 31.776817,
+      "lon": 35.232248
+    },
+    {
+      "page": "Cotton-Market",
+      "label": "שוק הכותנה",
+      "lat": 31.777988,
+      "lon": 35.233782
+    },
+    {
+      "page": "Lions-Gate",
+      "label": "שער האריות",
+      "lat": 31.780849,
+      "lon": 35.236978,
+      "via": [
+        {
+          "lat": 31.77774,
+          "lon": 35.233197
+        },
+        {
+          "lat": 31.779553,
+          "lon": 35.232436
+        },
+        {
+          "lat": 31.78,
+          "lon": 35.232033
+        },
+        {
+          "lat": 31.780495,
+          "lon": 35.23471
+        },
+        {
+          "lat": 31.780755,
+          "lon": 35.236378
+        }
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "JWR-14-L01",
+      "distance_m": 430.4,
+      "duration_s": 344.5
+    },
+    {
+      "segment_id": "JWR-14-L02",
+      "distance_m": 127.5,
+      "duration_s": 102.1
+    },
+    {
+      "segment_id": "JWR-14-L03",
+      "distance_m": 553.0,
+      "duration_s": 442.6
+    },
+    {
+      "segment_id": "JWR-14-L04",
+      "distance_m": 317.9,
+      "duration_s": 254.2
+    },
+    {
+      "segment_id": "JWR-14-L05",
+      "distance_m": 839.5,
+      "duration_s": 671.6
+    }
+  ]
+}
