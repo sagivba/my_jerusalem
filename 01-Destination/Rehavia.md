@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, כניסה למבנים]
 
 בין הגימנסיה העברית לרחוב רמב״ן הסתתר פעם הרעיון הגדול של רחביה בשביל ירוק אחד. האדריכל ריכרד קאופמן תכנן שכונת גנים שבה אפשר לעבור בין מוסדות ובתי מגורים בשדרה פנימית. מן החלקים שנותרו אפשר להבין איך שכונה שקמה בשולי העיר נהפכה למקום שבו התערבבו חינוך, מגורים ונשיאות המדינה.
 
+![טחנת הרוח מאבן ברחוב רמב״ן בשכונת רחביה](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Windmill_in_Rehavia_-_Jerusalem_4.jpg/960px-Windmill_in_Rehavia_-_Jerusalem_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Danny Gershoni · [מקור](https://commons.wikimedia.org/wiki/File:Windmill_in_Rehavia_-_Jerusalem_4.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## מג׳נז׳ריה לשכונת גנים
 
 ב־1922 נרכש מתחם ג׳נז׳ריה מידי הכנסייה היוונית־אורתודוקסית. בין בעלי המגרשים הראשונים היו אליעזר ילין, גד פרומקין ויעקב טהון. הבתים הראשונים נבנו ב־1924, ואגודת רחביה שהתאגדה ב־1925 טיפלה בין השאר בתשתיות, בתכנון ובשמירה. בשלהי שנות העשרים ובשנות השלושים הורחבה השכונה דרומה בשלבים.

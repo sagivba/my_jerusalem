@@ -13,6 +13,10 @@ recheck_before_visit: [גישה, נגישות, פעילות המזרקה ומר�
 
 פארק טדי נמצא למרגלות החומה המערבית של העיר העתיקה, מתחת ל[[Jaffa-Gate|שער יפו]] ול[[Tower-of-David|מצודת מגדל דוד]]. כשיורדים לגובה הגן, רחבת הפארק נפרשת ממול והחומה והמגדלים מתרוממים מעליה.
 
+![רחבת המזרקה בפארק טדי, לצד מבני האבן והעצים](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Jerusalem%2C_Teddy_Park_IMG_7042.JPG/960px-Jerusalem%2C_Teddy_Park_IMG_7042.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20131113065045)
+
+*צילום: Deror Avi · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem,_Teddy_Park_IMG_7042.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
 ## איך הפארק מנציח את טדי קולק
 
 הקרן לירושלים הקימה את הפארק לזכר מייסדה טדי קולק, שכיהן כראש עיריית ירושלים במשך 28 שנים. שמונה תחנות בגן מספרות על פועלו. הפארק הוא חלק מגני מיטשל ומהגן הלאומי סובב חומות ירושלים. המיקום קושר בין תקופת כהונתו של קולק לבין המרחב הפתוח שסביב העיר העתיקה.

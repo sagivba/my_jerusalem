@@ -11,6 +11,10 @@ recheck_before_visit: []
 
 שער ציון פותח את החומה הדרומית של העיר העתיקה אל הר ציון. כשעוברים בו, עוברים בתוך מטרים ספורים בין רחובות [[Armenian-Quarter|הרובע הארמני]] והסביבה של [[Jewish-Quarter|הרובע היהודי]] לבין מתחם של כנסיות ומסורות דתיות מחוץ לחומה. בערבית הוא נקרא באב א־נבי דאוד, שער הנביא דוד, על שם המסורת הקושרת את [[David-Tomb|קבר דוד]] להר הסמוך.
 
+![שער ציון בחומה וקבוצת מבקרים ליד קשת הכניסה](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Jerusalem%27s_Zion_Gate_%283622099513%29.jpg/960px-Jerusalem%27s_Zion_Gate_%283622099513%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Ian Scott · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem%27s_Zion_Gate_%283622099513%29.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
+
 ## חומה עות׳מאנית וזיכרון מאוחר
 
 השער שייך לחומות שבנה הסולטן סולימאן במאה ה־16. השם הר ציון עצמו נדד לאורך הדורות: רשות הטבע והגנים מציינת שהשם התקבע לגבעה המערבית שבדרום העיר העתיקה. לכן אין להסיק משמו הנוכחי של ההר שהוא בהכרח מקום מצודת ציון הקדומה.

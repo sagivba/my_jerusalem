@@ -13,6 +13,10 @@ recheck_before_visit: [גישה, מגבלות ביקור, הסדרים עדכנ�
 
 ממערב ומדרום להר הבית נראים הפרשי גובה גדולים בין הרחובות לבין מפלס הרחבה. זו אחת הדרכים להבין מה נעשה כאן מבחינה הנדסית. כדי ליצור משטח רחב על גבעה היה צורך בקירות תמך, במילוי ובבינוי שאִפשר לגשר על הפרשי הגובה.
 
+![מבט אווירי מדרום על הר הבית, מסגד אל־אקצא וכיפת הסלע](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Jerusalem-2013%282%29-Aerial-Temple_Mount-%28south_exposure%29.jpg/960px-Jerusalem-2013%282%29-Aerial-Temple_Mount-%28south_exposure%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Godot13 · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem-2013%282%29-Aerial-Temple_Mount-%28south_exposure%29.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## ההר והרחבה
 
 המסורת המקראית מייחסת את בניית בית המקדש הראשון לשלמה ואת חורבנו לבבלים. המקדש בימי הבית השני מתועד בספרות העתיקה, ומחקרים ארכאולוגיים סביב ההר מתעדים חלקים מן הבנייה ומגישה למתחם. הורדוס החל בשלהי המאה הראשונה לפנה״ס בהרחבה נרחבת של הרחבה. [[Western-Wall|הכותל המערבי]] הוא חלק ממערכת קירות התמך. מבני המקדש שמעל המפלס חרבו בשנת 70 לספירה. מיקומם המדויק של כמה מן הרכיבים הפנימיים נתון במחלוקת, כי מרבית החפירות המדעיות נערכו בהיקף המתחם ובסביבתו.
