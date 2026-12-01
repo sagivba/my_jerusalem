@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, כניסה למבנים]
 
 הגינה של בית טיכו, בסביבת רחוב הנביאים, נותנת מושג כיצד נראה בית מידות בשולי ירושלים של המאה ה־19. העיר גדלה סביב בית האבן, וגם החיים בתוכו השתנו. במהלך השנים הוא שימש בית מגורים, מרפאה ולבסוף מוסד אמנות.
 
+![השביל המוצל לכניסה לבית טיכו ולצדו שלט קטן](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Jerusalem_Ticho_House_Entrance.jpg/960px-Jerusalem_Ticho_House_Entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Djampa · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem_Ticho_House_Entrance.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## משפחת נשאשיבי, סוחר עתיקות ורופא עיניים
 
 המבנה מתועד באמצע שנות השישים של המאה ה־19. שלט המורשת מייחס את הקמתו לרשיד נשאשיבי. סוחר העתיקות מוזס וילהלם שפירא היה בין דייריו במאה ה־19. ההיסטוריה של הבית והדיון בכתבי היד שהציע שפירא לחוקרים ניתנים לבדיקה בנפרד.

@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, כניסה למבנים]
 
 מגדל כנסיית העלייה במתחם אוגוסטה ויקטוריה מתנשא על [[Mount-of-Olives|רכס הר הזיתים]]. לצד הכנסייה נבנו אגפים לבית הארחה ומנוחה. השילוב ביניהם, ומיקומו של המכלול בגובה, הפכו אותו לנקודת ציון בעיר כבר כשהוקם עבור צליינים גרמנים.
 
+![מגדל הפעמונים של כנסיית אוגוסטה ויקטוריה לצד מבנה הכנסייה](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/The_Church_in_Augusta_Victoria_Hospital.JPG/960px-The_Church_in_Augusta_Victoria_Hospital.JPG)
+
+*צילום: Ori229 · [מקור](https://commons.wikimedia.org/wiki/File:The_Church_in_Augusta_Victoria_Hospital.JPG) · [Public domain](https://commons.wikimedia.org/wiki/File:The_Church_in_Augusta_Victoria_Hospital.JPG#Licensing).*
+
 ## קיסרות, צליינות והיתר מקומי
 
 ביקור וילהלם השני בארץ ב־1898 היה חלק מן ההקשר שבו התבססה נוכחות פרוטסטנטית גרמנית בירושלים. המתחם נקרא על שם רעייתו אוגוסטה ויקטוריה ונחנך ב־1910. התכנית כללה אירוח, תפילה והחלמה. קשרים עם בית המלוכה ועם ארגונים דתיים אפשרו לגייס משאבים, והמיזם דרש גם מגעים עם השלטון העות׳מאני על קרקע והקמה.

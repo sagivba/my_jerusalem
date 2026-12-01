@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 בין החנויות שליד רחוב שער השלשלת נמצא הפתח לחאן א־סולטאן. מאחורי הפתח פעל מתחם מסחרי שבו קיבלו סחורות, אחסנו אותן והעבירו אותן הלאה. החצר והחדרים שסביבה סיפקו לסוחרים מקום לפעילות שלא היה קל לקיים ברחוב הצר עצמו.
 
+![מבני אבן בחצר חאן א־סולטאן והמעבר הקמור אליה](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/112159_khan_al_sultan_in_the_old_city_-_jerusalem_PikiWiki_Israel.jpg/960px-112159_khan_al_sultan_in_the_old_city_-_jerusalem_PikiWiki_Israel.jpg)
+
+*צילום: Roded Shlomo Pikiwiki Israel · [מקור](https://commons.wikimedia.org/wiki/File:112159_khan_al_sultan_in_the_old_city_-_jerusalem_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+
 ## שיפוץ על שם סולטאן
 
 החאן נקשר לסולטאן הממלוכי ברקוק בשלהי המאה ה־14. דוח החפירה של דוד יגר מזכיר כתובת שאבדה, שבה תועד שיפוץ של אולם שוק בידי ברקוק בשנת 788 להג׳רה, 1386–1387. תאריך השיפוץ מאפשר לקשור שלב חשוב לחסות הסולטאן. בחפירה נמצאו גם שרידים קדומים יותר, ולכן תולדות המקום מתחילות עוד לפני המפעל שנזכר בכתובת.

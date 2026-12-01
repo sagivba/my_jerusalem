@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 מוזיאון ארצות המקרא מציג את ירושלים ואת המקרא כחלק מעולם גדול יותר. חפצים ממצרים, כנען, שומר, אשור, בבל, פרס ותרבויות הים התיכון מעמידים זה לצד זה דרכים שונות לכתוב, לסחור, לבנות ולהציג שלטון.
 
+![חזית מוזיאון ארצות המקרא, עם כניסת זכוכית בין קירות אבן בהירה](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Bible_Lands_Museum_Jerusalem.JPG/960px-Bible_Lands_Museum_Jerusalem.JPG)
+
+*צילום: Adiel lo · [מקור](https://commons.wikimedia.org/wiki/File:Bible_Lands_Museum_Jerusalem.JPG) · [Public domain](https://commons.wikimedia.org/wiki/File:Bible_Lands_Museum_Jerusalem.JPG#Licensing).*
+
 ## האוסף והקשרו
 
 אלי ובתיה בורובסקי הקימו את המוזיאון, שנפתח במאי 1992. החזון היה לתת למקרא הקשר חומרי של תרבויות שחלקו ביניהן דרכים, משאבים, סגנונות וידע. היכרות עם אשור, למשל, מוסיפה הקשר ליחסי הכוח שבתוכם התקיימה ממלכת יהודה. במצרים ובמסופוטמיה אפשר לפגוש גם דרכים עתיקות של כתיבה וניהול.

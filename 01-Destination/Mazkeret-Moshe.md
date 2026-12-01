@@ -11,6 +11,10 @@ recheck_before_visit: []
 
 מזכרת משה ואחותה [[Ohel-Moshe|אוהל משה]] נבנו זו ליד זו בשנות השמונים של המאה ה־19. שתיהן חלק ממרחב [[Nahalat|נחלאות]], אבל לכל אחת היסטוריה קהילתית משלה. הליכה קצרה ביניהן מראה עד כמה קרובות היו שכונות שהוקמו בידי מוסדות ולמען קהילות שונות.
 
+![לוח אבן מלבני מעל קשת הכניסה למזכרת משה](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/PikiWiki_Israel_13162_Mazkeret_Moshe_Jerusalem.jpg/960px-PikiWiki_Israel_13162_Mazkeret_Moshe_Jerusalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Dr. Avishai Teicher (PikiWiki Israel) · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13162_Mazkeret_Moshe_Jerusalem.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+
 ## מהלוואה לשכונת מגורים
 
 מחקר שפורסם בבצלאל מתאר כיצד חברות בנייה מקומיות רכשו קרקע ואפשרו לחברים לשלם לאורך זמן. כאשר התקשו העוסקים בבנייה לעמוד בתשלומים, סייעה קרן מזכרת משה בהלוואות. מזכרת משה נוסדה ב־1882 ונועדה בראשיתה לתושבים אשכנזים; אוהל משה הסמוכה הוקמה בשנה שלאחר מכן עבור ספרדים. השיוך ההיסטורי הזה מתאר את הקמתן ואינו מגדיר את זהות כל מי שמתגורר בהן כיום.
