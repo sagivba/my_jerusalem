@@ -11,6 +11,10 @@ tags: [nature, birds, jerusalem]
 
 [[Birds|ציפורים]] · [[Nature|טבע בירושלים]]
 
+![אגמית מצויה נעה במים](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Fulica_atra_atra.JPG/960px-Fulica_atra_atra.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Piotr Wassermann · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fulica_atra_atra.JPG) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).*
+
 אם רואים שתי ציפורים כהות שוחות באותה בריכה, לא בטוח ששתיהן מאותו מין. קל לבלבל בין האגמית לסופית, אבל אם מסתכלים על המקור ועל צורת התנועה במים, אפשר להתחיל להבחין ביניהן.
 
 **שם מדעי:** *Fulica atra*  

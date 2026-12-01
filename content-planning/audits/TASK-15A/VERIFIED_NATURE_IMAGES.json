@@ -1,0 +1,207 @@
+{
+  "verified_on": "2026-12-01",
+  "repository_commit": "4826193b5bf7cf821e12e9c671a8a86497982659",
+  "delivery": "remote Wikimedia thumbnails; no binary assets added to repository",
+  "items": [
+    {
+      "page": "60-Nature/Birds/Common-Kestrel.md",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Falco_tinnunculus%2C_Israel_1.jpg/960px-Falco_tinnunculus%2C_Israel_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Falco_tinnunculus,_Israel_1.jpg",
+      "source_http": 200,
+      "creator": "מינוזיג",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        827
+      ],
+      "bytes": 206027,
+      "visual_match": "PASS",
+      "note_url": "https://sagivba.github.io/my_jerusalem/60-Nature/Birds/Common-Kestrel",
+      "note_http": 200,
+      "source_revision": null
+    },
+    {
+      "page": "60-Nature/Birds/Common-Swift.md",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Apus_apus_01.jpg/960px-Apus_apus_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apus_apus_01.jpg",
+      "source_http": 200,
+      "creator": "Paweł Kuźniar ( Jojo_1 ,  Jojo )",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        1280
+      ],
+      "bytes": 148786,
+      "visual_match": "PASS",
+      "note_url": "https://sagivba.github.io/my_jerusalem/60-Nature/Birds/Common-Swift",
+      "note_http": 200,
+      "source_revision": null
+    },
+    {
+      "page": "60-Nature/Birds/Eurasian-Blackbird.md",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Turdus_merula_-_01.jpg/960px-Turdus_merula_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Turdus_merula_-_01.jpg",
+      "source_http": 200,
+      "creator": "Carlos Delgado",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        576
+      ],
+      "bytes": 102784,
+      "visual_match": "PASS",
+      "note_url": "https://sagivba.github.io/my_jerusalem/60-Nature/Birds/Eurasian-Blackbird",
+      "note_http": 200,
+      "source_revision": null
+    },
+    {
+      "page": "60-Nature/Birds/Eurasian-Coot.md",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Fulica_atra_atra.JPG/960px-Fulica_atra_atra.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fulica_atra_atra.JPG",
+      "source_http": 200,
+      "creator": "Piotr Wassermann",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        540
+      ],
+      "bytes": 160447,
+      "visual_match": "PASS",
+      "note_url": "https://sagivba.github.io/my_jerusalem/60-Nature/Birds/Eurasian-Coot",
+      "note_http": 200,
+      "source_revision": null
+    },
+    {
+      "page": "60-Nature/Birds/Eurasian-Moorhen.md",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Common_moorhen_-_Gallinula_chloropus.jpg/960px-Common_moorhen_-_Gallinula_chloropus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Common_moorhen_-_Gallinula_chloropus.jpg",
+      "source_http": 200,
+      "creator": "Warrieboy",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        640
+      ],
+      "bytes": 151769,
+      "visual_match": "PASS",
+      "note_url": "https://sagivba.github.io/my_jerusalem/60-Nature/Birds/Eurasian-Moorhen",
+      "note_http": 200,
+      "source_revision": null
+    },
+    {
+      "page": "60-Nature/Birds/Hoopoe.md",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Upupa-epops-Israel-013.jpg/960px-Upupa-epops-Israel-013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Upupa-epops-Israel-013.jpg",
+      "source_http": 200,
+      "creator": "Zachi Evenor  and  User:MathKnight",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        674
+      ],
+      "bytes": 315280,
+      "visual_match": "PASS",
+      "note_url": "https://sagivba.github.io/my_jerusalem/60-Nature/Birds/Hoopoe",
+      "note_http": 200,
+      "source_revision": null
+    },
+    {
+      "page": "60-Nature/Birds/House-Sparrow.md",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/House_Sparrow_Passer_domesticus.jpg/960px-House_Sparrow_Passer_domesticus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:House_Sparrow_Passer_domesticus.jpg",
+      "source_http": 200,
+      "creator": "Chrishunt2.6",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        1440
+      ],
+      "bytes": 192370,
+      "visual_match": "PASS",
+      "note_url": "https://sagivba.github.io/my_jerusalem/60-Nature/Birds/House-Sparrow",
+      "note_http": 200,
+      "source_revision": null
+    },
+    {
+      "page": "60-Nature/Birds/Palestine-Sunbird.md",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Cinnyris_osea_%2Cfemale.jpg/960px-Cinnyris_osea_%2Cfemale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cinnyris_osea_,female.jpg",
+      "source_http": 200,
+      "creator": "מינוזיג",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        640
+      ],
+      "bytes": 84737,
+      "visual_match": "PASS",
+      "note_url": "https://sagivba.github.io/my_jerusalem/60-Nature/Birds/Palestine-Sunbird",
+      "note_http": 200,
+      "source_revision": null
+    },
+    {
+      "page": "60-Nature/Birds/Spur-Winged-Lapwing.md",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Vanellus_spinosus%2C_Israel.jpg/960px-Vanellus_spinosus%2C_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vanellus_spinosus,_Israel.jpg",
+      "source_http": 200,
+      "creator": "מינוזיג",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        773
+      ],
+      "bytes": 29375,
+      "visual_match": "PASS",
+      "note_url": "https://sagivba.github.io/my_jerusalem/60-Nature/Birds/Spur-Winged-Lapwing",
+      "note_http": 200,
+      "source_revision": null
+    },
+    {
+      "page": "60-Nature/Birds/Syrian-Woodpecker.md",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Dendrocopos_syriacus%2C_Israel_6.jpg/960px-Dendrocopos_syriacus%2C_Israel_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dendrocopos_syriacus,_Israel_6.jpg",
+      "source_http": 200,
+      "creator": "מינוזיג",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_http": 200,
+      "content_type": "image/jpeg",
+      "dimensions": [
+        960,
+        640
+      ],
+      "bytes": 199109,
+      "visual_match": "PASS",
+      "note_url": "https://sagivba.github.io/my_jerusalem/60-Nature/Birds/Syrian-Woodpecker",
+      "note_http": 200,
+      "source_revision": null
+    }
+  ]
+}

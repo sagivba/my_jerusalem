@@ -11,6 +11,10 @@ tags: [nature, birds, jerusalem]
 
 [[Birds|ציפורים]] · [[Nature|טבע בירושלים]]
 
+![סופית מצויה עומדת על צמחייה צפה במים](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Common_moorhen_-_Gallinula_chloropus.jpg/960px-Common_moorhen_-_Gallinula_chloropus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Warrieboy · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Common_moorhen_-_Gallinula_chloropus.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).*
+
 כשמגיעים לבריכה עירונית, כדאי להתעכב גם על הצמחייה שבשוליה. שם עשויה להופיע הסופית, לצאת מן המסתור אל המים הפתוחים ולחזור במהירות אל הצמחייה. לפעמים צריך רק להמתין בסבלנות כדי להבחין בה.
 
 **שם מדעי:** *Gallinula chloropus*  

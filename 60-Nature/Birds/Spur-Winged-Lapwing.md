@@ -11,6 +11,10 @@ tags: [nature, birds, jerusalem]
 
 [[Birds|ציפורים]] · [[Nature|טבע בירושלים]]
 
+![סיקסק במעוף על רקע שמיים כחולים](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Vanellus_spinosus%2C_Israel.jpg/960px-Vanellus_spinosus%2C_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: מינוזיג · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vanellus_spinosus,_Israel.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).*
+
 את הסיקסק אפשר לזהות לא רק לפי צבעיו הבולטים, אלא גם לפי קולו. ליד בריכות כדאי לחפש אותו דווקא בשטחים הפתוחים בשולי המים, שבהם ציפורים כמוהו מלקטות מזון.
 
 **שם מדעי:** *Vanellus spinosus*  
