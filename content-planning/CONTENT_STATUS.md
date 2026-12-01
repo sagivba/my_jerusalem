@@ -154,7 +154,7 @@
 ### TASK-15 — איתור ושילוב תמונות
 
 - **TASK-15A — טבע:** [PR #39](https://github.com/sagivba/my_jerusalem/pull/39) ו־[PR #52](https://github.com/sagivba/my_jerusalem/pull/52) מוזגו. מתוך 45 ערכי מינים, 43 כוללים תמונה מקושרת ברישוי מתועד: 10 מהמקבץ הראשון ו־33 מההמשך. [פרסום Pages](https://github.com/sagivba/my_jerusalem/actions/runs/46714397873) עבר. נותר לאמת זיהוי טקסונומי של קרפדה ירוקה ונחשיל מצוי ולמצוא תמונות מתאימות. [דוח ההמשך](audits/TASK-15A/CONTINUATION_REPORT.md) · [מלאי ואימות](audits/TASK-15A/NATURE_IMAGES_VERIFIED.json).
-- **TASK-15B — מקומות ומבנים:** [PR #53](https://github.com/sagivba/my_jerusalem/pull/53) מוזג ו[פרסום Pages](https://github.com/sagivba/my_jerusalem/actions/runs/46716306626) עבר. מתוך 187 ערכים, תמונה אחת הוטמעה בבניין ג׳נרלי, 3 ערכים נחקרו חלקית, 167 טרם עברו חיפוש ממוקד ו־16 ערכי נושא מחוץ להיקף של תמונת זיהוי. נותר למפות תמונות קיימות, להשלים אימות בשלושת הערכים ולהמשיך בחיפוש, תחילה באתרים שקשה לזהות בשטח. [דוח כיסוי](audits/task-15b/PLACES_IMAGES_COVERAGE.md) · [נתוני האימות](audits/task-15b/PLACES_IMAGES_VERIFIED.json).
+- **TASK-15B — מקומות ומבנים:** סבב המלאי הסתיים: 187 ערכים סווגו, מהם 16 ערכי נושא ו־171 ערכים שנבדקו לחיפוש או אימות תמונת זיהוי. 169 תמונות נוספו בענף, תשע מהן מתוך [PR #56](https://github.com/sagivba/my_jerusalem/pull/56), ותמונת ג׳נרלי נשמרה. מצפה נפתוח נותר ללא תמונה עקב אי־אימות הרשאת שימוש חוזר. [דוח כיסוי](audits/task-15b/PLACES_IMAGES_COVERAGE.md) · [נתוני אימות](audits/task-15b/PLACES_IMAGES_VERIFIED.json).
 
 ### תשתית, ניווט ופרסום
 
