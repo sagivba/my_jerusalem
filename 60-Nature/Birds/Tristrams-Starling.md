@@ -36,6 +36,10 @@ tags: [nature, birds, jerusalem]
 
 הטריסטרמית משתמשת במצוקים, וקירות גבוהים עם חללים דומים להם במובן הזה. כך בית גידול המזוהה עם נוף סלעי מופיע גם בלב מרחב בנוי.
 
+## תרבות ומסורת
+
+**״השחרור של מר סבא״.** במאה ה־19 הכירו מטיילים במדבר יהודה ציפור שחורה בשם הזה. חוקר הטבע הנרי בייקר טריסטרם כתב שזוגות קיננו בסלעים בין תאי הנזירים החצובים של מנזר מר סבא שבנחל קדרון. הוא סיפר שנזירי המנזר הרגילו אליהם כמה זוגות, אף שבערוצים הפתוחים פגש ציפורים חששניות מאוד. שריקתן, לעומת זאת, הגיעה למרחוק: טריסטרם תיאר כיצד רצף קצר של צלילים מילא את המצוקים בהד. למרות כינוי המטיילים, לא היה זה שחרור אלא הטריסטרמית, זרזיר מדברי שהזואולוג פיליפ סקלייטר תיאר ב־1858 וקרא על שם טריסטרם.
+
 ## שימו לב בשטח
 
 הביטו בצללית הציפור ובצבע הכנפיים בזמן מעוף מעל השטח הציבורי. אין להסתמך על קריאת קול בלבד ללא ניסיון או הקלטת ייחוס. אל תתקרבו לחללי קירות.
@@ -49,3 +53,6 @@ tags: [nature, birds, jerusalem]
 - [דוח המגוון הביולוגי של ירושלים (2013), עיריית ירושלים / ICLEI, עותק ארכיוני](https://web.archive.org/web/20251029143801id_/https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf) — עמ׳ 47, זיקה לעיר העתיקה.
 - [Cornell Lab of Ornithology, Birding in Jerusalem, 2020 (ביקור ב־2019)](https://www.allaboutbirds.org/news/birding-in-jerusalem-an-ancient-city-with-300-bird-species/) — הקשר לעיר העתיקה.
 - [Avibase, רשימת ציפורים אזורית Jerusalem / West Bank; לא ראיית תצפית בעיר](https://avibase.bsc-eoc.org/checklist.jsp?region=PSwbjs) — שם מדעי אזורי.
+- [Henry Baker Tristram, Ibis, ‏1859, עמ׳ 32](https://upload.wikimedia.org/wikipedia/commons/7/76/Ibis_%28IA_ibis11brit%29.pdf#page=52) — סריקת המאמר המקורי; תצפית ליד תאי נזירי מר סבא.
+- [Henry Baker Tristram, On the Ornithology of Palestine, Ibis, ‏1867](https://darwin-online.org.uk/converted/pdf/1867_Tristram_Palestine6_Ibis_A6862.pdf#page=8) — כינוי המטיילים, הנזירים, השריקה והמצוקים.
+- [Avibase: טריסטרמית, פרטי התיאור המקורי](https://avibase.bsc-eoc.org/species.jsp?avibaseid=0EDF9145287CFDAC) — סקלייטר, 1858, ומקום האיסוף.
