@@ -1,10 +1,13 @@
 import Content from "./pages/Content"
+import RouteIndex from "./RouteIndex"
+import { isAtlasCategory } from "./atlasPages"
 import type { QuartzComponent, QuartzComponentProps } from "./types"
 import { FullSlug, resolveRelative } from "../util/path"
 import { atlasSlugs, noteTitle, publicAtlas, routeIsPreview, routeStopCount } from "./atlasData"
 import styles from "./styles/editorialContent.scss"
 
 const OriginalContent = Content()
+const NumberedRoutes = RouteIndex()
 const numberFormat = new Intl.NumberFormat("he-IL")
 const featuredRouteSlugs = ["80-Routes/JWR-12", "80-Routes/JWR-14", "80-Routes/JWR-01"]
 
@@ -184,6 +187,23 @@ function KnowledgeCatalog(props: QuartzComponentProps) {
   )
 }
 
+function AtlasCategory(props: QuartzComponentProps) {
+  const sections = props.fileData.toc?.filter(({ depth }) => depth === 0) ?? []
+  return (
+    <div class="atlas-category">
+      {sections.length > 0 && (
+        <nav aria-label="מדורים בדף">
+          <ul class="atlas-topics">
+            {sections.map(({ text, slug }) => <li><a href={`#${encodeURIComponent(slug)}`}>{text}</a></li>)}
+          </ul>
+        </nav>
+      )}
+      <OriginalContent {...props} />
+      <NumberedRoutes {...props} />
+    </div>
+  )
+}
+
 export const EditorialContent: QuartzComponent = (props) => {
   switch (props.fileData.slug) {
     case atlasSlugs.home:
@@ -191,7 +211,9 @@ export const EditorialContent: QuartzComponent = (props) => {
     case atlasSlugs.knowledge:
       return <KnowledgeCatalog {...props} />
     default:
-      return <OriginalContent {...props} />
+      return isAtlasCategory(props.fileData.slug)
+        ? <AtlasCategory {...props} />
+        : <OriginalContent {...props} />
   }
 }
 EditorialContent.css = styles

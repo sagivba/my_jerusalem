@@ -79,6 +79,19 @@ index 907372e..abe1492 100644
              <svg
                version="1.1"
                xmlns="http://www.w3.org/2000/svg"
+diff --git a/quartz/components/TableOfContents.tsx b/quartz/components/TableOfContents.tsx
+index d376200..21e3231 100644
+--- a/quartz/components/TableOfContents.tsx
++++ b/quartz/components/TableOfContents.tsx
+@@ -53,7 +53,7 @@ export default ((opts?: Partial<Options>) => {
+             <polyline points="6 9 12 15 18 9"></polyline>
+           </svg>
+         </button>
+-        <div class={fileData.collapseToc ? "collapsed toc-content" : "toc-content"}>
++        <div id="toc-content" class={fileData.collapseToc ? "collapsed toc-content" : "toc-content"}>
+           <OverflowList>
+             {fileData.toc.map((tocEntry) => (
+               <li key={tocEntry.slug} class={`depth-${tocEntry.depth}`}>
 diff --git a/quartz/components/renderPage.tsx b/quartz/components/renderPage.tsx
 index 19324f5..560d61d 100644
 --- a/quartz/components/renderPage.tsx
@@ -129,7 +142,7 @@ index 19324f5..560d61d 100644
              <Footer {...componentData} />
            </Body>
 diff --git a/quartz/components/scripts/explorer.inline.ts b/quartz/components/scripts/explorer.inline.ts
-index b431c53..665413b 100644
+index b431c53..5cc41a2 100644
 --- a/quartz/components/scripts/explorer.inline.ts
 +++ b/quartz/components/scripts/explorer.inline.ts
 @@ -23,11 +23,10 @@ let currentExplorerState: Array<FolderState>
@@ -148,7 +161,17 @@ index b431c53..665413b 100644
  }
 
  function toggleFolder(evt: MouseEvent) {
-@@ -264,13 +263,25 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
+@@ -217,7 +216,8 @@ async function setupExplorer(currentSlug: FullSlug) {
+       // try to scroll to the active element if it exists
+       const activeElement = explorerUl.querySelector(".active")
+       if (activeElement) {
+-        activeElement.scrollIntoView({ behavior: "smooth" })
++        explorerUl.scrollTop +=
++          activeElement.getBoundingClientRect().top - explorerUl.getBoundingClientRect().top
+       }
+     }
+
+@@ -264,13 +264,25 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
 
    // if mobile hamburger is visible, collapse by default
    for (const explorer of document.getElementsByClassName("explorer")) {
@@ -157,7 +180,7 @@ index b431c53..665413b 100644
      if (!mobileExplorer) return
 
 -    if (mobileExplorer.checkVisibility()) {
-+    const compact = document.querySelector(".atlas-home, .knowledge-catalog") !== null
++    const compact = document.querySelector(".atlas-home, .knowledge-catalog, .atlas-category, .atlas-page-kicker") !== null
 +    if (mobileExplorer.checkVisibility() || compact) {
        explorer.classList.add("collapsed")
 -      explorer.setAttribute("aria-expanded", "false")
@@ -248,3 +271,16 @@ index 1f4c009..fa2b053 100644
        ...getByField("content"),
        ...getByField("tags"),
      ])
+diff --git a/quartz/util/jsx.tsx b/quartz/util/jsx.tsx
+index b525423..fb0a47b 100644
+--- a/quartz/util/jsx.tsx
++++ b/quartz/util/jsx.tsx
+@@ -6,7 +6,7 @@ import { type FilePath } from "./path"
+
+ const customComponents: Components = {
+   table: (props) => (
+-    <div class="table-container">
++    <div class="table-container" tabIndex={0} role="region" aria-label="טבלת נתונים">
+       <table {...props} />
+     </div>
+   ),

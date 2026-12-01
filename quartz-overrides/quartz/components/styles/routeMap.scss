@@ -63,3 +63,16 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.page .route-map {
+  border-color: var(--atlas-border);
+  border-radius: 8px;
+  background: var(--atlas-surface);
+
+  .route-map__button {
+    display: inline-flex;
+    min-block-size: 44px;
+    align-items: center;
+    box-sizing: border-box;
+  }
+}
