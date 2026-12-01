@@ -70,6 +70,9 @@ Linux / WSL / macOS:
 bash scripts/build-site.sh
 ```
 
+סקריפט הבנייה משתמש כברירת מחדל ב־`--concurrency 1`, בהתאם ל־GitHub Actions. ניתן לציין ערך אחר במפורש באמצעות `--concurrency`.
+
+
 PowerShell:
 
 ```powershell
