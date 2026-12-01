@@ -25,3 +25,9 @@
 - PR #43 resolved mobile search layout, keyboard focus and route TOC contrast. Pages run 46643525801 published commit `43a23cb54a8d3708200f90cf98ad5ea228dc6a55`. Live Chromium checks verified the search at 320, 390, 800 and 1440 px in both themes, including Tab, Shift+Tab, Enter and Escape.
 - This follow-up places the existing route TOC above the map and article with mobile access. Article TOCs remain in their desktop sidebar. Route content, map data and profile assets are unchanged. Publication and live checks for this follow-up are tracked in its pull request.
 - The independent report also notes small chart labels on mobile (F04). That usability improvement is outside the three prioritized fixes.
+
+## Elevation profile follow-up
+
+- PR #44 placed route tables of contents before the map and body. The Pages deployment for `7078d4427c52987f9b4ab268d07e6a6d5d1425a3` passed, as did live checks at 320, 390, 800 and 1440 px in both themes.
+- The F04 follow-up adds a keyboard-operable disclosure that expands the existing profile to its original size within a horizontal scroll region. The control is available when the profile is narrower than its original width. Markdown, explanatory text, measurements and all 19 SVG assets are preserved.
+- Verify CI and Pages for the F04 pull request before creating the final design release tag.
