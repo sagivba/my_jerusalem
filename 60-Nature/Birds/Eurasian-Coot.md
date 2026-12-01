@@ -36,6 +36,10 @@ tags: [nature, birds, jerusalem]
 
 האגמית משתמשת בשטחי המים הפתוחים. לצופה, התנועה במרכז הבריכה היא רמז שימושי נוסף לצד מגן המצח הלבן, אך לא תחליף לסימני הזיהוי.
 
+## תרבות ומסורת
+
+באנגלית קיים הדימוי *bald as a coot*, כלומר ״קירח כאגמית״. מקורו במראה הלבן של מגן המצח, הבולט על הרקע הכהה של הראש; הציפור עצמה מכוסה נוצות.
+
 ## שימו לב בשטח
 
 שבו בשקט מול האגם והשוו את תנוחת הציפה, צבע המקור והמרחק מהגדות. אל תזרקו לחם או שאריות מזון. צפו מרחוק בלבד.
@@ -46,6 +50,7 @@ tags: [nature, birds, jerusalem]
 
 ## מקורות
 
+- [Phrase Finder, As bald as a coot](https://www.phrases.org.uk/meanings/36300.html) — משמעות הביטוי ותולדותיו.
 - [עמק הצבאים, Our ecosystem](https://www.gazelle-valley.com/our-ecosystem/) — נוכחות אגמיות באגם המרכזי.
 - [Avibase, רשימת ציפורים אזורית Jerusalem / West Bank; לא ראיית תצפית בעיר](https://avibase.bsc-eoc.org/checklist.jsp?region=PSwbjs) — טקסונומיה ורשימה אזורית.
 - [קק״ל: מגדיר בעלי חיים בבריכות החורף](https://www.kkl.org.il/education/files/Education_and_training/sessions_for_teachers_guides/water/winter-ponds/Animals_field_guide.pdf) — זיהוי, תנועה ובית גידול.
