@@ -11,6 +11,10 @@ tags: [nature, birds, jerusalem]
 
 [[Birds|ציפורים]] · [[Nature|טבע בירושלים]]
 
+![בז מצוי ניצב על העשב](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Falco_tinnunculus%2C_Israel_1.jpg/960px-Falco_tinnunculus%2C_Israel_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: מינוזיג · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Falco_tinnunculus,_Israel_1.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).*
+
 ציפור דורסה שנראית כאילו נעצרה באוויר אינה בהכרח מתקדמת נגד רוח חזקה. הבז המצוי יכול לרפרף בנקודה יחסית קבועה בעודו סורק את הקרקע. זו הזדמנות לראות התנהגות ציד, לא רק לזהות צללית.
 
 **שם מדעי:** *Falco tinnunculus*  

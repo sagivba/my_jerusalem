@@ -11,6 +11,10 @@ tags: [nature, birds, jerusalem]
 
 [[Birds|ציפורים]] · [[Nature|טבע בירושלים]]
 
+![נקר סורי נצמד לגזע עץ](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Dendrocopos_syriacus%2C_Israel_6.jpg/960px-Dendrocopos_syriacus%2C_Israel_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: מינוזיג · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dendrocopos_syriacus,_Israel_6.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).*
+
 נקר הוא ציפור שאפשר להתחיל לזהות גם כשהיא מוסתרת מאחורי הגזע. הקול, טפיפות המקור והתנועה כלפי מעלה מלמדים שהעץ אינו רק מקום ישיבה, אלא משטח חיפוש מזון ולעיתים גם מקום רבייה.
 
 **שם מדעי:** *Dendrocopos syriacus*  

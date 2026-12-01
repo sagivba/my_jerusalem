@@ -11,6 +11,10 @@ tags: [nature, birds, jerusalem]
 
 [[Birds|ציפורים]] · [[Nature|טבע בירושלים]]
 
+![נקבת צופית בוהקת יושבת על ענף](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Cinnyris_osea_%2Cfemale.jpg/960px-Cinnyris_osea_%2Cfemale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: מינוזיג · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cinnyris_osea_,female.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).*
+
 ציפור שחורה קטנה מחליפה לפתע את צבעה לירוק־כחלחל. לא הוחלפה הציפור, רק זווית האור. הצופית היא דרך מצוינת להתבונן בקשר בין מבנה נוצה, אור, צבע והתנהגות של ציפור בגינה.
 
 **שם מדעי:** *Cinnyris osea*  

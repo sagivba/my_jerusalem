@@ -11,6 +11,10 @@ tags: [nature, birds, jerusalem]
 
 [[Birds|ציפורים]] · [[Nature|טבע בירושלים]]
 
+![שחרור ניצב על מדשאה](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Turdus_merula_-_01.jpg/960px-Turdus_merula_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Carlos Delgado · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Turdus_merula_-_01.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).*
+
 בגינה ירושלמית שקטה בבוקר כדאי להקשיב לשירת השחרור. כשרואים אותו מחפש מזון, הוא נמצא לעיתים קרובות על הקרקע. בשעת השירה הוא עשוי דווקא לבחור מקום בולט יותר. מעניין לעקוב אחר אותה ציפור בשתי הפעולות השונות.
 
 **שם מדעי:** *Turdus merula*  

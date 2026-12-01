@@ -11,6 +11,10 @@ tags: [nature, birds, jerusalem]
 
 [[Birds|ציפורים]] · [[Nature|טבע בירושלים]]
 
+![דוכיפת עומדת על הקרקע וציציתה מקופלת לאחור](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Upupa-epops-Israel-013.jpg/960px-Upupa-epops-Israel-013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Zachi Evenor ו־MathKnight · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Upupa-epops-Israel-013.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).*
+
 הדוכיפת היא ציפור שקל לזהות אפילו בלי משקפת, כל עוד היא מחליטה לפתוח את הציצית. כשהיא מקופלת לאחור, כדאי לזהות גם את הכנפיים המפוספסות ואת המקור הארוך. זהו שילוב של מראה והתנהגות, ולא רק כתר נוצות.
 
 **שם מדעי:** *Upupa epops*  

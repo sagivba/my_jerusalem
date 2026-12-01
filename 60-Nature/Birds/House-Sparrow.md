@@ -11,6 +11,10 @@ tags: [nature, birds, jerusalem]
 
 [[Birds|ציפורים]] · [[Nature|טבע בירושלים]]
 
+![דרור בית מציץ מתוך חלל מתחת לגג רעפים](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/House_Sparrow_Passer_domesticus.jpg/960px-House_Sparrow_Passer_domesticus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Chrishunt2.6 · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:House_Sparrow_Passer_domesticus.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).*
+
 דרור הבית הוא בדיוק הציפור שמטיילים נוטים שלא להסתכל עליה. אבל הוא מסביר משהו יסודי על ירושלים: גם בניין ישן יכול לשמש בית גידול. חריצים וחללים במבנים, לצד מזון זמין, מאפשרים לציפור קטנה לחיות לצד בני אדם.
 
 **שם מדעי:** *Passer domesticus*  
