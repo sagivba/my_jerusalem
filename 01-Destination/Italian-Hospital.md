@@ -12,6 +12,11 @@ recheck_before_visit: [גישה, נגישות, כניסה למבנים]
 
 למראה המגדל של בית החולים האיטלקי אפשר לרגע לחשוב על בניין ציבורי באיטליה. מאחורי החזית הזאת תוכננו מחלקות רפואיות וקפלה. בית החולים נועד להעניק שירותי רפואה בירושלים, והאדריכלות שלו ביטאה גם את הנוכחות האיטלקית בעיר.
 
+
+![חזית בית החולים האיטלקי ומגדל האבן הגבוה](https://upload.wikimedia.org/wikipedia/commons/6/61/The_Italian_Hospital_in_Jerusalem_-_Ministry_of_Education_Lev_Ram_Building%2C_Jerusalem%2C_Israel_03.jpg)
+
+צילום: Hoshvilim · [מקור](https://commons.wikimedia.org/wiki/File:The_Italian_Hospital_in_Jerusalem_-_Ministry_of_Education_Lev_Ram_Building%2C_Jerusalem%2C_Israel_03.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+
 ## בניין שדרש דיפלומטיה
 
 התכנון מיוחס לאחים ג׳וליו ואנטוניו ברלוצי. מסמכים מן הארכיון הדיפלומטי האיטלקי מתעדים ענייני קרקע, הוצאות ומשלוח ציוד בשנות העשרה של המאה העשרים. המלחמה האיטלקית־עות׳מאנית ומלחמת העולם הראשונה שיבשו את הבנייה, וב־1919 נפתח המתחם כבית חולים איטלקי. התאריכים מסבירים מדוע התחיל מיזם בשלהי התקופה העות׳מאנית והפך למוסד רפואי בסביבה של שלטון בריטי.

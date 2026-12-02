@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, כניסה למבנים]
 
 מרחוב יחזקאל אפשר להיכנס אל רשת רחובות ישרים ורחבים יחסית, ולראות מעבר משער אבן גדול אל חצר שמוסתרת מן הרחוב. בראשית שנות התשעים של המאה ה־19 החלו יהודים ממרכז אסיה להקים כאן שכונה בשם רחובות. מן המסחר בערים כמו קוקנד הגיע לירושלים הון שאִפשר לבנות בתי מגורים שלמשפחות אחדות היו גם מקום לאירוח ולחיי קהילה.
 
+![חזית בית יהודיוף בשכונת הבוכרים, במבט מעבר לרחוב](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/PikiWiki_Israel_87568_yehudioff_house_in_the_bukharan_neighborhood.jpg/960px-PikiWiki_Israel_87568_yehudioff_house_in_the_bukharan_neighborhood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Dr avishai teicher Pikiwiki Israel · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_87568_yehudioff_house_in_the_bukharan_neighborhood.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+
 ## שכונה שאפשר לקרוא בשני קני מידה
 
 מקורות מונים שנים שונות לראשית השכונה. מסמך המדיניות של מינהל התכנון מציין 1890, וברשומת הספרייה הלאומית מופיעה 1892. הרכישות, חלוקת המגרשים ובניית הבתים התקדמו בהדרגה. השם ״בוכרים״ מקיף קהילה יהודית ממספר אזורים במרכז אסיה, ובהם משפחות שחיו וסחרו בערים שמעבר לבוכרה עצמה.

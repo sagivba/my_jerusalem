@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, מצב השבילים]
 
 בין [[Rehavia|רחביה]] לגבעת רם נשאר עמק פתוח סביב [[Monastery-of-the-Cross|מנזר המצלבה]]. על מדרונותיו יש זיתים, מדרגות קרקע, שבילים וכתמי צומח. אלה תוצאה של טופוגרפיה, גינון ועיבוד לאורך זמן. השינוי מכתם מוצל לשטח חשוף מורגש אפילו בהליכה קצרה.
 
+![מנזר המצלבה וסביבתו בעמק המצלבה בירושלים](https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/128354_monastery_of_the_cross_-_jerusalem_PikiWiki_Israel.jpg/960px-128354_monastery_of_the_cross_-_jerusalem_PikiWiki_Israel.jpg)
+
+*צילום: שאולה הייטנר · [מקור](https://commons.wikimedia.org/wiki/File:128354_monastery_of_the_cross_-_jerusalem_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+
 ## מים וקרקע שמעצבים בית גידול
 
 הנגר מתנקז לכיוון תחתית העמק. במדרגות חקלאיות ובסמוך לקירות אבן נוצרות נקודות שבהן קרקע ומים יכולים להצטבר. מטע [[Olive|זיתים]] מסודר מציע מרווחים שונים מחורשה צפופה. בית הבד ועצי המטע מעידים על שימוש חקלאי, והפריחה בין האבנים משתנה לפי חשיפה ועונה.

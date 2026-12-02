@@ -11,6 +11,10 @@ recheck_before_visit: []
 
 הבתים, הסמטאות והחצרות של אוהל משה מספרים על חייה של שכונה ספרדית בירושלים. כדאי לשים לב לא רק לבתי המגורים, אלא גם למקומות התפילה ולחצרות המשותפות. אוהל משה היא אחת השכונות המרכיבות את [[Nahalat|נחלאות]], ויש לה סיפור משלה.
 
+![לוח האבן שבשער הכניסה לשכונת אהל משה](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Sign_at_the_entrance_gate_to_the_Ohel_Moshe_neighborhood_in_Jerusalem.jpg/960px-Sign_at_the_entrance_gate_to_the_Ohel_Moshe_neighborhood_in_Jerusalem.jpg)
+
+*צילום: Korenn · [מקור](https://commons.wikimedia.org/wiki/File:Sign_at_the_entrance_gate_to_the_Ohel_Moshe_neighborhood_in_Jerusalem.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## שכונה לא רחוקה משכנתה
 
 השכונה נבנתה ב־1883 בסיוע קרן הקשורה למשה מונטיפיורי ויועדה בראשיתה למשפחות ספרדיות ובנות עדות המזרח. [[Mazkeret-Moshe|מזכרת משה]] השכנה נוסדה שנה קודם לכן עבור תושבים אשכנזים. רשומת הארכיון של יד יצחק בן־צבי מזכירה משפחות שעברו לכאן מן [[Old-City|העיר העתיקה]], וגם בתי כנסת המזוהים עם קהילות ממקומות מוצא שונים.

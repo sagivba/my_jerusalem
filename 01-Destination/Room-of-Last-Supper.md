@@ -13,6 +13,10 @@ recheck_before_visit: []
 
 חשוב להבחין בין משמעותה של המסורת לבין גיל החדר שאנו רואים: על פי הקוסטודיה של ארץ הקודש, האולם הקיים הוא מימי הביניים. אין בכך כדי להוכיח שהאירועים מן המאה הראשונה התרחשו דווקא בחלל הזה.
 
+![קמרונות אבן בתוך חדר הסעודה האחרונה בהר ציון](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Cenacle_panorama.jpg/960px-Cenacle_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Assaf Yekuel · [מקור](https://commons.wikimedia.org/wiki/File:Cenacle_panorama.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
 ## מבנה אחד, מסורות שונות
 
 האזור עבר גלגולים רבים. הקוסטודיה מתארת כנסייה שנבנתה בתקופה הצלבנית ונפגעה במאה ה־13; בהמשך נקשר המקום לנוכחות הפרנציסקנית בהר ציון. במאה ה־16 גורשו הנזירים מן המתחם והאולם הפך למסגד. הקשר הנוצרי למקום נמשך גם לאחר מכן, לצד המשמעויות הדתיות האחרות שנקשרו למתחם.

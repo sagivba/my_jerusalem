@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 בהר הרצל עוברים בין רחבה של טקסים, חלקות ציבוריות ובית עלמין צבאי. אלה מרחבים שונים של זיכרון שמתקיימים על אותו הר. העצים, השבילים והמרחק בין המצבות קובעים איך אפשר להתכנס בקבוצה או לעצור ליד שם אחד.
 
+![רחבת הטקסים מול קבר הרצל](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/The_ceremonial_plaza_facing_Herzl%27s_Tomb.jpg/960px-The_ceremonial_plaza_facing_Herzl%27s_Tomb.jpg)
+
+*צילום: דוד שי · [מקור](https://commons.wikimedia.org/wiki/File:The_ceremonial_plaza_facing_Herzl%27s_Tomb.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## מווינה לירושלים
 
 בנימין זאב הרצל מת ב־1904 ונקבר תחילה בווינה. הוא נקבר מחדש בירושלים ב־1949. מסמך ממשלתי מאותה תקופה מראה שהעברת עצמותיו נתפסה כמעשה המחבר את זיכרון התנועה הציונית אל המדינה הצעירה. סביב הקבר נוצר מרחב טקסי, ולצדו התפתחו חלקות לאישים מן התנועה הציונית, אישי ציבור וחללים.

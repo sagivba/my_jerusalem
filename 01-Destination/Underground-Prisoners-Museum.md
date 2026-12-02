@@ -13,6 +13,10 @@ recheck_before_visit: [גישה, נגישות, שעות, כרטיסים]
 
 לפני שהיו כאן תאי מאסר, לנו כאן עולות רגל מרוסיה. האכסניה נבנתה בשנות השישים של המאה ה־19 כחלק מ[[Russian-Compound|מגרש הרוסים]]. הבריטים הסבו אותה לבית הסוהר המרכזי של ירושלים. באותו מבנה נכלאו אסירים פליליים ולוחמים מן ההגנה, האצ״ל ולח״י. התצוגה של משרד הביטחון מתמקדת כיום בסיפורי המחתרות ובמאבק להקמת המדינה.
 
+![כניסת מוזיאון אסירי המחתרות במגרש הרוסים בירושלים](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/PikiWiki_Israel_71105_the_central_prison_in_jerusalem.jpg/960px-PikiWiki_Israel_71105_the_central_prison_in_jerusalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: yigal zalmanson Pikiwiki Israel · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_71105_the_central_prison_in_jerusalem.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+
 ## לקרוא את הכלא דרך החדרים
 
 השחזור מציג תאי מאסר וצינוק לצד בית כנסת וחדר גרדום. כדאי לעבור ביניהם לפי השימוש בכל חלל. תא המאסר מספר איך התנהלו החיים המשותפים תחת פיקוח. בית הכנסת פותח שיחה על חיי הדת של האסירים ועל הרב אריה לוין, המוכר בכינוי „אבי האסירים”. ליד חדר הגרדום היו תאי ההמתנה לנידונים למוות. בהם הוחזקו מאיר פיינשטיין ומשה ברזני, שמתו בתאם ב־1947 לפני ביצוע גזר הדין. בחצר הטיולים, מדריך המוזיאון מפנה את תשומת הלב לציור מחראב, גומחת תפילה שמסמנת את כיוון מכה. החצר שימשה לתפילת האסירים המוסלמים.

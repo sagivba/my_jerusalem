@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 לאורך [[Western-Wall|הכותל המערבי]] מסתתרים מתחת לרחובות של ימינו קירות, קמרונות ותעלות מתקופות שונות. חלק מן המעברים עוקבים אחר קיר התמך של [[Temple-Mount|הר הבית]], ואחרים עוברים דרך מבנים שנוספו לצדו. הביקור במפלס התחתון מאפשר להפריד בין קיר הרחבה לבין הדרכים והחללים שהתפתחו סביבו.
 
+![נדבכי אבן מוארים במסלול האבן הגדולה במנהרות הכותל](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Jerusalem-Western-Wall-Tunnels-OPBS-432.jpg/960px-Jerusalem-Western-Wall-Tunnels-OPBS-432.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Bukvoed · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem-Western-Wall-Tunnels-OPBS-432.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
 ## קשת ודרך שנבנו בשלבים
 
 צ׳רלס וילסון וצ׳רלס וורן תיעדו חלקים מן הסביבה במאה ה־19. מחקר שפורסם ב־2020 השתמש בתיארוך פחמן־14 כדי לבחון את קשת וילסון. הוא הציע שלב ראשון מימי הורדוס והרחבה בתקופת הנציבים הרומאים. מבנה דמוי תיאטרון תוארך לתקופת אדריאנוס, ולפי המחקר ייתכן שעבודתו לא הושלמה.

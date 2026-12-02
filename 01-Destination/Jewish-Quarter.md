@@ -11,6 +11,10 @@ recheck_before_visit: [גישה, נגישות, שעות אתרים]
 
 בין אזור הכותל לשער ציון משתרע הרובע היהודי. ההליכה בסמטאותיו ובין אתריו מפגישה אותנו עם שכבות שונות של תולדות ירושלים, זו לצד זו בשטח קטן יחסית.
 
+![כיכר החורבה ברובע היהודי, עם המדרגות, הדקלים וצריח מסגד סידנא עומר](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Hurva_Square_with_Sidna_Omar_mosque_Jerusalem.jpg/960px-Hurva_Square_with_Sidna_Omar_mosque_Jerusalem.jpg)
+
+*צילום: Radosław Botev · [מקור](https://commons.wikimedia.org/wiki/File:Hurva_Square_with_Sidna_Omar_mosque_Jerusalem.jpg) · [CC BY 3.0 pl](https://creativecommons.org/licenses/by/3.0/pl/deed.en).*
+
 ## שכבות של מגורים וקהילה
 
 כבר בימי הבית הראשון היה לגבעה המערבית מקום חשוב בהתפתחות ירושלים. בשלהי ימי הבית השני נבנו עליה גם בתי מגורים עשירים, שנחשפו בחפירות. הממצאים מסבירים מי יכול היה לגור כאן בתקופות קדומות ואיך ניהלו התושבים את חייהם. מפת הרובע של היום מציינת מסגרת מאוחרת יותר של השכונה.

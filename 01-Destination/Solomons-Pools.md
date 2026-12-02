@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 מדרום לבית לחם, באזור עמק ארטאס, שלוש בריכות נבנו במפלסים שונים. המיקום ביניהן אפשר לקלוט מים ממקורות אזוריים ולחלק אותם מחדש אל [[Ancient-Jerusalem-Aqueducts|האמות לירושלים]] ואל הסתעפויות נוספות. השם ״בריכות שלמה״ נשמר במסורת, ואת שלבי הבנייה קובעים לפי הממצאים והמסמכים של כל בריכה.
 
+![בריכת אבן במתחם בריכות שלמה, סמוך לאל־ח׳דר](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Solomons-Pools-MVIF-253.jpg/960px-Solomons-Pools-MVIF-253.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Bukvoed · [מקור](https://commons.wikimedia.org/wiki/File:Solomons-Pools-MVIF-253.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
 ## מפלסים שעובדים יחד
 
 מים הגיעו למערכת מאזור ביאר וערוב. מאגרים מפרידים בין הקטע שמוביל מים מן המקור לקטע שמוליך אותם לצרכנים. כאשר המקור מזרים יותר מכפי שנצרך, אפשר לאגור עודפים. בהמשך אפשר להזרים מים מן המלאי גם אם הספיקה מן המקור יורדת. ההפרש בין המפלסים מסייע לפצל את הזרימה לכמה יציאות.

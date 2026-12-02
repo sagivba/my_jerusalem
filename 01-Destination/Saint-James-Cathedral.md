@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 בלב [[Armenian-Quarter|הרובע הארמני]] עומדת קתדרלה ששמה מציין שני קדושים. החלל מואר במנורות תלויות, וסביבו קפלות, אריחים וכתובות. כל אלה שייכים לקהילה שקיימה בירושלים מוסדות תפילה, לימוד ואירוח במשך מאות שנים.
 
+![פתח קתדרלת יעקב ברובע הארמני](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Entrance_to_the_Cathedral_of_Saint_James_in_the_Armenian_Quarter_of_Jerusalem.jpg/960px-Entrance_to_the_Cathedral_of_Saint_James_in_the_Armenian_Quarter_of_Jerusalem.jpg)
+
+*צילום: John S Y Lee · [מקור](https://commons.wikimedia.org/wiki/File:Entrance_to_the_Cathedral_of_Saint_James_in_the_Armenian_Quarter_of_Jerusalem.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+
 ## שני אנשים ששמם יעקב
 
 יעקב בן זבדי נמנה עם שנים־עשר השליחים. לפי מעשי השליחים הוא הוצא להורג בימי הורדוס אגריפס הראשון. יעקב המכונה ״אחי האדון״ היה דמות מרכזית בקהילה הנוצרית הקדומה בירושלים. מסורת הקתדרלה מזהה בה את מקום קבורתו של השני ואת המקום שבו נשמר ראשו של הראשון. שתי המסורות מסבירות את ההקדשה המשותפת ואת חלוקת הזיכרון בתוך המתחם.

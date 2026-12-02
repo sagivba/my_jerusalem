@@ -13,6 +13,10 @@ recheck_before_visit: [גישה, נגישות]
 
 כיכר ספרא היא הרחבה של קריית עיריית ירושלים ליד [[Jaffa-Street|רחוב יפו]]. הקריה נחנכה ב־1993. לפי דוד קרויאנקר, שתיעד את הפרויקט, שולבו סביבה עשרה מבנים היסטוריים שעברו שימור ושיקום ושלושה מבנים חדשים. כאן קל לעמוד על ההבדל בין מבנה היסטורי שנשאר בשימוש ובין רחבה שתוכננה הרבה אחריו.
 
+![עמודי האבן והפרגולה בכיכר ספרא בירושלים](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Jerusalem%2C_Kikar_Safra%2C_City_hall_02.jpg/500px-Jerusalem%2C_Kikar_Safra%2C_City_hall_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20091225124358)
+
+*צילום: Daniel Baránek · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem,_Kikar_Safra,_City_hall_02.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
 ## בניין העירייה ובנק ברקליס
 
 מכיוון כיכר צה״ל אפשר לזהות את החזית המעוגלת של בניין העירייה ההיסטורי. בתצלום מתקופת המנדט, השמור בארכיון יד יצחק בן־צבי, מופיע באותה חזית סניף בנק ברקליס. הבנק שכן בקומת הקרקע של בניין העירייה, ששימש אז גם למינהל העירוני וגם למסחר. קריית העירייה הרחבה שסביבו נוספה רק עשרות שנים מאוחר יותר.

@@ -13,6 +13,10 @@ recheck_before_visit: [גישה, נגישות, שעות וטקסים]
 
 סביב [[Church-of-Holy-Sepulchre|כנסיית הקבר]] עוברים בתוך דקות מסמטה מסחרית לרחבת כנסייה ולכניסות למנזרים. הקרבה הזאת קשורה לעלייה לרגל. צליינים הגיעו לכנסייה, אבל היו זקוקים גם למקום להתארח בו, לאכול בו ולקנות בו מצרכים. את תולדות הרובע אפשר לקרוא דרך המבנים שסיפקו את הצרכים האלה.
 
+![מטריות צבעוניות תלויות בין הבתים בסמטת השוק ברובע הנוצרי](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/PikiWiki_Israel_83349_the_old_city_market_in_jerusalem.jpg/500px-PikiWiki_Israel_83349_the_old_city_market_in_jerusalem.jpg)
+
+*צילום: Zeller Zalmanson Pikiwiki Israel · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_83349_the_old_city_market_in_jerusalem.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+
 ## כנסייה, בתי הארחה ושווקים
 
 במאה הרביעית הוקם מתחם הכנסייה בימי קונסטנטינוס. המסורת הנוצרית מזהה בו את אתרי הצליבה, הקבורה והתחייה של ישוע. סביבו התפתחו מוסדות ששירתו תושבים ועולי רגל. הכנסיות והרחובות השתנו פעמים רבות, ובשטח נראים יחד שרידים ותוספות מתקופות שונות.

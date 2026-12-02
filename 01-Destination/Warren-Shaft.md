@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 במערכת שמעל [[Gihon-Spring|מעיין הגיחון]] פגשו החוצבים חלל אנכי בסלע. הוא נראה כמו פיר שאפשר להוריד בו דלי, ומכאן צמח הסבר מרכזי לתפקידו. כשהחופרים בדקו מחדש את מפלס המעבר המוביל אליו, התברר שהשאלה הראשונה היא מתי הפיר היה נגיש מתוך מערכת המים.
 
+![מדרגות ומעקות במעבר החצוב בסלע במערכת פיר וורן](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Entrance_to_Warren%27s_Shaft.jpg/960px-Entrance_to_Warren%27s_Shaft.jpg)
+
+*צילום: Davidbena · [מקור](https://commons.wikimedia.org/wiki/File:Entrance_to_Warren%27s_Shaft.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## מערכת שהתגלתה פעמיים
 
 צ׳רלס וורן חקר את המערכת ב־1867. במשך שנים הוסבר הפיר כדרך שבה שאבו תושבים מים בחבל מתוך מעבר מוגן. הוצע לקשור אותו גם ל״צינור״ בסיפור כיבוש ירושלים בספר שמואל.

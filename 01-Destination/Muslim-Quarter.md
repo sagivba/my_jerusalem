@@ -13,6 +13,10 @@ recheck_before_visit: [גישה, נגישות, שעות האתרים ומגבל�
 
 הירידה מ[[Damascus-Gate|שער שכם]] אל רחוב בית הבד מכניסה את המבקר למרחב שחיים, לומדים וסוחרים בו. לצד חנויות ופתחים צרים נפתחות כניסות גדולות למוסדות דת ולימוד. ההבדל בין פתח של חנות לפתח המעוטר של מוסד ציבורי מספר על הכלכלה שאפשרה לשניהם לפעול באותו רחוב.
 
+![רחוב אבו ג׳ראח וחצר מונא ברובע המוסלמי, בסמטת אבן מדורגת](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Gyllen,_Abo_Garah_street,_Muslim_Quarter,_Old_Jerusalem.jpg/500px-Gyllen,_Abo_Garah_street,_Muslim_Quarter,_Old_Jerusalem.jpg)
+
+*צילום: gyllen · [מקור](https://commons.wikimedia.org/wiki/File:Gyllen,_Abo_Garah_street,_Muslim_Quarter,_Old_Jerusalem.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## צירים עתיקים ושכונה פעילה
 
 הרובע נמצא בצפון־מזרח [[Old-City|העיר העתיקה]] ובחלק ממרכזה. מקצת הרחובות נשענים על צירים ששירתו את ירושלים הרומית והביזנטית. חפירה ברחוב בית הבד ובשווקים מספקת עדות לתולדות הבינוי לאורך הצירים. מיקומו של רחוב יכול להישמר גם לאחר שחנויות, קירות וחצרות נבנו מחדש.

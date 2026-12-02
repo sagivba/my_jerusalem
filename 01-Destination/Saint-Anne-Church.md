@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 ליד [[Lions-Gate|שער האריות]] ניצבת כנסיית אבן צלבנית, ובחצר הסמוכה נראים מפלסים עמוקים של בריכות ושרידי מבנים. הכנסייה והבריכות קשורות לשתי מסורות שונות. הכנסייה מנציחה את אנה, אמה של מרים לפי ספרות נוצרית קדומה. הבריכות נקשרות לסיפור ריפוי בבשורה על פי יוחנן.
 
+![אולם התפילה בכנסיית סנטה אנה, ובו עמודי אבן וספסלי עץ](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Church_of_Saint_Anne%2C_Jerusalem.jpg/960px-Church_of_Saint_Anne%2C_Jerusalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Shmulikc1204 · [מקור](https://commons.wikimedia.org/wiki/File:Church_of_Saint_Anne,_Jerusalem.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## שתי בריכות וחמישה מעברים
 
 יוחנן מתאר בריכה בעלת חמישה סטווים, מעברים מקורים בעמודים. שתי בריכות סמוכות, שביניהן מחיצה, מספקות הסבר אפשרי לחמישה מעברים, כולל מעבר מרכזי. מערכת המים נבנתה בשלבים, ובהמשך נוספו לאזור מוקדי פולחן. במחקר הוצעו זיקות למסורות ריפוי מן התקופה הרומית. בנייה ביזנטית וצלבנית הוסיפה למפלסים הקיימים שכבות של כנסיות ושל שימושים אחרים.

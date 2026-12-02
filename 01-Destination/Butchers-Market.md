@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 שוק הקצבים, סוק אל־לחאמין, הוא הסמטה המערבית בשלישיית שווקים מקורים במרכז העיר העתיקה. השטח שירת בעבר את הרחוב הרחב של [[Cardo|הקארדו המערבי]]. החלוקה לסמטאות מקבילות אפשרה ליצור מספר גדול של פתחים מסחריים בתוך אותו מרחב עירוני.
 
+![המעבר הצפוני המקורה של שוק הקצבים בעיר העתיקה](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Old_Jerusalem%2C_Northern_Entrance_to_Butchers%27_Market.jpg/960px-Old_Jerusalem%2C_Northern_Entrance_to_Butchers%27_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail)
+
+*צילום: Djampa · [מקור](https://commons.wikimedia.org/wiki/File:Old_Jerusalem,_Northern_Entrance_to_Butchers%27_Market.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## מן הרחוב הקדום למערך השווקים
 
 חפירות רשות העתיקות קושרות את השלישייה לתוואי הקדום ומתארכות את מערכת השווקים לימי הצלבנים. שמות השווקים נזכרים גם בתיעוד מסוף התקופה הממלוכית. לקירות, לפתחים ולקמרונות של חנות מסוימת עשויים להיות תאריכים אחרים, אחרי תיקונים ושינויים שנעשו במהלך השימוש.

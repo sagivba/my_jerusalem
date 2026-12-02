@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 במרכז דוידסון, בפינה הדרום־מערבית של [[Temple-Mount|הר הבית]], כדאי להסתכל גם למעלה וגם למטה. מעל הרחוב הקדום ניצב הכותל שתמך ברחבה, ובו שריד של קשת המעידה על דרך גישה מוגבהת. לצד הרחוב היו מתקנים ותאים, ומתחת לחלקים ממנו עברו תעלות. האתר מציג את שרידי המערכת הזאת במסגרת מוזיאלית מודרנית.
 
+![הכותל הדרומי והשביל בגן הארכאולוגי של מרכז דוידסון](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Davidson_Center_-_Jerusalem_Archaeological_Park_-_The_Southern_Wall_IMG_6073.JPG/960px-Davidson_Center_-_Jerusalem_Archaeological_Park_-_The_Southern_Wall_IMG_6073.JPG)
+
+*צילום: Deror_avi · [מקור](https://commons.wikimedia.org/wiki/File:Davidson_Center_-_Jerusalem_Archaeological_Park_-_The_Southern_Wall_IMG_6073.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
 ## רחוב שהיה חלק ממערכת תנועה
 
 חפירות נרחבות שניהל בנימין מזר אחרי 1967, ובהמשך חפירות נוספות, חשפו רחובות, מתקני מים וטהרה ומבני ציבור. קשת רובינסון נקראת על שם אדוארד רובינסון, שתיעד אותה במאה ה־19. היא חלק ממערכת גישה מוגבהת סמוך לפינת ההר. משקלה עבר דרך אבני הקשת אל התמיכות. חלק מן העומס פעל גם הצידה, ולכן המערכת דרשה סמך מתאים.

@@ -14,6 +14,10 @@ nature_review: pending
 
 גשר להולכי רגל באורך 202 מטרים חוצה את [[Hinnom-Valley|גיא בן הינום]] בין מדרונות הגיא לאזור הר ציון. הגשר נחנך ב־2023. הוא מוסיף למרחב ההיסטורי זווית מבט מודרנית, מאמצע העמק ומעל לקרקעיתו.
 
+![משטח ההליכה וכבלי הגשר התלוי מעל גיא בן הינום](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/124903_ben_hinnom_valley_bridge_PikiWiki_Israel.jpg/960px-124903_ben_hinnom_valley_bridge_PikiWiki_Israel.jpg)
+
+*צילום: Dr. Avishai Teicher (PikiWiki Israel) · [מקור](https://commons.wikimedia.org/wiki/File:124903_ben_hinnom_valley_bridge_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+
 ## מה רואים מעל הגיא
 
 מפת הרחובות מציגה את הר ציון ואת המדרון שמולו כנקודות קרובות. במעבר על הגשר אפשר להבחין בגובה שביניהן לבין קרקעית העמק, ולראות איך המצוקים והמשטחים המתונים יותר מסודרים זה מעל זה. חפשו גם את ההבדל בין המבט אל המבנים בראש המדרון לבין המבט לאורך קו העמק. אלה שני כיווני תצפית שקשה לקבל יחד מנקודה אחת בתחתית הגיא.

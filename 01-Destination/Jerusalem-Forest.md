@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, מצב השבילים]
 
 יער ירושלים משתרע במדרונות שממערב לרכס העיר, סמוך ל[[Mount-Herzl|הר הרצל]], [[Yad-Vashem|יד ושם]] ו[[Ein-Karem|עין כרם]]. מתחת לעצים אפשר למצוא קירות של מדרגות חקלאיות וגושי סלע חשופים. הנטיעות התווספו על נוף של עיבוד, חורש ומרעה ושינו את כמות הצל ואת סוג הקרקע המכסה את המדרון.
 
+![הארז שנטע דוד בן־גוריון ביער ירושלים, לצד שביל היער](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/PikiWiki_Israel_29151_Ben_Gurion_Cedar_in_Jerusalem_Forest.JPG/960px-PikiWiki_Israel_29151_Ben_Gurion_Cedar_in_Jerusalem_Forest.JPG)
+
+*צילום: Hedva Sanderovitz · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_29151_Ben_Gurion_Cedar_in_Jerusalem_Forest.JPG) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+
 ## בין יער נטוע לטרסות
 
 קק״ל מתארת עצי [[Olive|זית]] על מדרגות חקלאיות, שרידי חורבה ופריחה עונתית. קיר תמך יכול לעצור חלק מן האדמה שנעה במדרון. תחת עצים נטועים מצטברים עלים ומחטים, ובשטח חשוף השמש מגיעה ישירות לקרקע. שני המצבים מציעים תנאים שונים לנביטה ולחרקים. כך אפשר להבין מדוע יער מגוון כולל גם חלקים שאינם מכוסים בעצים.

@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 סוק אל־עטארין הוא האמצעי מבין שלושה שווקים מקבילים. שמו קשור למוכרי בשמים, שמנים וחומרים ריחניים, ומקיף בהקשר המסחרי גם תבלינים ועשבים. השם מספר על מסחר מקומי שניזון מרשתות אספקה רחבות ושירת צרכים ביתיים, רפואיים ודתיים.
 
+![פרט בנוי בשוק הבשמים בעיר העתיקה בירושלים](https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Jerusalem-Old-City-Inscriptions-KCSB-14944.jpg/960px-Jerusalem-Old-City-Inscriptions-KCSB-14944.jpg)
+
+*צילום: Bukvoed · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem-Old-City-Inscriptions-KCSB-14944.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
 ## מסחר ישן מתחת לאותה קורת גג
 
 שמו של שוק הבשמים נזכר בתיאורים מסוף התקופה הממלוכית לצד [[Butchers-Market|שוק הקצבים]] ו[[Goldsmiths-Market|שוק הצורפים]]. ההיסטוריון הירושלמי מוג׳יר א־דין אל־עלימי הוא אחד המקורות לשמות האלה. שם שנשמר במשך דורות מספק עדות להתמחות שהייתה מקובלת בתקופה מסוימת. הסחורה שמוצגת כיום בחזיתות החנויות יכולה להיות שונה מאוד.

@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, מצב השבילים]
 
 ב[[Hebrew-University-Mount-Scopus|קמפוס הר הצופים]] נמצא גן שמציג צמחי ארץ ישראל לפי בתי הגידול שבהם הם גדלים. ההר עצמו מצוי במעבר אל ספר המדבר. הגן מאפשר לפגוש גם צמחים שנאספו מבתי גידול אחרים ולקשור בין צורה של עלה לתנאי הקרקע, החשיפה והמים.
 
+![חלקות צמחים וחממה בגן הבוטני בהר הצופים, מול בתי העיר](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Botanic_garden_17_panorama.jpg/960px-Botanic_garden_17_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20141109063214)
+
+*צילום: Daniel Ventura · [מקור](https://commons.wikimedia.org/wiki/File:Botanic_garden_17_panorama.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## גן מחקר וצמחייה מקומית
 
 אוטו ורבורג ואלכסנדר איג הקימו את הגן ב־1931. חלקות הגן מייצגות בתי גידול שונים. צמח הנראה בחלקה יכול לגדול בה הודות לטיפול ולתנאים שהוכנו עבורו, ולכן יש להשתמש בתווית כדי להבדיל בין מוצא טבעי למיקום באוסף. בגבעת רם מציג [[Jerusalem-Botanical-Gardens|הגן הבוטני]] מגוון מאזורי העולם. בהר הצופים השאלה המרכזית היא איך משתנה הצומח בתוך המרחב המקומי.

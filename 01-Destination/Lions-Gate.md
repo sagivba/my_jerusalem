@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 שער האריות ניצב בחומה המזרחית, מעל המדרון היורד לקדרון ומול [[Mount-of-Olives|הר הזיתים]]. הדרך מן השער מחברת את הנוף שמחוץ לעיר לרחובות [[Muslim-Quarter|הרובע המוסלמי]]. שמותיו השונים של אותו פתח מצביעים על הדרך שבה תושבים וצליינים קראו את הסביבה.
 
+![קשת שער האריות במבט מתוך רחוב העיר העתיקה](https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Jerusalem,_Lion_Gate,_%28Saint_Stefan%29,_Entrance%3B_ID_is_11-3000-100.jpg/960px-Jerusalem,_Lion_Gate,_%28Saint_Stefan%29,_Entrance%3B_ID_is_11-3000-100.jpg)
+
+*צילום: Britchi Mirela · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem,_Lion_Gate,_%28Saint_Stefan%29,_Entrance%3B_ID_is_11-3000-100.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## שער עות׳מאני ותבליטים קדומים אולי יותר
 
 המבנה הנראה היום שייך למפעל החומות של סולימאן הראשון במאה ה־16. שמו הערבי, באב אל־אסבאט, מקובל במרחב המקומי. במסורות נוצריות נקשר המקום לסטפנוס הקדוש ולמסורות על מרים. השם העברי מפנה את המבט אל ארבעת בעלי החיים המגולפים בחזית.

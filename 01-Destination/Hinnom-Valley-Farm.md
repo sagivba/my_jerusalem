@@ -14,6 +14,10 @@ nature_review: reviewed
 
 רשות הטבע והגנים מתארת בחווה גידולים עונתיים, עצי פרי, חיטה וצמחי תבלין, וכן פעילויות המשתנות לפי עונות השנה, ובהן מסיק ודריכת ענבים. אלה פעילויות שנעשות במקום כיום כדי להדגים מלאכות ותהליכים; אין להסיק מכך שכל מתקן או גידול הוא שריד עתיק מקורי.
 
+![טרסות ומבנים בחווה החקלאית בגיא בן הינום](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/128311_jerusalem_-_the_farm_in_the_valley_of_hinnom_PikiWiki_Israel.jpg/960px-128311_jerusalem_-_the_farm_in_the_valley_of_hinnom_PikiWiki_Israel.jpg)
+
+*צילום: שלמה רודד · [מקור](https://commons.wikimedia.org/wiki/File:128311_jerusalem_-_the_farm_in_the_valley_of_hinnom_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+
 ## שימו לב:
 
 חפשו את חלקות הגידול ואת הקשר בין המפלס של החווה לבין המדרונות שסביבה. מה שרואים ומה שאפשר לעשות במקום תלוי בעונה ובפעילות המתקיימת באותו יום. [[Hinnom-Suspension-Bridge|הגשר התלוי]] נמצא בסביבת החווה.

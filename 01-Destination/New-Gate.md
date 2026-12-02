@@ -13,6 +13,10 @@ recheck_before_visit: [גישה, נגישות]
 
 בשנת 1889, בהסכמת הסולטאן העות׳מני עבדול חמיד השני, נפתח מעבר חדש בחומת העיר העתיקה. סביב החומה כבר התקבצו מוסדות נוצריים, ובהם [[Notre-Dame-Jerusalem|אכסניית נוטרדאם]] ובית החולים הצרפתי סן־לואי. הפתח החדש נתן ליושביהם דרך ישירה אל [[Christian-Quarter|הרובע הנוצרי]] ואל האתרים שבתוכו, ובראשם [[Church-of-Holy-Sepulchre|כנסיית הקבר]].
 
+![פתח הקשת של השער החדש בחומת העיר העתיקה](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Jerusalem_Walls_New_Gate.jpg/960px-Jerusalem_Walls_New_Gate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Gellerj · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem_Walls_New_Gate.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
 ## פתח שנסגר ונפתח מחדש
 
 הקשר בין שני צדי החומה השתנה שוב באמצע המאה העשרים. כשהעיר הייתה מחולקת, בשנים 1948–1967, השער היה סגור והגבול עם ירדן עבר בסמוך. הוא נפתח מחדש אחרי מלחמת ששת הימים. כיום אפשר להבין את תפקידו המקורי פשוט מן הרחובות שהוא מחבר. [[Jaffa-Street|רחוב יפו]] והאכסניה בחוץ, ורחוב השער החדש ומוסדות הרובע בפנים.

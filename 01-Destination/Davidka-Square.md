@@ -11,6 +11,10 @@ recheck_before_visit: []
 
 את השם כיכר הדוידקה חייבת הכיכר למרגמה המוצבת באנדרטה שבמקום. שמה הרשמי הוא כיכר החירות, והיא נמצאת במפגש הרחובות [[Jaffa-Street|יפו]], הנביאים וכי״ח. בתוך צומת עירוני שעוברים בו מדי יום נשמר כך זיכרון ממלחמת העצמאות.
 
+![אנדרטת הדוידקה בכיכר, עם המרגמה וכתובת על קיר אבן](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Davidka_memorial_in_Jerusalem.jpg/960px-Davidka_memorial_in_Jerusalem.jpg)
+
+*צילום: Team Venture · [מקור](https://commons.wikimedia.org/wiki/File:Davidka_memorial_in_Jerusalem.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## המרגמה והאנדרטה
 
 הדוידקה פותחה בראשית המלחמה בידי דוד ליבוביץ ונקראה על שמו. לפי אתר יזכור של משרד הביטחון, היא הופעלה בירושלים ובמקומות נוספים, והרעש העז שהקימה היה בעל השפעה פסיכולוגית. לא צריך להניח מכך שלא גרמה נזק כלל: זהו תיאור של השפעה נוספת לפעולתה כנשק.

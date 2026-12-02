@@ -13,6 +13,10 @@ recheck_before_visit: [גישה לרחבה, נגישות, כניסה לטחנה]
 
 טחנת האבן העגולה שבין [[Mishkenot-Shaananim|משכנות שאננים]] ל[[Yemin-Moshe|ימין משה]] נבנתה כדי לטחון תבואה. היא קדמה לבתי משכנות שאננים, ומספרת על אחד הצרכים המעשיים של ירושלים כשעוד החלה להתרחב מעבר לחומות.
 
+![מגדל האבן וכנפי טחנת הרוח של מונטיפיורי אחרי השיקום](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Jerusalem_Windmill_Montefiore_after_Renovation_%281%29_%287796954178%29.jpg/960px-Jerusalem_Windmill_Montefiore_after_Renovation_%281%29_%287796954178%29.jpg)
+
+*צילום: zeevveez from Jerusalem, Israel · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem_Windmill_Montefiore_after_Renovation_%281%29_%287796954178%29.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+
 ## למה הוקמה כאן טחנת רוח
 
 משה מונטיפיורי יזם את הקמת הטחנה כחלק מפעילותו בירושלים. לפי ארכיון הטחנות הבריטי, הוא קיווה להוזיל באמצעותה את הקמח לתושבי העיר. הבנייה החלה ב־1857. את מגדל הטחנה בנו מאבן מקומית, ואת המנגנון ייצרו בקנטרברי שבאנגליה והביאו לירושלים דרך נמל יפו.

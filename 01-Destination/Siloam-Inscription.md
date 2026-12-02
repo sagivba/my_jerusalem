@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 על קיר סמוך למוצא [[Siloam-Tunnel|נקבת השילוח]] נחרתו שש שורות בכתב עברי קדום. הכתובת מספרת על הרגע שבו פרצו חוצבים משני כיוונים את מחיצת הסלע שנותרה ביניהם. בניגוד לכתובות הקדשה רבות, מרכז הסיפור הוא פעולת המלאכה וזרימת המים בסופה.
 
+![כתובת השילוח המקורית ולוח ההסבר בוויטרינה באיסטנבול](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Siloam_inscription.jpg/960px-Siloam_inscription.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: oncenawhile · [מקור](https://commons.wikimedia.org/wiki/File:Siloam_inscription.jpg) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).*
+
 ## קול מן הצד השני
 
 הטקסט, שחלקו פגום, מתאר את שמיעת החוצבים ואת המכות משני הכיוונים. הוא מציין שהמים זרמו מן המעיין לבריכה לאורך 1,200 אמות. לא נמסרו בו תאריך ושם מלך. הקישור לחזקיהו נשען על שילוב של תיארוך הכתב, מחקר הנקבה והמקורות ההיסטוריים. קולות החציבה מחלקה האחרון של העבודה מסייעים להבין איך נפגשו הצוותים. שיטת ההכוונה במאות המטרים שלפני המפגש עוד נתונה למחקר.

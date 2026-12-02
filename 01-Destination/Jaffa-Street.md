@@ -13,6 +13,10 @@ recheck_before_visit: [עבודות, נגישות ומעברים לאורך המ
 
 רחוב יפו הוא אחד הצירים המרכזיים המחברים את מרכז ירושלים לעיר העתיקה. כאן נתמקד בחלקו המרכזי, סביב כיכר ציון וכיכר ספרא, ונראה כיצד הרחוב מחבר בין מוקדים שונים בחיי העיר.
 
+![רכבת קלה בין בנייני האבן ברחוב יפו בירושלים](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/JLR_11%2C_Jaffa_Street%2C_2019_%2801%29.jpg/960px-JLR_11%2C_Jaffa_Street%2C_2019_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: Bahnfrend · [מקור](https://commons.wikimedia.org/wiki/File:JLR_11%2C_Jaffa_Street%2C_2019_%2801%29.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## הדרך שהפכה לרחוב עירוני
 
 רחוב יפו התפתח מתוך הדרך המובילה מערבה מ[[Jaffa-Gate|שער יפו]]. מחקר על התפתחותו בשנים 1860–1948 מתאר כיצד נבנו לאורכו שכונות, מוסדות ציבור ועסקים, וכיצד השתנו גם היקף הבנייה והסגנונות שלה. הליכה ברחוב מאפשרת לקרוא את התרחבות העיר מחוץ לחומות דרך המבנים שמלווים את הציר.

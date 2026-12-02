@@ -11,6 +11,10 @@ recheck_before_visit: []
 
 שער יפו הוא מקום טוב לעצור בו לפני שנכנסים לעיר העתיקה. ממערב נמצאת [[Mamilla-Avenue|שדרת ממילא]], מצדו האחר מתחילים רחובות [[Old-City|העיר העתיקה]], ומדרום ניצבת [[Tower-of-David|המצודה]]. במקום שנראה היום כמו כניסה אחת נפגשות למעשה שתי כניסות שנוצרו בהפרש של מאות שנים.
 
+![שער יפו ומגדל השער מכיוון הרחבה שמחוץ לעיר העתיקה](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/91281_jaffa_gate_in_jerusalem_PikiWiki_Israel.jpg/960px-91281_jaffa_gate_in_jerusalem_PikiWiki_Israel.jpg)
+
+*צילום: ישראל פרקר · [מקור](https://commons.wikimedia.org/wiki/File:91281_jaffa_gate_in_jerusalem_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+
 ## שני פתחים ושני סיפורים
 
 הפתח המקורי שייך לחומה העות׳מאנית שבנה הסולטן סולימאן במאה ה־16. שמו העברי מזכיר את הדרך שהובילה מכאן ליפו; השם הערבי, באב אל־חליל, קשור לדרך לחברון. השמות משמרים את תפקיד השער כנקודת מוצא לדרכים שונות, לא רק כפתח בחומה.

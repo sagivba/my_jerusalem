@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, מצב השבילים]
 
 הר הצופים נמצא במקום שבו נוף ההר מתחיל לפנות אל מדבר יהודה. ב[[Hebrew-University-Mount-Scopus|קמפוס הר הצופים]], תיאטרון המעלות הוא נקודת התצפית המזרחית שמתארת האוניברסיטה. מנקודות אחרות על ההר רואים את [[Old-City|העיר העתיקה]]. כדאי להבחין בין שני כיווני המבט כדי להבין את מקומה של ירושלים על הרכס.
 
+![העיר העתיקה וכיפת הסלע במבט מקמפוס הר הצופים](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Jerusalem_panorama_view_from_Mt._Scopus.jpg/960px-Jerusalem_panorama_view_from_Mt._Scopus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: AhaRethinking · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem_panorama_view_from_Mt._Scopus.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## מן העיר אל ספר המדבר
 
 כאשר הראות מאפשרת, אפשר להבחין בתוואי היורד מן ההר מזרחה לכיוון בקעת הירדן וים המלח. המעבר מן הרכס למדרון עוזר להסביר את השינוי בתנאי האקלים ובחשיפה. במורדות הר הצופים מתוארת גם בתת ספר, צומח נמוך באזור מעבר למדבר. הצומח הנטוע בקמפוס מספק דוגמה לתנאים שעוצבו וטופלו בידי אדם. [[Mount-Scopus-Botanical-Garden|הגן הבוטני בהר הצופים]] מאפשר להמשיך את ההשוואה בין בתי גידול, תוך קריאה של תוויות ותנאי הגידול.

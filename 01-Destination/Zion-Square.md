@@ -13,6 +13,10 @@ recheck_before_visit: [עבודות, מעברים ונגישות]
 
 כיכר ציון נמצאת במפגש של [[Jaffa-Street|רחוב יפו]] עם [[Ben-Yehuda-Street|מדרחוב בן יהודה]]. שמה משמר את זכר בית הקולנוע שפעל כאן במשך עשרות שנים. המפגש בין הרחובות מסביר גם מדוע הכיכר הייתה למקום של מסחר, בילוי והתכנסות.
 
+![כיכר ציון במרכז ירושלים, ובה ריצוף הכיכר, עצים וספסלי אבן](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/PikiWiki_Israel_65198_zion_square_jerusalem_coronavirus.jpg/960px-PikiWiki_Israel_65198_zion_square_jerusalem_coronavirus.jpg)
+
+*צילום: אושרה דיין · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_65198_zion_square_jerusalem_coronavirus.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+
 ## מהראינוע לכיכר
 
 ב־1912 נפתח במקום ראינוע בצריף ששימש להקרנת סרטים אילמים. הצריף קרס בשלג של 1920, ובאותה שנה תועד בתצלום ארכיוני האולם החדש לקראת השלמתו. המקום המשיך לפעול בשמות שונים, ובהם קולנוע ציון, עד 1972. המבנה נהרס ושם הקולנוע נשאר בשם הכיכר.

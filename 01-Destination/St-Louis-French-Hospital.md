@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, כניסה למבנים]
 
 ליד [[New-Gate|השער החדש]] ניצב בית החולים סנט לואי, אחד המוסדות הצרפתיים־קתוליים שקמו סביב חומות ירושלים. לצד בתי תפילה ואתרי אירוח היה צורך גם בטיפול ממושך בחולים. החזית מספרת על נוכחות בין־לאומית, ותולדות המוסד מוסיפות לה סיפור של רפואה וסיעוד.
 
+![חזית בית החולים הצרפתי סנט לואי מכיוון כיכר צה״ל](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/French_Hospital_Saint-Louis.jpg/960px-French_Hospital_Saint-Louis.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20181108220527)
+
+*צילום: Simon Cobb · [מקור](https://commons.wikimedia.org/wiki/File:French_Hospital_Saint-Louis.jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
+
 ## מעבר אל מחוץ לחומות
 
 סנט לואי נוסד ב־1851 ופעל תחילה במתחם הפטריארכיה הלטינית. לפי ציר הזמן של המקום, הרוזן דה פיילא רכש קרקע ב־1878 והנחת אבן הפינה הייתה בשנה שלאחר מכן. המעבר והשלמת הבניין נמשכו מראשית שנות השמונים עד אמצע שנות התשעים. התאריכים שמציגים המקורות שונים בחלקם, משום שהם מציינים שלבי בנייה, חנוכה ושימוש נפרדים.

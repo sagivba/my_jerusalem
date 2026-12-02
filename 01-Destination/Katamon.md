@@ -12,6 +12,10 @@ recheck_before_visit: [גישה, נגישות, כניסה למבנים]
 
 בין בית האבן ברחוב חזקיהו המלך למנזר סן סימון אפשר לקרוא שלוש שכבות של קטמון הוותיקה. המנזר משמר מסורת נוצרית. הווילות מספרות על התרחבותה של ירושלים דרומה ועל חיי המשפחות הערביות שחיו כאן. השיכונים ושינויי השימוש בבתים מעידים על מה שקרה לשכונה אחרי מלחמת 1948.
 
+![הכיפה ומגדל הפעמונים של מנזר סן סימון מאחורי חומת אבן ועצים](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/PikiWiki_Israel_12865_st._simon_monastery_in_katamon.jpg/960px-PikiWiki_Israel_12865_st._simon_monastery_in_katamon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*צילום: ד״ר אבישי טייכר (PikiWiki Israel) · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_12865_st._simon_monastery_in_katamon.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+
 ## משפחות ומגרשים בשולי העיר
 
 הבנייה בשכונה החלה בשלהי התקופה העות׳מאנית והתרחבה בתקופת המנדט. מדריך השכונה של נעם תמיר מתאר כיצד מנזר סן סימון ואדמות הכנסייה השתלבו בהתפתחות האזור. לצד המשפחות הערביות־נוצריות שחיו בשכונה היו בה גם מוסדות דת ונציגויות זרות. הזיקה לכנסייה וסמיכותם של [[Talbiya|טלביה]] ו[[Greek-Colony|המושבה היוונית]] השפיעו על המרחב, ולכל שכונה היו דפוסי תכנון ואוכלוסייה משלה.
