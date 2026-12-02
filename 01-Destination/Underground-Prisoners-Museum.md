@@ -15,7 +15,7 @@ recheck_before_visit: [גישה, נגישות, שעות, כרטיסים]
 
 ![כניסת מוזיאון אסירי המחתרות במגרש הרוסים בירושלים](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/PikiWiki_Israel_71105_the_central_prison_in_jerusalem.jpg/960px-PikiWiki_Israel_71105_the_central_prison_in_jerusalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*צילום: yigal zalmanson Pikiwiki Israel · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_71105_the_central_prison_in_jerusalem.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+*צילום: israel zeller · ייחוס: yigal zalmanson Pikiwiki Israel · [בית הסוהר המרכזי בירושלים](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_71105_the_central_prison_in_jerusalem.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
 
 ## לקרוא את הכלא דרך החדרים
 

@@ -13,7 +13,7 @@ tags: [nature, mammals, jerusalem]
 
 ![צילום של צבי ישראלי](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Gazella_gazella_gazella.jpg/960px-Gazella_gazella_gazella.jpg)
 
-*צילום: מינוזיג · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gazella_gazella_gazella.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+*צילום: מינוזיג - MinoZig · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gazella_gazella_gazella.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 ב[[Gazelle-Valley|עמק הצבאים]] אפשר להכיר לא רק את הצבי הישראלי, אלא גם את הסיפור של המקום שבו הוא חי. עם הצטופפות הבנייה סביב העמק, נותר כאן שטח פתוח שהפך לפרויקט שימור. לפי אתר הפארק, הייתה תקופה שבה נותרו באוכלוסייה המקומית צבאים מעטים מאוד, ובהמשך נערכו פעולות שיקום ונקלטו צבאים נוספים. המפגש עם הצבאים הוא גם הזדמנות להבין מה נדרש כדי לשמור על בית גידול בתוך עיר.
 

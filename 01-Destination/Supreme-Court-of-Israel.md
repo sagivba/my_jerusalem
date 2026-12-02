@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 ![מבנה האבן של בית המשפט העליון בירושלים במבט מבחוץ](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Israel_Supreme_Court.jpg/960px-Israel_Supreme_Court.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*צילום: israeltourism · [מקור](https://commons.wikimedia.org/wiki/File:Israel_Supreme_Court.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+*צילום: israeltourism · [Supreme Court of Israel](https://commons.wikimedia.org/wiki/File:Israel_Supreme_Court.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
 ## ממגרש הרוסים למשכן קבוע
 

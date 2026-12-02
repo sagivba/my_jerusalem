@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, מצב השבילים]
 
 ![מנזר המצלבה וסביבתו בעמק המצלבה בירושלים](https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/128354_monastery_of_the_cross_-_jerusalem_PikiWiki_Israel.jpg/960px-128354_monastery_of_the_cross_-_jerusalem_PikiWiki_Israel.jpg)
 
-*צילום: שאולה הייטנר · [מקור](https://commons.wikimedia.org/wiki/File:128354_monastery_of_the_cross_-_jerusalem_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+*צילום: שאולה הייטנר · ייחוס: Shaula Haitner Pikiwiki Israel · [מנזר המצלבה - ירושלים](https://commons.wikimedia.org/wiki/File:128354_monastery_of_the_cross_-_jerusalem_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
 
 ## מים וקרקע שמעצבים בית גידול
 

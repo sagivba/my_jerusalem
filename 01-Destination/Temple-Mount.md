@@ -15,7 +15,7 @@ recheck_before_visit: [גישה, מגבלות ביקור, הסדרים עדכנ�
 
 ![מבט אווירי מדרום על הר הבית, מסגד אל־אקצא וכיפת הסלע](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Jerusalem-2013%282%29-Aerial-Temple_Mount-%28south_exposure%29.jpg/960px-Jerusalem-2013%282%29-Aerial-Temple_Mount-%28south_exposure%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*צילום: Godot13 · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem-2013%282%29-Aerial-Temple_Mount-%28south_exposure%29.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+*צילום: Andrew Shiva · ייחוס: Andrew Shiva / Wikipedia · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem-2013%282%29-Aerial-Temple_Mount-%28south_exposure%29.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 ## ההר והרחבה
 

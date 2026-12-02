@@ -13,7 +13,7 @@ tags: [nature, birds, jerusalem]
 
 ![צילום של שלדג לבן־חזה](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Halcyon_smyrnensis,_Israel.jpg/960px-Halcyon_smyrnensis,_Israel.jpg)
 
-*צילום: מינוזיג · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Halcyon_smyrnensis,_Israel.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+*צילום: מינוזיג - MinoZig · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Halcyon_smyrnensis,_Israel.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 אפשר היה לחשוב שציפור ששמה שלדג אוכלת בעיקר דגים. אבל השלדג לבן־החזה אינו מוגבל למזון מן המים. סביב מאגר מים עירוני הוא יכול למצוא סוגי טרף שונים, גם בשטח שמחוץ למים.
 

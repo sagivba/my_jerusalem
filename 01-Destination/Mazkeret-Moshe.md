@@ -13,7 +13,7 @@ recheck_before_visit: []
 
 ![לוח אבן מלבני מעל קשת הכניסה למזכרת משה](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/PikiWiki_Israel_13162_Mazkeret_Moshe_Jerusalem.jpg/960px-PikiWiki_Israel_13162_Mazkeret_Moshe_Jerusalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*צילום: Dr. Avishai Teicher (PikiWiki Israel) · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13162_Mazkeret_Moshe_Jerusalem.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+*צילום: ד״ר אבישי טייכר · [שער הכניסה למזכרת משה](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13162_Mazkeret_Moshe_Jerusalem.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
 
 ## מהלוואה לשכונת מגורים
 

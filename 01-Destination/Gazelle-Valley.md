@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, מצב השבילים]
 
 ![שלושה צבאים על קרקע פתוחה בעמק הצבאים בירושלים](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Gazelle-Valley-093.jpg/960px-Gazelle-Valley-093.jpg)
 
-*צילום: MathKnight (Zachi Evenor) · [מקור](https://commons.wikimedia.org/wiki/File:Gazelle-Valley-093.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+*צילום: MathKnight · [מקור](https://commons.wikimedia.org/wiki/File:Gazelle-Valley-093.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 ## ממאבק על שטח פתוח לפארק
 

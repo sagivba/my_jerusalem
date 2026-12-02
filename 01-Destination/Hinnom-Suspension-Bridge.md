@@ -16,7 +16,7 @@ nature_review: pending
 
 ![משטח ההליכה וכבלי הגשר התלוי מעל גיא בן הינום](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/124903_ben_hinnom_valley_bridge_PikiWiki_Israel.jpg/960px-124903_ben_hinnom_valley_bridge_PikiWiki_Israel.jpg)
 
-*צילום: Dr. Avishai Teicher (PikiWiki Israel) · [מקור](https://commons.wikimedia.org/wiki/File:124903_ben_hinnom_valley_bridge_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+*צילום: ד״ר אבישי טייכר · ייחוס: Dr. avishai teicher Pikiwiki Israel · [גשר גיא בן הינום](https://commons.wikimedia.org/wiki/File:124903_ben_hinnom_valley_bridge_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
 
 ## מה רואים מעל הגיא
 

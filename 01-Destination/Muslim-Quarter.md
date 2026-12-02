@@ -15,7 +15,7 @@ recheck_before_visit: [גישה, נגישות, שעות האתרים ומגבל�
 
 ![רחוב אבו ג׳ראח וחצר מונא ברובע המוסלמי, בסמטת אבן מדורגת](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Gyllen,_Abo_Garah_street,_Muslim_Quarter,_Old_Jerusalem.jpg/500px-Gyllen,_Abo_Garah_street,_Muslim_Quarter,_Old_Jerusalem.jpg)
 
-*צילום: gyllen · [מקור](https://commons.wikimedia.org/wiki/File:Gyllen,_Abo_Garah_street,_Muslim_Quarter,_Old_Jerusalem.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+*צילום: [gyllen](https://www.mapillary.com/app/user/gyllen) · [Abo Garah street and Muna Court, Old Jerusalem](https://commons.wikimedia.org/wiki/File:Gyllen,_Abo_Garah_street,_Muslim_Quarter,_Old_Jerusalem.jpg) · [מקור ב־Mapillary](https://www.mapillary.com/app/?pKey=416394637029855) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 ## צירים עתיקים ושכונה פעילה
 

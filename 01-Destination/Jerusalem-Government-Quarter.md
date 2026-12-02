@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 ![קריית הממשלה בגבעת רם במבט אווירי, בין כבישים ושטחים ירוקים](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/WikiAir_IL-13-06_021_-_Kiryat_HaMemshala.JPG/960px-WikiAir_IL-13-06_021_-_Kiryat_HaMemshala.JPG)
 
-*צילום: Neukoln · [מקור](https://commons.wikimedia.org/wiki/File:WikiAir_IL-13-06_021_-_Kiryat_HaMemshala.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).*
+*צילום: Neukoln · ייחוס: נויקלן, ויקיפדיה · [מקור](https://commons.wikimedia.org/wiki/File:WikiAir_IL-13-06_021_-_Kiryat_HaMemshala.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).*
 
 ## תכנון של בירה על גבעה
 

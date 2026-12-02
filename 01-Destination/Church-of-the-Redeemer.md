@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 ![חזית כנסיית הגואל ומגדל הפעמונים שלה מהרובע הנוצרי](https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Lutheran_Church_of_the_Redeemer_%2810805909075%29.jpg/960px-Lutheran_Church_of_the_Redeemer_%2810805909075%29.jpg)
 
-*צילום: Jorge Láscar · [מקור](https://commons.wikimedia.org/wiki/File:Lutheran_Church_of_the_Redeemer_%2810805909075%29.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+*צילום: Jorge Láscar · [Lutheran Church of the Redeemer](https://commons.wikimedia.org/wiki/File:Lutheran_Church_of_the_Redeemer_%2810805909075%29.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
 ## יום הרפורמציה בירושלים
 

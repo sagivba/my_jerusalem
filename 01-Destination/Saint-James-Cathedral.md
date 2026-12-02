@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 ![פתח קתדרלת יעקב ברובע הארמני](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Entrance_to_the_Cathedral_of_Saint_James_in_the_Armenian_Quarter_of_Jerusalem.jpg/960px-Entrance_to_the_Cathedral_of_Saint_James_in_the_Armenian_Quarter_of_Jerusalem.jpg)
 
-*צילום: John S Y Lee · [מקור](https://commons.wikimedia.org/wiki/File:Entrance_to_the_Cathedral_of_Saint_James_in_the_Armenian_Quarter_of_Jerusalem.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+*צילום: John S Y Lee · [armenian_convent_interior](https://commons.wikimedia.org/wiki/File:Entrance_to_the_Cathedral_of_Saint_James_in_the_Armenian_Quarter_of_Jerusalem.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
 ## שני אנשים ששמם יעקב
 

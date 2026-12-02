@@ -16,7 +16,7 @@ nature_review: reviewed
 
 ![גיא בן הינום במבט מצפון, עם המדרונות הבנויים המקיפים אותו](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Hinnom_valley_panorama_a_%286403859823%29.jpg/960px-Hinnom_valley_panorama_a_%286403859823%29.jpg)
 
-*צילום: Ian Scott · [מקור](https://commons.wikimedia.org/wiki/File:Hinnom_valley_panorama_a_%286403859823%29.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0).*
+*צילום: Ian Scott · [Hinnom valley panorama a](https://commons.wikimedia.org/wiki/File:Hinnom_valley_panorama_a_%286403859823%29.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0).*
 
 ## קול מן המקורות
 

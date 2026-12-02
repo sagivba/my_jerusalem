@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 ![תצלום אווירי של הר הזיתים, עם שורות הקברים על המדרון באור נמוך](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/ISR-2013-Aerial-Jerusalem-Mount_of_Olives_02.jpg/960px-ISR-2013-Aerial-Jerusalem-Mount_of_Olives_02.jpg)
 
-*צילום: Godot13 · [מקור](https://commons.wikimedia.org/wiki/File:ISR-2013-Aerial-Jerusalem-Mount_of_Olives_02.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).*
+*צילום: Andrew Shiva · ייחוס: Andrew Shiva / Wikipedia · [מקור](https://commons.wikimedia.org/wiki/File:ISR-2013-Aerial-Jerusalem-Mount_of_Olives_02.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).*
 
 ## הר אחד ומסורות שונות
 

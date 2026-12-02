@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, כניסה למבנים]
 
 ![חזית בית יהודיוף בשכונת הבוכרים, במבט מעבר לרחוב](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/PikiWiki_Israel_87568_yehudioff_house_in_the_bukharan_neighborhood.jpg/960px-PikiWiki_Israel_87568_yehudioff_house_in_the_bukharan_neighborhood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*צילום: Dr avishai teicher Pikiwiki Israel · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_87568_yehudioff_house_in_the_bukharan_neighborhood.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+*צילום: דר אבישי טייכר · ייחוס: Dr avishai teicher Pikiwiki Israel · [בית יהודיוף בשכונת הבוכרים](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_87568_yehudioff_house_in_the_bukharan_neighborhood.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
 
 ## שכונה שאפשר לקרוא בשני קני מידה
 

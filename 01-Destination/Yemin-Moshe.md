@@ -13,7 +13,7 @@ recheck_before_visit: []
 
 ![שכונת ימין משה בירושלים](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/PikiWiki_Israel_12676_Yemin_Moshe_neighborhood_in_jerusalem.jpg/960px-PikiWiki_Israel_12676_Yemin_Moshe_neighborhood_in_jerusalem.jpg)
 
-*צילום: ד"ר אבישי טייכר · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_12676_Yemin_Moshe_neighborhood_in_jerusalem.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+*צילום: ד״ר אבישי טייכר · [שכונת ימין משה בירושלים](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_12676_Yemin_Moshe_neighborhood_in_jerusalem.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
 
 ## שכונה חדשה ליד משכנות שאננים
 

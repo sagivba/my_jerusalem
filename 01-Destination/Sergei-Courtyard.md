@@ -17,7 +17,7 @@ nature_review: pending
 
 ![חזית חצר סרגיי ומגדל האבן העגול בפינת המבנה](https://upload.wikimedia.org/wikipedia/commons/e/e2/PikiWiki_Israel_13203_Sergei_Courtyard_in_Jerusalem.jpg)
 
-צילום משנת 2011. צילום: ד״ר אבישי טייכר · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13203_Sergei_Courtyard_in_Jerusalem.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)
+צילום משנת 2011. צילום: ד״ר אבישי טייכר · [חצר סרגיי בירושלים](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13203_Sergei_Courtyard_in_Jerusalem.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)
 
 ## איך קוראים את הבניין
 

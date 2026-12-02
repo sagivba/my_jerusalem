@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 ![גזעים מפותלים של עצי הזית בגן גת שמנים](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Olive_trees_in_the_traditional_garden_of_Gethsemane_%286409564287%29.jpg/960px-Olive_trees_in_the_traditional_garden_of_Gethsemane_%286409564287%29.jpg)
 
-*צילום: Ian Scott · [מקור](https://commons.wikimedia.org/wiki/File:Olive_trees_in_the_traditional_garden_of_Gethsemane_%286409564287%29.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0).*
+*צילום: Ian Scott · [Olive trees in the traditional garden of Gethsemane](https://commons.wikimedia.org/wiki/File:Olive_trees_in_the_traditional_garden_of_Gethsemane_%286409564287%29.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0).*
 
 ## תפילה, גן ומעצר
 

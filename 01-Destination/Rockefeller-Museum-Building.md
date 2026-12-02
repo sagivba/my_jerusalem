@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, כניסה למבנים]
 
 ![חזית מוזיאון רוקפלר בירושלים עם הפתח המקושת והמגדל המרכזי](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Rockefeller_Museum_Jan2010.jpg/960px-Rockefeller_Museum_Jan2010.jpg)
 
-*צילום: RubenCoralyn · [מקור](https://commons.wikimedia.org/wiki/File:Rockefeller_Museum_Jan2010.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).*
+*צילום: RubenCoralyn · [47](https://commons.wikimedia.org/wiki/File:Rockefeller_Museum_Jan2010.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).*
 
 ## מתרומה למוסד ארכאולוגי
 

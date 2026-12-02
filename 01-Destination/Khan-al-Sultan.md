@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 ![מבני אבן בחצר חאן א־סולטאן והמעבר הקמור אליה](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/112159_khan_al_sultan_in_the_old_city_-_jerusalem_PikiWiki_Israel.jpg/960px-112159_khan_al_sultan_in_the_old_city_-_jerusalem_PikiWiki_Israel.jpg)
 
-*צילום: Roded Shlomo Pikiwiki Israel · [מקור](https://commons.wikimedia.org/wiki/File:112159_khan_al_sultan_in_the_old_city_-_jerusalem_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+*צילום: שלמה רודד · ייחוס: Roded Shlomo Pikiwiki Israel · [חאן אל סולטן בעיר העתיקה-ירושלים](https://commons.wikimedia.org/wiki/File:112159_khan_al_sultan_in_the_old_city_-_jerusalem_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
 
 ## שיפוץ על שם סולטאן
 

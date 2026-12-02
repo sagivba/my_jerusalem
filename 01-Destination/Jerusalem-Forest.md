@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, מצב השבילים]
 
 ![הארז שנטע דוד בן־גוריון ביער ירושלים, לצד שביל היער](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/PikiWiki_Israel_29151_Ben_Gurion_Cedar_in_Jerusalem_Forest.JPG/960px-PikiWiki_Israel_29151_Ben_Gurion_Cedar_in_Jerusalem_Forest.JPG)
 
-*צילום: Hedva Sanderovitz · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_29151_Ben_Gurion_Cedar_in_Jerusalem_Forest.JPG) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+*צילום: Hedva Sanderovitz · ייחוס: Hedva Sanderovitz Pikiwiki Israel · [ארז בן גוריון ביער ירושלים](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_29151_Ben_Gurion_Cedar_in_Jerusalem_Forest.JPG) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
 
 ## בין יער נטוע לטרסות
 

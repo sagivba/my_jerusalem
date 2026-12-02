@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 ![מבט מתוך פתח מערת צדקיהו, עם מדרגות ותקרת סלע חצובה](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Jerusalem_Zed%27s_cave_entrance_%286035867493%29.jpg/960px-Jerusalem_Zed%27s_cave_entrance_%286035867493%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20140901204648)
 
-*צילום: brionv · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem_Zed%27s_cave_entrance_%286035867493%29.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
+*צילום: brionv · [Zed's cave entrance](https://commons.wikimedia.org/wiki/File:Jerusalem_Zed%27s_cave_entrance_%286035867493%29.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
 ## סיפור בריחה וממצאים מחפירה
 

@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, מפלסי ביקור]
 
 ![טור עמודי אבן וריצוף בקטע המקורה של הקארדו בירושלים](https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/113855_the_cardo_-_the_central_street_jerusalem_PikiWiki_Israel.jpg/960px-113855_the_cardo_-_the_central_street_jerusalem_PikiWiki_Israel.jpg)
 
-*צילום: Shlomo Roded (PikiWiki Israel) · [מקור](https://commons.wikimedia.org/wiki/File:113855_the_cardo_-_the_central_street_jerusalem_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+*צילום: שלמה רודד · ייחוס: Roded Shlomo Pikiwiki Israel · [הקארדו-הרחוב המרכזי ירושלים](https://commons.wikimedia.org/wiki/File:113855_the_cardo_-_the_central_street_jerusalem_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
 
 ## שני צירים מצפון לדרום
 

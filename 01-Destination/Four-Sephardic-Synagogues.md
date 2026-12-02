@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, שעות, תפילה ונגישות]
 
 ![תבליטי עץ בדלת במתחם ארבעת בתי הכנסת הספרדיים](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Door_of_Four_Sephardi_Synagogues_%282667016779%29.jpg/960px-Door_of_Four_Sephardi_Synagogues_%282667016779%29.jpg)
 
-*צילום: Chadica · [מקור](https://commons.wikimedia.org/wiki/File:Door_of_Four_Sephardi_Synagogues_%282667016779%29.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+*צילום: Chadica · [Door of Four Sephardi Synagogues](https://commons.wikimedia.org/wiki/File:Door_of_Four_Sephardi_Synagogues_%282667016779%29.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
 ## ארבעה חללים ומוסדות קהילה
 

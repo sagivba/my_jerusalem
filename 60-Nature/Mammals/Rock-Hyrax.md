@@ -13,7 +13,7 @@ tags: [nature, mammals, jerusalem]
 
 ![צילום של שפן סלע](https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Procavia_capensis_syriaca.jpg/960px-Procavia_capensis_syriaca.jpg)
 
-*צילום: מינוזיג · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Procavia_capensis_syriaca.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+*צילום: מינוזיג - MinoZig · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Procavia_capensis_syriaca.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 שפן סלעים נראה במבט ראשון כמו מכרסם עגלגל או ארנבת בלי אוזניים ארוכות, אבל הוא שייך לקבוצה אחרת של יונקים. בשביל המטייל, הפרט המעניין הוא הקשר לסלע: גם מסלעה מלאכותית יכולה לשנות את פיזור בתי הגידול שלו.
 

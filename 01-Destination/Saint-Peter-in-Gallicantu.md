@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 ![כנסיית פטרוס אין גליקנטו וכיפתה, לצד מדרגות ומעקה](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Jerusalem_-_San_Pietro_in_Gallicantu.jpg/500px-Jerusalem_-_San_Pietro_in_Gallicantu.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20141227152124)
 
-*צילום: Marco Plassio · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem_-_San_Pietro_in_Gallicantu.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+*צילום: Marco Plassio · ייחוס: Marco Plassio, Wikimedia Commons · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem_-_San_Pietro_in_Gallicantu.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
 
 ## הקריאה ששינתה את הסיפור
 
