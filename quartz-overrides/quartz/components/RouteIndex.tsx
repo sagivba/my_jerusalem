@@ -15,17 +15,27 @@ const RouteIndex: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProp
         const stops = routeStopCount(file)
         const preview = routeIsPreview(file)
         const summary = file.frontmatter?.route_summary
-        const paragraphs = typeof summary === "string" ? summary.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean) : []
+        const paragraphs = typeof summary === "string"
+          ? summary.split(/\n\s*\n/).map((paragraph) => paragraph.trim()).filter(Boolean)
+          : []
+        const title = noteTitle(file)
         return (
           <li>
             <a href={resolveRelative(slug, file.slug)} class="internal">
-              {noteTitle(file)}
+              {title}
             </a>
-            {paragraphs.length > 0 && <div class="route-index-summary">{paragraphs.map((paragraph) => <p>{paragraph}</p>)}</div>}
             <span class="atlas-route-row-meta">
               {preview && <strong>גרסה מוקדמת</strong>}
               {stops !== undefined && <span><bdi>{stops}</bdi> תחנות</span>}
             </span>
+            {paragraphs.length > 0 && (
+              <details class="route-index-details">
+                <summary aria-label={`תיאור המסלול — ${title}`}>תיאור המסלול</summary>
+                <div class="route-index-summary">
+                  {paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+                </div>
+              </details>
+            )}
           </li>
         )
       })}
