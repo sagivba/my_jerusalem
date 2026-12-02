@@ -2301,3 +2301,22 @@ images:
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 540]
+
+# Site-branding illustrations supplied by the site owner; generated with ChatGPT.
+# These are illustrations, not documentary photographs. No third-party license is asserted.
+site_branding_illustrations:
+  - purpose: "favicon and app icons"
+    source_file: "assets/branding/app-icon-source.png"
+    generated_files:
+      - "quartz-overrides/quartz/static/icon.png"
+      - "quartz-overrides/quartz/static/app-icon-512-2521d933ce88.png"
+      - "quartz-overrides/quartz/static/app-icon-192-ee2c2e0d5999.png"
+      - "quartz-overrides/quartz/static/app-icon-180-924e9b03fe86.png"
+      - "quartz-overrides/quartz/static/app-icon-32-f56b54f33a61.png"
+      - "quartz-overrides/quartz/static/favicon.ico"
+  - purpose: "Open Graph and social sharing"
+    source_file: "assets/branding/social-preview-source.png"
+    generated_files:
+      - "quartz-overrides/quartz/static/og-image.png"
+      - "quartz-overrides/quartz/static/og-image-1b58466904e1.png"
+    dimensions: [1200, 630]
