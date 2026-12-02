@@ -15,3 +15,14 @@
 - [עיר דוד, נקבת השילוח](https://cityofdavid.org.il/hezekiahs-tunnel-city-david/)
 - [עיר דוד, הסיור הרשמי](https://cityofdavid.org.il/product/biblical-city-of-david/)
 - [רט״ג, סובב החומות ועיר דוד](https://www.parks.org.il/trip/jerusalem-4/)
+
+## בחינת תוספת הליכה של 500–1,000 מ׳
+
+התוספת המתאימה היא קטע הליכה מרגע היציאה הרשמית לכיוון שער האשפות. קטע חוץ לא משלים מדידת מפלס בפיר וורן, גיחון ונקבת השילוח. גם נקודת היציאה תלויה בגרסת הסיור.
+
+**תנאי להמשך**
+
+לקבל שכבת הליכה ודרכי יציאה נפרדות לגרסה הרטובה והיבשה ולחבר אליהן את מדידת הרחוב.
+
+- [עיר דוד, מפת מבקרים](https://cityofdavid.org.il/wp-content/uploads/2023/03/Traveler_COD_Eng_2022_lowrez.pdf)
+- [עיר דוד, סיור בנקבה](https://cityofdavid.org.il/product/biblical-city-of-david/)

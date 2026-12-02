@@ -34,3 +34,14 @@
 - [הוראות המנזר](https://russgefsimania.com/mobile/pages/text/contact/gf.html)
 - [השביל ליד מריה מגדלנה](https://www.openstreetmap.org/way/659705368)
 - [השביל ליד פטר נוסטר](https://www.openstreetmap.org/way/1395433178)
+
+## בחינת תוספת הליכה של 500–1,000 מ׳
+
+הבדיקה התמקדה בחלופת חוץ מפטר נוסטר דרך רחובות הפסגה ובירידה ממעלה הכהנים. שביל המדרגות ליד מריה מגדלנה אינו מזהה את השער שמופיע בהוראות המנזר, ולא נמצא מקור שמראה תצפית בטוחה ומזוהה לכיפות מהמעקף. הארכה בסביבת גת שמנים משאירה את אותו פער.
+
+**תנאי להמשך**
+
+לאשר פתח או זווית תצפית משטח ציבורי לכל אחת משתי התחנות. למדוד את הגישה מבחוץ ולבדוק את תנאי הביקור בנפרד.
+
+- [מנזר מריה מגדלנה, הוראות הגעה](https://russgefsimania.com/mobile/pages/text/contact/gf.html)
+- [Enjoy Jerusalem, פטר נוסטר](https://www.enjoyjerusalem.org/explore/where-to-go/church-pater-noster)

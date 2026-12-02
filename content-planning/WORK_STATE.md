@@ -25,6 +25,8 @@
 
 - תצוגת המסלולים במובייל, מספור רציף, מועד הבנייה בתחתית הדף ותיקון הניווט מ־404 וממשק העברית מוזגו ב־[PR #29](https://github.com/sagivba/my_jerusalem/pull/29), [PR #30](https://github.com/sagivba/my_jerusalem/pull/30), [PR #31](https://github.com/sagivba/my_jerusalem/pull/31) ו־[PR #38](https://github.com/sagivba/my_jerusalem/pull/38). [PR #37](https://github.com/sagivba/my_jerusalem/pull/37) נסגר ללא מיזוג.
 
+- TASK-21, 2.12.2026 — סבב חלופות להולכי רגל. JWR-18 ו־JWR-38 הוכנו לפרסום, ו־14 טיוטות נותרו תלויות באימות נוסף. [החלטות לפי מסלול](audits/TASK-21/DETOUR_FOLLOWUP.md).
+
 - TASK-21, 2.12.2026 — נבדקו 19 הטיוטות. שלושה מסלולים נמדדו והוכנו לפרסום ברמת R3. 16 נשארו בטיוטה. תנאי המשך ונקודת ייחוס לפי מסלול מופיעים ב[דוח הסבב](audits/TASK-21/COMPLETION_REPORT.md).
 
 - TASK-21 — JWR-12 ו־JWR-14 פורסמו ברמת R3. JWR-12 מסתיים ברחבת הכותל דרך הכניסה הדרומית, ו־JWR-14 יוצא משוק הכותנה לרחוב הגיא. JWR-20 נשאר בטיוטה עד אימות נקודות הביקור. [PR #28](https://github.com/sagivba/my_jerusalem/pull/28).
