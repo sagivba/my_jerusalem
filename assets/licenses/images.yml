@@ -5,7 +5,7 @@ images:
     creator: "מינוזיג"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -16,10 +16,10 @@ images:
   - page: "60-Nature/Birds/Common-Swift.md"
     image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Apus_apus_01.jpg/960px-Apus_apus_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     source_url: "https://commons.wikimedia.org/wiki/File:Apus_apus_01.jpg"
-    creator: "Paweł Kuźniar ( Jojo_1 ,  Jojo )"
+    creator: "Paweł Kuźniar (Jojo_1, Jojo)"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -33,7 +33,7 @@ images:
     creator: "Carlos Delgado"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -47,7 +47,7 @@ images:
     creator: "Piotr Wassermann"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -61,7 +61,7 @@ images:
     creator: "Warrieboy"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -72,10 +72,11 @@ images:
   - page: "60-Nature/Birds/Hoopoe.md"
     image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Upupa-epops-Israel-013.jpg/960px-Upupa-epops-Israel-013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     source_url: "https://commons.wikimedia.org/wiki/File:Upupa-epops-Israel-013.jpg"
-    creator: "Zachi Evenor  and  User:MathKnight"
+    creator: "Zachi Evenor and MathKnight"
     license: "CC BY 2.0"
     license_url: "https://creativecommons.org/licenses/by/2.0"
-    verification_date: "2026-12-01"
+    source_title: "Upupa epops דוכיפת"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -89,7 +90,7 @@ images:
     creator: "Chrishunt2.6"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -103,7 +104,7 @@ images:
     creator: "מינוזיג"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -117,7 +118,7 @@ images:
     creator: "מינוזיג"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -131,7 +132,7 @@ images:
     creator: "מינוזיג"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -145,7 +146,7 @@ images:
     creator: "Eitan Ferman"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -155,10 +156,10 @@ images:
   - page: "60-Nature/Birds/White-Throated-Kingfisher.md"
     image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Halcyon_smyrnensis,_Israel.jpg/960px-Halcyon_smyrnensis,_Israel.jpg"
     source_url: "https://commons.wikimedia.org/wiki/File:Halcyon_smyrnensis,_Israel.jpg"
-    creator: "מינוזיג"
+    creator: "מינוזיג - MinoZig"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -171,7 +172,7 @@ images:
     creator: "JulianAlper"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -184,7 +185,7 @@ images:
     creator: "Davidvraju"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -197,7 +198,7 @@ images:
     creator: "DinaKuzia"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -207,10 +208,10 @@ images:
   - page: "60-Nature/Mammals/Mountain-Gazelle.md"
     image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Gazella_gazella_gazella.jpg/960px-Gazella_gazella_gazella.jpg"
     source_url: "https://commons.wikimedia.org/wiki/File:Gazella_gazella_gazella.jpg"
-    creator: "מינוזיג"
+    creator: "מינוזיג - MinoZig"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -223,7 +224,7 @@ images:
     creator: "The open draft"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -233,10 +234,10 @@ images:
   - page: "60-Nature/Mammals/Rock-Hyrax.md"
     image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Procavia_capensis_syriaca.jpg/960px-Procavia_capensis_syriaca.jpg"
     source_url: "https://commons.wikimedia.org/wiki/File:Procavia_capensis_syriaca.jpg"
-    creator: "מינוזיג"
+    creator: "מינוזיג - MinoZig"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -249,7 +250,7 @@ images:
     creator: "Jan Ebr"
     license: "CC BY 4.0"
     license_url: "https://creativecommons.org/licenses/by/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -262,7 +263,7 @@ images:
     creator: "Ariel Fields"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -275,7 +276,7 @@ images:
     creator: "João Valença"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -288,7 +289,7 @@ images:
     creator: "Krzysztof Ziarnek, Kenraiz"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -301,7 +302,7 @@ images:
     creator: "Roberto Ricci"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -314,7 +315,7 @@ images:
     creator: "Krzysztof Ziarnek, Kenraiz"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -327,7 +328,7 @@ images:
     creator: "MathKnight וצחי אבנור"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -340,7 +341,7 @@ images:
     creator: "SABENCIA Guillermo César Ruiz"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -353,7 +354,7 @@ images:
     creator: "Salicyna"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -366,7 +367,7 @@ images:
     creator: "SABENCIA Guillermo César Ruiz"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -379,7 +380,7 @@ images:
     creator: "Prahlad balaji"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -392,7 +393,7 @@ images:
     creator: "Davidbena"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -405,7 +406,7 @@ images:
     creator: "Zeynel Cebeci"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -418,7 +419,7 @@ images:
     creator: "Krzysztof Ziarnek, Kenraiz"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -431,7 +432,7 @@ images:
     creator: "איתן פרמן"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -444,7 +445,7 @@ images:
     creator: "Musa geçit"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -457,7 +458,7 @@ images:
     creator: "Mkrc85"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -470,7 +471,7 @@ images:
     creator: "peterwchen"
     license: "CC BY 4.0"
     license_url: "https://creativecommons.org/licenses/by/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -483,7 +484,7 @@ images:
     creator: "HLron"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -496,7 +497,7 @@ images:
     creator: "Nasser Halaweh"
     license: "CC BY 4.0"
     license_url: "https://creativecommons.org/licenses/by/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -509,7 +510,7 @@ images:
     creator: "Thereptilehun"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -522,7 +523,7 @@ images:
     creator: "Ijon"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -535,7 +536,7 @@ images:
     creator: "Donkey shot"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -548,7 +549,7 @@ images:
     creator: "Guy Haimovitch"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -561,7 +562,7 @@ images:
     creator: "Gideon Pisanty (Gidip) גדעון פיזנטי"
     license: "CC BY 3.0"
     license_url: "https://creativecommons.org/licenses/by/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     source_page_http: 200
     image_http: 200
     image_content_type: "image/jpeg"
@@ -574,7 +575,7 @@ images:
     creator: "הרוזן מירושלים"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [3264, 2448]
@@ -584,7 +585,8 @@ images:
     creator: "אלה פאוסט"
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5"
-    verification_date: "2026-12-01"
+    source_title: "יד אבשלום"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [2048, 1536]
@@ -594,7 +596,7 @@ images:
     creator: "Netanel_h"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [1600, 1200]
@@ -604,7 +606,7 @@ images:
     creator: "Wisey6"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [2048, 1536]
@@ -614,7 +616,7 @@ images:
     creator: "Avi elispur"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Beit-Mahanayim.md"
@@ -623,7 +625,8 @@ images:
     creator: "ד״ר אבישי טייכר"
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5"
-    verification_date: "2026-12-01"
+    source_title: "בית מחניים בירושלים-בית פרוטיגר"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [2048, 1536]
@@ -633,7 +636,7 @@ images:
     creator: "Deror avi"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 718]
@@ -643,7 +646,7 @@ images:
     creator: "Bukvoed"
     license: "CC BY 4.0"
     license_url: "https://creativecommons.org/licenses/by/4.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [5472, 3648]
@@ -653,7 +656,7 @@ images:
     creator: "Team Venture"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 717]
@@ -663,7 +666,7 @@ images:
     creator: "Deror_avi"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Golden-Gate.md"
@@ -672,7 +675,7 @@ images:
     creator: "Nikodem Nijaki"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Goldsmiths-Market.md"
@@ -681,7 +684,7 @@ images:
     creator: "Bukvoed"
     license: "CC BY 4.0"
     license_url: "https://creativecommons.org/licenses/by/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 1280]
@@ -691,7 +694,9 @@ images:
     creator: "ישראל פרקר"
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5/"
-    verification_date: "2026-12-01"
+    attribution: "Heritage Conservation Jerusalem Pikiwiki Israel"
+    source_title: "שער יפו בירושלים"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 828]
@@ -701,17 +706,19 @@ images:
     creator: "Danny Gershoni"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 540]
   - page: "01-Destination/Khan-al-Sultan.md"
     image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/112159_khan_al_sultan_in_the_old_city_-_jerusalem_PikiWiki_Israel.jpg/960px-112159_khan_al_sultan_in_the_old_city_-_jerusalem_PikiWiki_Israel.jpg"
     source_url: "https://commons.wikimedia.org/wiki/File:112159_khan_al_sultan_in_the_old_city_-_jerusalem_PikiWiki_Israel.jpg"
-    creator: "Roded Shlomo Pikiwiki Israel"
+    creator: "שלמה רודד"
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5/"
-    verification_date: "2026-12-01"
+    attribution: "Roded Shlomo Pikiwiki Israel"
+    source_title: "חאן אל סולטן בעיר העתיקה-ירושלים"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 690]
@@ -721,7 +728,8 @@ images:
     creator: "ד״ר אבישי טייכר"
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5"
-    verification_date: "2026-12-01"
+    source_title: "בית הספר למל בירושלים"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [2048, 1536]
@@ -731,16 +739,17 @@ images:
     creator: "Danny Gershoni"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Mazkeret-Moshe.md"
     image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/PikiWiki_Israel_13162_Mazkeret_Moshe_Jerusalem.jpg/960px-PikiWiki_Israel_13162_Mazkeret_Moshe_Jerusalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     source_url: "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_13162_Mazkeret_Moshe_Jerusalem.jpg"
-    creator: "Dr. Avishai Teicher (PikiWiki Israel)"
+    creator: "ד״ר אבישי טייכר"
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5/"
-    verification_date: "2026-12-01"
+    source_title: "שער הכניסה למזכרת משה"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -750,7 +759,7 @@ images:
     creator: "Korenn"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 960]
@@ -760,7 +769,7 @@ images:
     creator: "Sivreg"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -770,7 +779,7 @@ images:
     creator: "Sir Shurf"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -780,7 +789,8 @@ images:
     creator: "John S Y Lee"
     license: "CC BY 2.0"
     license_url: "https://creativecommons.org/licenses/by/2.0/"
-    verification_date: "2026-12-01"
+    source_title: "armenian_convent_interior"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 718]
@@ -790,7 +800,8 @@ images:
     creator: "Marco Plassio"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    attribution: "Marco Plassio, Wikimedia Commons"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Ticho-House.md"
@@ -799,7 +810,7 @@ images:
     creator: "Djampa"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -809,7 +820,7 @@ images:
     creator: "Deror avi"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -819,7 +830,7 @@ images:
     creator: "Hadaxy"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -829,7 +840,7 @@ images:
     creator: "Davidbena"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 640]
@@ -839,7 +850,7 @@ images:
     creator: "Davidbena"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 640]
@@ -849,7 +860,8 @@ images:
     creator: "brionv"
     license: "CC BY-SA 2.0"
     license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
-    verification_date: "2026-12-01"
+    source_title: "Zed's cave entrance"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Al-Aqsa-Mosque.md"
@@ -858,7 +870,7 @@ images:
     creator: "Nikeman916"
     license: "Public domain"
     license_url: "https://commons.wikimedia.org/wiki/File:Al_Aqsa.jpg#Licensing"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -868,7 +880,7 @@ images:
     creator: "Djampa"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -878,7 +890,7 @@ images:
     creator: "Sahar853"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 947]
@@ -888,7 +900,7 @@ images:
     creator: "Hagai Agmon-Snir"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Augusta-Victoria.md"
@@ -897,7 +909,7 @@ images:
     creator: "אסף.צ"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 667]
@@ -907,7 +919,7 @@ images:
     creator: "חגי אגמון-שניר"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 640]
@@ -917,17 +929,19 @@ images:
     creator: "Magister at Hebrew Wikipedia"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 696]
   - page: "01-Destination/Ben-Yehuda-Street.md"
     image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/PikiWiki_Israel_71493_ben_yehuda_pedestrian_street.jpg/960px-PikiWiki_Israel_71493_ben_yehuda_pedestrian_street.jpg"
     source_url: "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_71493_ben_yehuda_pedestrian_street.jpg"
-    creator: "shmulik s. Pikiwiki Israel"
+    creator: "שמוליק ש."
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5/"
-    verification_date: "2026-12-01"
+    attribution: "shmulik s. Pikiwiki Israel"
+    source_title: "מדרחוב בן יהודה"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 540]
@@ -937,7 +951,7 @@ images:
     creator: "Djampa"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 1280]
@@ -947,7 +961,7 @@ images:
     creator: "Deror_avi"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Bible-Lands-Museum.md"
@@ -956,7 +970,7 @@ images:
     creator: "Adiel lo"
     license: "Public domain"
     license_url: "https://commons.wikimedia.org/wiki/File:Bible_Lands_Museum_Jerusalem.JPG#Licensing"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -966,7 +980,7 @@ images:
     creator: "DMY"
     license: "CC BY 3.0"
     license_url: "https://creativecommons.org/licenses/by/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -976,17 +990,19 @@ images:
     creator: "פארוק"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 540]
   - page: "01-Destination/Bukharan-Quarter.md"
     image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/PikiWiki_Israel_87568_yehudioff_house_in_the_bukharan_neighborhood.jpg/960px-PikiWiki_Israel_87568_yehudioff_house_in_the_bukharan_neighborhood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     source_url: "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_87568_yehudioff_house_in_the_bukharan_neighborhood.jpg"
-    creator: "Dr avishai teicher Pikiwiki Israel"
+    creator: "דר אבישי טייכר"
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5/"
-    verification_date: "2026-12-01"
+    attribution: "Dr avishai teicher Pikiwiki Israel"
+    source_title: "בית יהודיוף בשכונת הבוכרים"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -996,7 +1012,7 @@ images:
     creator: "Bukvoed"
     license: "CC BY 4.0"
     license_url: "https://creativecommons.org/licenses/by/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Butchers-Market.md"
@@ -1005,16 +1021,18 @@ images:
     creator: "Djampa"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Cardo.md"
     image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/113855_the_cardo_-_the_central_street_jerusalem_PikiWiki_Israel.jpg/960px-113855_the_cardo_-_the_central_street_jerusalem_PikiWiki_Israel.jpg"
     source_url: "https://commons.wikimedia.org/wiki/File:113855_the_cardo_-_the_central_street_jerusalem_PikiWiki_Israel.jpg"
-    creator: "Shlomo Roded (PikiWiki Israel)"
+    creator: "שלמה רודד"
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5/"
-    verification_date: "2026-12-01"
+    attribution: "Roded Shlomo Pikiwiki Israel"
+    source_title: "הקארדו-הרחוב המרכזי ירושלים"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1024,7 +1042,7 @@ images:
     creator: "Djampa"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1032,19 +1050,21 @@ images:
     image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Chapel_of_the_Ascension_in_Jerusalem.jpg/960px-Chapel_of_the_Ascension_in_Jerusalem.jpg"
     source_url: "https://commons.wikimedia.org/wiki/File:Chapel_of_the_Ascension_in_Jerusalem.jpg"
     creator: "David Castor"
-    license: "CC0"
+    license: "CC0 1.0"
     license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 638]
   - page: "01-Destination/Christian-Quarter.md"
     image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/PikiWiki_Israel_83349_the_old_city_market_in_jerusalem.jpg/500px-PikiWiki_Israel_83349_the_old_city_market_in_jerusalem.jpg"
     source_url: "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_83349_the_old_city_market_in_jerusalem.jpg"
-    creator: "Zeller Zalmanson Pikiwiki Israel"
+    creator: "ישראל זלר"
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5/"
-    verification_date: "2026-12-01"
+    attribution: "Zeller Zalmanson Pikiwiki Israel"
+    source_title: "שוק העיר העתיקה בירושלים"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [500, 887]
@@ -1054,7 +1074,7 @@ images:
     creator: "Yair-haklai"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 550]
@@ -1064,7 +1084,7 @@ images:
     creator: "Wknight94"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Church-of-Mary-Magdalene.md"
@@ -1073,7 +1093,7 @@ images:
     creator: "Daniel Case"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 1179]
@@ -1083,7 +1103,8 @@ images:
     creator: "Jorge Láscar"
     license: "CC BY 2.0"
     license_url: "https://creativecommons.org/licenses/by/2.0/"
-    verification_date: "2026-12-01"
+    source_title: "Lutheran Church of the Redeemer"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 638]
@@ -1093,7 +1114,7 @@ images:
     creator: "Hoshvilim"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 540]
@@ -1103,7 +1124,7 @@ images:
     creator: "Nevborg"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/David-Street-Market.md"
@@ -1112,7 +1133,7 @@ images:
     creator: "Rhododendrites"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 643]
@@ -1122,7 +1143,7 @@ images:
     creator: "Jacek555"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 636]
@@ -1132,17 +1153,18 @@ images:
     creator: "Deror_avi"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 640]
   - page: "01-Destination/Dome-of-the-Rock.md"
     image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/ISR-2013-Jerusalem-Temple_Mount-Dome_of_the_Rock-Fa%C3%A7ade_01.jpg/960px-ISR-2013-Jerusalem-Temple_Mount-Dome_of_the_Rock-Fa%C3%A7ade_01.jpg"
     source_url: "https://commons.wikimedia.org/wiki/File:ISR-2013-Jerusalem-Temple_Mount-Dome_of_the_Rock-Fa%C3%A7ade_01.jpg"
-    creator: "Andrew Shiva / Godot13"
+    creator: "Andrew Shiva"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    attribution: "Andrew Shiva / Wikipedia"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 741]
@@ -1152,7 +1174,7 @@ images:
     creator: "Alon Alush"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Dormition-Abbey.md"
@@ -1161,7 +1183,7 @@ images:
     creator: "معتز توفيق اغبارية"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 1440]
@@ -1171,7 +1193,7 @@ images:
     creator: "Ludvig14"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 740]
@@ -1181,7 +1203,7 @@ images:
     creator: "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 461]
@@ -1191,7 +1213,7 @@ images:
     creator: "Tombah"
     license: "CC0 1.0"
     license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 592]
@@ -1201,7 +1223,7 @@ images:
     creator: "SuperJew"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 723]
@@ -1211,7 +1233,7 @@ images:
     creator: "Yoninah"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Four-Sephardic-Synagogues.md"
@@ -1220,7 +1242,8 @@ images:
     creator: "Chadica"
     license: "CC BY 2.0"
     license_url: "https://creativecommons.org/licenses/by/2.0/"
-    verification_date: "2026-12-01"
+    source_title: "Door of Four Sephardi Synagogues"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 1430]
@@ -1230,7 +1253,7 @@ images:
     creator: "Mbkv717"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 1280]
@@ -1240,17 +1263,18 @@ images:
     creator: "Ian Scott"
     license: "CC BY-SA 2.0"
     license_url: "https://creativecommons.org/licenses/by-sa/2.0"
-    verification_date: "2026-12-01"
+    source_title: "Olive trees in the traditional garden of Gethsemane"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
   - page: "01-Destination/Gazelle-Valley.md"
     image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Gazelle-Valley-093.jpg/960px-Gazelle-Valley-093.jpg"
     source_url: "https://commons.wikimedia.org/wiki/File:Gazelle-Valley-093.jpg"
-    creator: "MathKnight (Zachi Evenor)"
+    creator: "MathKnight"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 691]
@@ -1260,7 +1284,7 @@ images:
     creator: "Avi1111 dr. avishai teicher"
     license: "CC BY 4.0"
     license_url: "https://creativecommons.org/licenses/by/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Gihon-Channel-II.md"
@@ -1269,7 +1293,7 @@ images:
     creator: "Deror_avi"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 1440]
@@ -1279,7 +1303,7 @@ images:
     creator: "Freeyoni"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 1440]
@@ -1289,7 +1313,7 @@ images:
     creator: "Hanay"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1299,7 +1323,7 @@ images:
     creator: "Milan.sk"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1309,7 +1333,7 @@ images:
     creator: "ניר ר"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1319,16 +1343,18 @@ images:
     creator: "McKaby"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Hinnom-Suspension-Bridge.md"
     image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/124903_ben_hinnom_valley_bridge_PikiWiki_Israel.jpg/960px-124903_ben_hinnom_valley_bridge_PikiWiki_Israel.jpg"
     source_url: "https://commons.wikimedia.org/wiki/File:124903_ben_hinnom_valley_bridge_PikiWiki_Israel.jpg"
-    creator: "Dr. Avishai Teicher (PikiWiki Israel)"
+    creator: "ד״ר אבישי טייכר"
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5/"
-    verification_date: "2026-12-01"
+    attribution: "Dr. avishai teicher Pikiwiki Israel"
+    source_title: "גשר גיא בן הינום"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 960]
@@ -1338,7 +1364,9 @@ images:
     creator: "שלמה רודד"
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5/"
-    verification_date: "2026-12-01"
+    attribution: "Roded Shlomo Pikiwiki Israel"
+    source_title: "ירושלים- החווה החקלאית בגיא בן הינום"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1348,7 +1376,8 @@ images:
     creator: "Ian Scott"
     license: "CC BY-SA 2.0"
     license_url: "https://creativecommons.org/licenses/by-sa/2.0"
-    verification_date: "2026-12-01"
+    source_title: "Hinnom valley panorama a"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1358,7 +1387,7 @@ images:
     creator: "Djampa"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1368,7 +1397,7 @@ images:
     creator: "איתי טיומקין"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 640]
@@ -1378,7 +1407,7 @@ images:
     creator: "deror_avi"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1388,7 +1417,7 @@ images:
     creator: "Hoshvilim"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [2816, 1880]
@@ -1396,9 +1425,9 @@ images:
     image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Museum_of_Italian_Jewish_Art.JPG/960px-Museum_of_Italian_Jewish_Art.JPG"
     source_url: "https://commons.wikimedia.org/wiki/File:Museum_of_Italian_Jewish_Art.JPG"
     creator: "Yagasi"
-    license: "CC0"
+    license: "CC0 1.0"
     license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1408,7 +1437,7 @@ images:
     creator: "Bahnfrend"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 768]
@@ -1418,7 +1447,7 @@ images:
     creator: "שחר רגב"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Jerusalem-Botanical-Gardens.md"
@@ -1427,7 +1456,8 @@ images:
     creator: "zeevveez"
     license: "CC BY 2.0"
     license_url: "https://creativecommons.org/licenses/by/2.0/"
-    verification_date: "2026-12-01"
+    source_title: "Pergola in Jerusalem Botanical Garden"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Jerusalem-Cinematheque.md"
@@ -1436,7 +1466,8 @@ images:
     creator: "Adiel lo"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    attribution: "Adiel lo at Hebrew Wikipedia"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1446,7 +1477,9 @@ images:
     creator: "Hedva Sanderovitz"
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5/"
-    verification_date: "2026-12-01"
+    attribution: "Hedva Sanderovitz Pikiwiki Israel"
+    source_title: "ארז בן גוריון ביער ירושלים"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1456,7 +1489,8 @@ images:
     creator: "Neukoln"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0"
-    verification_date: "2026-12-01"
+    attribution: "נויקלן, ויקיפדיה"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 640]
@@ -1466,7 +1500,7 @@ images:
     creator: "McKaby"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1476,7 +1510,9 @@ images:
     creator: "יהודית גרעין-כל"
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5/"
-    verification_date: "2026-12-01"
+    attribution: "Heritage Conservation Jerusalem Pikiwiki Israel"
+    source_title: "ירושלים מבנה מוזיאון הטבע"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1486,7 +1522,7 @@ images:
     creator: "Hmbr."
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1496,7 +1532,7 @@ images:
     creator: "Deror avi"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 1280]
@@ -1506,17 +1542,18 @@ images:
     creator: "Radosław Botev"
     license: "CC BY 3.0 pl"
     license_url: "https://creativecommons.org/licenses/by/3.0/pl/deed.en"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
   - page: "01-Destination/Katamon.md"
     image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/PikiWiki_Israel_12865_st._simon_monastery_in_katamon.jpg/960px-PikiWiki_Israel_12865_st._simon_monastery_in_katamon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     source_url: "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_12865_st._simon_monastery_in_katamon.jpg"
-    creator: "ד״ר אבישי טייכר (PikiWiki Israel)"
+    creator: "ד״ר אבישי טייכר"
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5/"
-    verification_date: "2026-12-01"
+    source_title: "מנזר סן סימון בקטמון"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1526,7 +1563,7 @@ images:
     creator: "Fallaner"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Knesset.md"
@@ -1535,17 +1572,19 @@ images:
     creator: "Fallaner"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
   - page: "01-Destination/Lifta.md"
     image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/143858_lifta_spring_jerusalem_PikiWiki_Israel.jpg/960px-143858_lifta_spring_jerusalem_PikiWiki_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     source_url: "https://commons.wikimedia.org/wiki/File:143858_lifta_spring_jerusalem_PikiWiki_Israel.jpg"
-    creator: "Weissler Rachel (PikiWiki Israel)"
+    creator: "רחל וייסלר"
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5/"
-    verification_date: "2026-12-01"
+    attribution: "Weissler Rachel Pikiwiki Israel"
+    source_title: "מעיין ליפתא ירושלים"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 640]
@@ -1555,7 +1594,7 @@ images:
     creator: "Britchi Mirela"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1565,7 +1604,7 @@ images:
     creator: "Radosław Botev"
     license: "CC BY 3.0 pl"
     license_url: "https://creativecommons.org/licenses/by/3.0/pl/deed.en"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1575,7 +1614,7 @@ images:
     creator: "דגש חזק"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1585,7 +1624,7 @@ images:
     creator: "קפדניקו"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Mishkenot-Shaananim.md"
@@ -1594,7 +1633,7 @@ images:
     creator: "Olevy"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 643]
@@ -1604,7 +1643,7 @@ images:
     creator: "Alaexis"
     license: "CC BY 3.0"
     license_url: "https://creativecommons.org/licenses/by/3.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 640]
@@ -1614,7 +1653,8 @@ images:
     creator: "zeevveez from Jerusalem, Israel"
     license: "CC BY 2.0"
     license_url: "https://creativecommons.org/licenses/by/2.0/"
-    verification_date: "2026-12-01"
+    source_title: "Jerusalem Windmill Montefiore after Renovation (1)"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 640]
@@ -1624,7 +1664,7 @@ images:
     creator: "דוד שי"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 723]
@@ -1634,7 +1674,7 @@ images:
     creator: "Daniel Ventura"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 639]
@@ -1644,7 +1684,7 @@ images:
     creator: "AhaRethinking"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1654,17 +1694,18 @@ images:
     creator: "Matthias Kopp"
     license: "Public domain"
     license_url: "https://commons.wikimedia.org/wiki/File:JERUSALEM_Mount_of_Olives_Cemetery.JPG#Licensing"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
   - page: "01-Destination/Mount-of-Olives.md"
     image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/ISR-2013-Aerial-Jerusalem-Mount_of_Olives_02.jpg/960px-ISR-2013-Aerial-Jerusalem-Mount_of_Olives_02.jpg"
     source_url: "https://commons.wikimedia.org/wiki/File:ISR-2013-Aerial-Jerusalem-Mount_of_Olives_02.jpg"
-    creator: "Godot13"
+    creator: "Andrew Shiva"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    verification_date: "2026-12-01"
+    attribution: "Andrew Shiva / Wikipedia"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 540]
@@ -1674,7 +1715,7 @@ images:
     creator: "Matson Collection, Library of Congress (American Colony Photo Department or Matson Photo Service)"
     license: "Public Domain (PD-Matson)"
     license_url: "https://commons.wikimedia.org/wiki/Template:PD-Matson"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 704]
@@ -1684,7 +1725,7 @@ images:
     creator: "Djampa"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 640]
@@ -1694,7 +1735,7 @@ images:
     creator: "Adiel lo"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 639]
@@ -1704,7 +1745,7 @@ images:
     creator: "יעקב"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 1280]
@@ -1714,7 +1755,8 @@ images:
     creator: "gyllen"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    source_title: "Abo Garah street and Muna Court, Old Jerusalem"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [500, 375]
@@ -1724,7 +1766,7 @@ images:
     creator: "deror_avi"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1734,7 +1776,7 @@ images:
     creator: "Yair Haklai"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1744,7 +1786,7 @@ images:
     creator: "User:Footballkickit"
     license: "CC BY 3.0"
     license_url: "https://creativecommons.org/licenses/by/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/National-Library-of-Israel.md"
@@ -1753,7 +1795,8 @@ images:
     creator: "איתי כהן"
     license: "CC BY 3.0"
     license_url: "https://creativecommons.org/licenses/by/3.0/"
-    verification_date: "2026-12-01"
+    attribution: "איתי כהן / אלבטרוס צילום אוויר"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [1300, 730]
@@ -1763,7 +1806,7 @@ images:
     creator: "Gellerj"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 1280]
@@ -1773,7 +1816,7 @@ images:
     creator: "Anton 17"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 662]
@@ -1783,7 +1826,7 @@ images:
     creator: "Bahnfrend"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 244]
@@ -1793,7 +1836,7 @@ images:
     creator: "Jcornelius"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 540]
@@ -1803,7 +1846,7 @@ images:
     creator: "Rimonah Traub"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [4000, 3000]
@@ -1813,7 +1856,7 @@ images:
     creator: "Bukvoed"
     license: "CC BY 4.0"
     license_url: "https://creativecommons.org/licenses/by/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Pater-Noster-Church.md"
@@ -1822,7 +1865,7 @@ images:
     creator: "Britchi Mirela"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1832,7 +1875,7 @@ images:
     creator: "אלאר"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 576]
@@ -1842,7 +1885,7 @@ images:
     creator: "מטיילת2021"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1852,7 +1895,7 @@ images:
     creator: "Lipaphotography"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Refaim-Stream.md"
@@ -1861,7 +1904,7 @@ images:
     creator: "Hagai Agmon-Snir"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 640]
@@ -1871,7 +1914,7 @@ images:
     creator: "Danny Gershoni"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 540]
@@ -1881,7 +1924,8 @@ images:
     creator: "Ricardo Tulio Gandelman"
     license: "CC BY 2.0"
     license_url: "https://creativecommons.org/licenses/by/2.0/"
-    verification_date: "2026-12-01"
+    source_title: "P1120464"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1891,7 +1935,8 @@ images:
     creator: "RubenCoralyn"
     license: "CC BY 2.0"
     license_url: "https://creativecommons.org/licenses/by/2.0"
-    verification_date: "2026-12-01"
+    source_title: "47"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 724]
@@ -1901,7 +1946,7 @@ images:
     creator: "Assaf Yekuel"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 319]
@@ -1911,7 +1956,7 @@ images:
     creator: "Shai Halevi Photographer"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 643]
@@ -1921,7 +1966,7 @@ images:
     creator: "Daniel Baránek"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [500, 667]
@@ -1931,7 +1976,7 @@ images:
     creator: "Shmulikc1204"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 641]
@@ -1941,7 +1986,7 @@ images:
     creator: "שלמה רודד"
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [500, 375]
@@ -1951,7 +1996,7 @@ images:
     creator: "Daniel Case"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 389]
@@ -1961,7 +2006,8 @@ images:
     creator: "ד״ר אבישי טייכר"
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5/"
-    verification_date: "2026-12-01"
+    source_title: "חצר סרגיי בירושלים"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [2048, 1536]
@@ -1971,7 +2017,7 @@ images:
     creator: "Chamberi"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -1981,7 +2027,7 @@ images:
     creator: "Suicasmo"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 640]
@@ -1991,7 +2037,7 @@ images:
     creator: "oncenawhile"
     license: "CC0 1.0"
     license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -2001,7 +2047,7 @@ images:
     creator: "Markbarnes"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -2011,7 +2057,7 @@ images:
     creator: "Davidbena"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 640]
@@ -2021,7 +2067,7 @@ images:
     creator: "Bukvoed"
     license: "CC BY 4.0"
     license_url: "https://creativecommons.org/licenses/by/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 536]
@@ -2031,7 +2077,7 @@ images:
     creator: "Bukvoed"
     license: "CC BY 4.0"
     license_url: "https://creativecommons.org/licenses/by/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 752]
@@ -2039,9 +2085,9 @@ images:
     image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/French_Hospital_Saint-Louis.jpg/960px-French_Hospital_Saint-Louis.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20181108220527"
     source_url: "https://commons.wikimedia.org/wiki/File:French_Hospital_Saint-Louis.jpg"
     creator: "Simon Cobb"
-    license: "CC0"
+    license: "CC0 1.0"
     license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -2051,7 +2097,7 @@ images:
     creator: "Bukvoed"
     license: "CC BY 4.0"
     license_url: "https://creativecommons.org/licenses/by/4.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 606]
@@ -2061,7 +2107,8 @@ images:
     creator: "israeltourism"
     license: "CC BY 2.0"
     license_url: "https://creativecommons.org/licenses/by/2.0/"
-    verification_date: "2026-12-01"
+    source_title: "Supreme Court of Israel"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 630]
@@ -2071,7 +2118,7 @@ images:
     creator: "McKaby"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -2081,17 +2128,18 @@ images:
     creator: "Deror Avi"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 640]
   - page: "01-Destination/Temple-Mount.md"
     image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Jerusalem-2013%282%29-Aerial-Temple_Mount-%28south_exposure%29.jpg/960px-Jerusalem-2013%282%29-Aerial-Temple_Mount-%28south_exposure%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     source_url: "https://commons.wikimedia.org/wiki/File:Jerusalem-2013%282%29-Aerial-Temple_Mount-%28south_exposure%29.jpg"
-    creator: "Godot13"
+    creator: "Andrew Shiva"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    attribution: "Andrew Shiva / Wikipedia"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 721]
@@ -2101,7 +2149,7 @@ images:
     creator: "DiggerDina"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -2111,7 +2159,8 @@ images:
     creator: "hoyasmeg"
     license: "CC BY 2.0"
     license_url: "https://creativecommons.org/licenses/by/2.0/"
-    verification_date: "2026-12-01"
+    source_title: "Church of the Assumption_2239"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -2121,7 +2170,7 @@ images:
     creator: "Bukvoed"
     license: "CC BY 4.0"
     license_url: "https://creativecommons.org/licenses/by/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Tower-of-David.md"
@@ -2130,17 +2179,19 @@ images:
     creator: "Sasha1506"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [1280, 960]
   - page: "01-Destination/Underground-Prisoners-Museum.md"
     image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/PikiWiki_Israel_71105_the_central_prison_in_jerusalem.jpg/960px-PikiWiki_Israel_71105_the_central_prison_in_jerusalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     source_url: "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_71105_the_central_prison_in_jerusalem.jpg"
-    creator: "yigal zalmanson Pikiwiki Israel"
+    creator: "israel zeller"
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5/"
-    verification_date: "2026-12-01"
+    attribution: "yigal zalmanson Pikiwiki Israel"
+    source_title: "בית הסוהר המרכזי בירושלים"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 668]
@@ -2150,7 +2201,9 @@ images:
     creator: "שאולה הייטנר"
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5/"
-    verification_date: "2026-12-01"
+    attribution: "Shaula Haitner Pikiwiki Israel"
+    source_title: "מנזר המצלבה - ירושלים"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
   - page: "01-Destination/Via-Dolorosa.md"
@@ -2159,7 +2212,8 @@ images:
     creator: "Middle East Minorities"
     license: "CC BY 4.0"
     license_url: "https://creativecommons.org/licenses/by/4.0/"
-    verification_date: "2026-12-01"
+    attribution: "Middle East Minorities, https://middleeastminorities.org"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -2169,7 +2223,7 @@ images:
     creator: "Bukvoed"
     license: "CC BY 4.0"
     license_url: "https://creativecommons.org/licenses/by/4.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 1440]
@@ -2177,9 +2231,9 @@ images:
     image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Jerusalem_Old_City_Western_Wall_Plaza_%2843177569831%29.jpg/960px-Jerusalem_Old_City_Western_Wall_Plaza_%2843177569831%29.jpg"
     source_url: "https://commons.wikimedia.org/wiki/File:Jerusalem_Old_City_Western_Wall_Plaza_%2843177569831%29.jpg"
     creator: "Gary Todd"
-    license: "CC0"
+    license: "CC0 1.0"
     license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 640]
@@ -2189,17 +2243,18 @@ images:
     creator: "David Shankbone"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
   - page: "01-Destination/Yemin-Moshe.md"
     image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/PikiWiki_Israel_12676_Yemin_Moshe_neighborhood_in_jerusalem.jpg/960px-PikiWiki_Israel_12676_Yemin_Moshe_neighborhood_in_jerusalem.jpg"
     source_url: "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_12676_Yemin_Moshe_neighborhood_in_jerusalem.jpg"
-    creator: "ד\"ר אבישי טייכר"
+    creator: "ד״ר אבישי טייכר"
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5/"
-    verification_date: "2026-12-01"
+    source_title: "שכונת ימין משה בירושלים"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -2209,7 +2264,7 @@ images:
     creator: "Yoninah"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 720]
@@ -2219,7 +2274,8 @@ images:
     creator: "Ian Scott"
     license: "CC BY-SA 2.0"
     license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
-    verification_date: "2026-12-01"
+    source_title: "Jerusalem's Dung Gate"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 1280]
@@ -2229,7 +2285,9 @@ images:
     creator: "אושרה דיין"
     license: "CC BY 2.5"
     license_url: "https://creativecommons.org/licenses/by/2.5/"
-    verification_date: "2026-12-01"
+    attribution: "oshra dayan Pikiwiki Israel"
+    source_title: "ככר ציון ירושלים קורונה"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 467]
@@ -2239,7 +2297,7 @@ images:
     creator: "McKaby"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    verification_date: "2026-12-01"
+    verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [960, 540]

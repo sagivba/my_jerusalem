@@ -13,7 +13,7 @@ tags: [nature, birds, jerusalem]
 
 ![סיס חומות במעוף על רקע שמיים כחולים](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Apus_apus_01.jpg/960px-Apus_apus_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*צילום: Paweł Kuźniar ( Jojo_1 ,  Jojo ) · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apus_apus_01.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+*צילום: Paweł Kuźniar (Jojo_1, Jojo) · [דף הקובץ ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apus_apus_01.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
 
 כשמרימים את הראש בסמטה ירושלמית, אפשר לפעמים לשמוע סיסים ולראות אותם חולפים במהירות מעל הגגות. הציפורים האלה מותאמות במיוחד לחיים באוויר, אבל למבנים יש תפקיד חשוב בחייהן: חללים בין האבנים עשויים לשמש אותן לקינון.
 

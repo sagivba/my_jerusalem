@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 ![קשתות האבן והחלונות הכחולים בחצר מוזיאון יהדות איטליה](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Museum_of_Italian_Jewish_Art.JPG/960px-Museum_of_Italian_Jewish_Art.JPG)
 
-*צילום: Yagasi · [מקור](https://commons.wikimedia.org/wiki/File:Museum_of_Italian_Jewish_Art.JPG) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
+*צילום: Yagasi · [מקור](https://commons.wikimedia.org/wiki/File:Museum_of_Italian_Jewish_Art.JPG) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).*
 
 ## בניין גרמני ובית כנסת מאיטליה
 

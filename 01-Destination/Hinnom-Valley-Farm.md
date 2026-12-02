@@ -16,7 +16,7 @@ nature_review: reviewed
 
 ![טרסות ומבנים בחווה החקלאית בגיא בן הינום](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/128311_jerusalem_-_the_farm_in_the_valley_of_hinnom_PikiWiki_Israel.jpg/960px-128311_jerusalem_-_the_farm_in_the_valley_of_hinnom_PikiWiki_Israel.jpg)
 
-*צילום: שלמה רודד · [מקור](https://commons.wikimedia.org/wiki/File:128311_jerusalem_-_the_farm_in_the_valley_of_hinnom_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+*צילום: שלמה רודד · ייחוס: Roded Shlomo Pikiwiki Israel · [ירושלים- החווה החקלאית בגיא בן הינום](https://commons.wikimedia.org/wiki/File:128311_jerusalem_-_the_farm_in_the_valley_of_hinnom_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
 
 ## שימו לב:
 

@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, מצב השבילים]
 
 ![סככה עגולה ושבילים בגן הבוטני בגבעת רם](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Pergola_in_Jerusalem_Botanical_Garden_%288219654537%29.jpg/960px-Pergola_in_Jerusalem_Botanical_Garden_%288219654537%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20170705130930)
 
-*צילום: zeevveez · [מקור](https://commons.wikimedia.org/wiki/File:Pergola_in_Jerusalem_Botanical_Garden_%288219654537%29.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+*צילום: zeevveez · [Pergola in Jerusalem Botanical Garden](https://commons.wikimedia.org/wiki/File:Pergola_in_Jerusalem_Botanical_Garden_%288219654537%29.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
 ## אוסף חי
 

@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 ![קפלת העלייה לשמים בהר הזיתים, עם הכיפה ומעטפת הקשתות בחצר האבן](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Chapel_of_the_Ascension_in_Jerusalem.jpg/960px-Chapel_of_the_Ascension_in_Jerusalem.jpg)
 
-*צילום: David Castor · [מקור](https://commons.wikimedia.org/wiki/File:Chapel_of_the_Ascension_in_Jerusalem.jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
+*צילום: David Castor · [מקור](https://commons.wikimedia.org/wiki/File:Chapel_of_the_Ascension_in_Jerusalem.jpg) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).*
 
 ## מן האימבומון לקפלה מכוסה
 

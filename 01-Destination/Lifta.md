@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, מצב השבילים]
 
 ![בריכת מעיין ליפתא בין מדרגות אבן ובתי הכפר](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/143858_lifta_spring_jerusalem_PikiWiki_Israel.jpg/960px-143858_lifta_spring_jerusalem_PikiWiki_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*צילום: Weissler Rachel (PikiWiki Israel) · [מקור](https://commons.wikimedia.org/wiki/File:143858_lifta_spring_jerusalem_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+*צילום: רחל וייסלר · ייחוס: Weissler Rachel Pikiwiki Israel · [מעיין ליפתא ירושלים](https://commons.wikimedia.org/wiki/File:143858_lifta_spring_jerusalem_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
 
 ## מן הסלע אל הבוסתן
 

@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 ![חזית כנסיית קבר מרים והכניסה המקושתת למרגלות הר הזיתים](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Mary%27s_Tomb_Jerusalem.jpg/960px-Mary%27s_Tomb_Jerusalem.jpg)
 
-*צילום: hoyasmeg · [מקור](https://commons.wikimedia.org/wiki/File:Mary%27s_Tomb_Jerusalem.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+*צילום: hoyasmeg · [Church of the Assumption_2239](https://commons.wikimedia.org/wiki/File:Mary%27s_Tomb_Jerusalem.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
 ## התרדמה, הקבורה והעלייה
 

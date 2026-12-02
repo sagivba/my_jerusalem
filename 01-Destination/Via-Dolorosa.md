@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 ![שלט ויה דולורוזה והסימון של התחנה החמישית על קיר אבן](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Via_Dolorosa_street_sign_Jerusalem_2022.jpg/960px-Via_Dolorosa_street_sign_Jerusalem_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20261124134758)
 
-*צילום: Middle East Minorities · [מקור](https://commons.wikimedia.org/wiki/File:Via_Dolorosa_street_sign_Jerusalem_2022.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+*צילום: Middle East Minorities · ייחוס: [Middle East Minorities](https://middleeastminorities.org) · [מקור](https://commons.wikimedia.org/wiki/File:Via_Dolorosa_street_sign_Jerusalem_2022.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 
 ## איך נוצר המסלול
 

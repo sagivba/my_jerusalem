@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, כניסה למבנים]
 
 ![הכיפה ומגדל הפעמונים של מנזר סן סימון מאחורי חומת אבן ועצים](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/PikiWiki_Israel_12865_st._simon_monastery_in_katamon.jpg/960px-PikiWiki_Israel_12865_st._simon_monastery_in_katamon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*צילום: ד״ר אבישי טייכר (PikiWiki Israel) · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_12865_st._simon_monastery_in_katamon.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+*צילום: ד״ר אבישי טייכר · [מנזר סן סימון בקטמון](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_12865_st._simon_monastery_in_katamon.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
 
 ## משפחות ומגרשים בשולי העיר
 

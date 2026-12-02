@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 ![הסרקופג הרומי המעוטר המכונה סרקופג האמזונות במוזיאון רוקפלר](https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Rockefeller_Museum_P1120464_%286992851180%29.jpg/960px-Rockefeller_Museum_P1120464_%286992851180%29.jpg)
 
-*צילום: Ricardo Tulio Gandelman · [מקור](https://commons.wikimedia.org/wiki/File:Rockefeller_Museum_P1120464_%286992851180%29.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+*צילום: Ricardo Tulio Gandelman · [P1120464](https://commons.wikimedia.org/wiki/File:Rockefeller_Museum_P1120464_%286992851180%29.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
 ## לקרוא פריטים לפי חומר והקשר
 

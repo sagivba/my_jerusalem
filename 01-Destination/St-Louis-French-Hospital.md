@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, כניסה למבנים]
 
 ![חזית בית החולים הצרפתי סנט לואי מכיוון כיכר צה״ל](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/French_Hospital_Saint-Louis.jpg/960px-French_Hospital_Saint-Louis.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20181108220527)
 
-*צילום: Simon Cobb · [מקור](https://commons.wikimedia.org/wiki/File:French_Hospital_Saint-Louis.jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
+*צילום: Simon Cobb · [מקור](https://commons.wikimedia.org/wiki/File:French_Hospital_Saint-Louis.jpg) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).*
 
 ## מעבר אל מחוץ לחומות
 

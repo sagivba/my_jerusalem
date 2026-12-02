@@ -15,7 +15,7 @@ recheck_before_visit: [גישה, נגישות, שעות, מגבלות מעבר]
 
 ![רחבת הכותל המערבי ובה קהל מבקרים, מבט מכיוון הכניסה](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Jerusalem_Old_City_Western_Wall_Plaza_%2843177569831%29.jpg/960px-Jerusalem_Old_City_Western_Wall_Plaza_%2843177569831%29.jpg)
 
-*צילום: Gary Todd · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem_Old_City_Western_Wall_Plaza_%2843177569831%29.jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
+*צילום: Gary Todd · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem_Old_City_Western_Wall_Plaza_%2843177569831%29.jpg) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).*
 
 ## מסמטת תפילה לרחבה ציבורית
 

@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 ![בניין מוזיאון הטבע בירושלים, וילה דקאן](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/PikiWiki_Israel_65830_jerusalem_nature_museum_building.jpg/960px-PikiWiki_Israel_65830_jerusalem_nature_museum_building.jpg)
 
-*צילום: יהודית גרעין-כל · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_65830_jerusalem_nature_museum_building.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+*צילום: יהודית גרעין-כל · ייחוס: Heritage Conservation Jerusalem Pikiwiki Israel · [ירושלים מבנה מוזיאון הטבע](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_65830_jerusalem_nature_museum_building.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
 
 ## וילה מחוץ לעיר
 

@@ -15,7 +15,7 @@ recheck_before_visit: [גישה לרחבה, נגישות, כניסה לטחנה]
 
 ![מגדל האבן וכנפי טחנת הרוח של מונטיפיורי אחרי השיקום](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Jerusalem_Windmill_Montefiore_after_Renovation_%281%29_%287796954178%29.jpg/960px-Jerusalem_Windmill_Montefiore_after_Renovation_%281%29_%287796954178%29.jpg)
 
-*צילום: zeevveez from Jerusalem, Israel · [מקור](https://commons.wikimedia.org/wiki/File:Jerusalem_Windmill_Montefiore_after_Renovation_%281%29_%287796954178%29.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+*צילום: zeevveez from Jerusalem, Israel · [Jerusalem Windmill Montefiore after Renovation (1)](https://commons.wikimedia.org/wiki/File:Jerusalem_Windmill_Montefiore_after_Renovation_%281%29_%287796954178%29.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
 ## למה הוקמה כאן טחנת רוח
 

@@ -15,7 +15,7 @@ recheck_before_visit: [עבודות, מעברים ונגישות]
 
 ![כיכר ציון במרכז ירושלים, ובה ריצוף הכיכר, עצים וספסלי אבן](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/PikiWiki_Israel_65198_zion_square_jerusalem_coronavirus.jpg/960px-PikiWiki_Israel_65198_zion_square_jerusalem_coronavirus.jpg)
 
-*צילום: אושרה דיין · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_65198_zion_square_jerusalem_coronavirus.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+*צילום: אושרה דיין · ייחוס: oshra dayan Pikiwiki Israel · [ככר ציון ירושלים קורונה](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_65198_zion_square_jerusalem_coronavirus.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
 
 ## מהראינוע לכיכר
 

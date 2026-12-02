@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 ![הבניין החדש של הספרייה הלאומית במבט ממערב](https://upload.wikimedia.org/wikipedia/commons/a/a4/%D7%94%D7%A1%D7%A4%D7%A8%D7%99%D7%99%D7%94_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%AA%2C_%D7%97%D7%96%D7%99%D7%AA_%D7%9E%D7%A2%D7%A8%D7%91%D7%99%D7%AA.jpg)
 
-*צילום: איתי כהן · [מקור](https://commons.wikimedia.org/wiki/File:%D7%94%D7%A1%D7%A4%D7%A8%D7%99%D7%99%D7%94_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%AA,_%D7%97%D7%96%D7%99%D7%AA_%D7%9E%D7%A2%D7%A8%D7%91%D7%99%D7%AA.jpg) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).*
+*צילום: איתי כהן · ייחוס: איתי כהן / אלבטרוס צילום אוויר · [מקור](https://commons.wikimedia.org/wiki/File:%D7%94%D7%A1%D7%A4%D7%A8%D7%99%D7%99%D7%94_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%AA,_%D7%97%D7%96%D7%99%D7%AA_%D7%9E%D7%A2%D7%A8%D7%91%D7%99%D7%AA.jpg) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).*
 
 ## מאיסוף ספרים למפעל תיעוד
 

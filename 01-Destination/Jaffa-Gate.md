@@ -13,7 +13,7 @@ recheck_before_visit: []
 
 ![שער יפו ומגדל השער מכיוון הרחבה שמחוץ לעיר העתיקה](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/91281_jaffa_gate_in_jerusalem_PikiWiki_Israel.jpg/960px-91281_jaffa_gate_in_jerusalem_PikiWiki_Israel.jpg)
 
-*צילום: ישראל פרקר · [מקור](https://commons.wikimedia.org/wiki/File:91281_jaffa_gate_in_jerusalem_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+*צילום: ישראל פרקר · ייחוס: Heritage Conservation Jerusalem Pikiwiki Israel · [שער יפו בירושלים](https://commons.wikimedia.org/wiki/File:91281_jaffa_gate_in_jerusalem_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
 
 ## שני פתחים ושני סיפורים
 

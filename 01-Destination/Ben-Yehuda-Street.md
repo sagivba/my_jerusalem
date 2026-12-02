@@ -15,7 +15,7 @@ recheck_before_visit: [עבודות, מעברים, נגישות ושעות בת�
 
 ![מדרחוב בן יהודה, מבני אבן וחנויות משני הצדדים](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/PikiWiki_Israel_71493_ben_yehuda_pedestrian_street.jpg/960px-PikiWiki_Israel_71493_ben_yehuda_pedestrian_street.jpg)
 
-*צילום: shmulik s. Pikiwiki Israel · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_71493_ben_yehuda_pedestrian_street.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+*צילום: שמוליק ש. · ייחוס: shmulik s. Pikiwiki Israel · [מדרחוב בן יהודה](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_71493_ben_yehuda_pedestrian_street.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
 
 ## המשולש הירושלמי
 

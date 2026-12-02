@@ -15,7 +15,7 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 ![יד אבשלום בעמק קדרון](https://upload.wikimedia.org/wikipedia/commons/8/8f/PikiWiki_Israel_4474_Yad_Avshalom.jpg)
 
-צילום: אלה פאוסט · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_4474_Yad_Avshalom.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5)
+צילום: אלה פאוסט · [יד אבשלום](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_4474_Yad_Avshalom.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5)
 
 ## מצבה מתקופת הבית השני ושם מתקופת המקרא
 

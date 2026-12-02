@@ -193,6 +193,12 @@ WGS84 בסדר Latitude, Longitude. הנקודות הן נקודות ניתוב 
 
 ![פרופיל הגובה של מסלול נחלאות](../assets/route-profiles/JWR-01.svg)
 
+ייחוס נתוני הגובה <span dir="ltr" lang="en">produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</span>
+
+נתוני הגובה מסופקים כפי שהם והשימוש בהם באחריות המשתמש. מעניק הרישיון, ספק הנתונים והגופים האחראים לתוכנית Copernicus או להפצת הנתונים במסגרתה אינם נושאים באחריות לנתונים או לנזק כתוצאה מהשימוש בהם.
+
+הגופים האחראים לתוכנית Copernicus מכוח חוק או מכוח האצלת סמכות אינם נושאים באחריות כלשהי לשימוש ב־Copernicus WorldDEM-30. [תנאי רישיון Copernicus GLO-30, סעיפים 6–7](https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf).
+
 הפרופיל מציג אומדן גובה לפי Copernicus GLO-30 לאורך התוואי שכבר נמדד. בדיקת רציפות המדרכה ונקודות העמידה המפורטות בראש הדף עדיין פתוחה.
 
 ## מאפייני מאמץ ומגבלות

@@ -14,7 +14,7 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 ![שלט הסינמטק האדום על מעקה בירושלים ביום שלג](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/%D7%A1%D7%99%D7%A0%D7%9E%D7%98%D7%A7_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_1.JPG/960px-%D7%A1%D7%99%D7%A0%D7%9E%D7%98%D7%A7_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*צילום: Adiel lo · [מקור](https://commons.wikimedia.org/wiki/File:%D7%A1%D7%99%D7%A0%D7%9E%D7%98%D7%A7_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_1.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+*צילום: Adiel lo · ייחוס: Adiel lo at Hebrew Wikipedia · [מקור](https://commons.wikimedia.org/wiki/File:%D7%A1%D7%99%D7%A0%D7%9E%D7%98%D7%A7_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_1.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
 
 ## ממועדון לסינמטק
 

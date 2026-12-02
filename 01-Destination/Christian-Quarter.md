@@ -15,7 +15,7 @@ recheck_before_visit: [גישה, נגישות, שעות וטקסים]
 
 ![מטריות צבעוניות תלויות בין הבתים בסמטת השוק ברובע הנוצרי](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/PikiWiki_Israel_83349_the_old_city_market_in_jerusalem.jpg/500px-PikiWiki_Israel_83349_the_old_city_market_in_jerusalem.jpg)
 
-*צילום: Zeller Zalmanson Pikiwiki Israel · [מקור](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_83349_the_old_city_market_in_jerusalem.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
+*צילום: ישראל זלר · ייחוס: Zeller Zalmanson Pikiwiki Israel · [שוק העיר העתיקה בירושלים](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_83349_the_old_city_market_in_jerusalem.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).*
 
 ## כנסייה, בתי הארחה ושווקים
 

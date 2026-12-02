@@ -15,7 +15,7 @@ recheck_before_visit: [גישה למתחם, מגבלות ביקור]
 
 ![שלוש קשתות ואריחים כחולים מעוטרים בחזית כיפת הסלע](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/ISR-2013-Jerusalem-Temple_Mount-Dome_of_the_Rock-Fa%C3%A7ade_01.jpg/960px-ISR-2013-Jerusalem-Temple_Mount-Dome_of_the_Rock-Fa%C3%A7ade_01.jpg)
 
-*צילום: Andrew Shiva / Godot13 · [מקור](https://commons.wikimedia.org/wiki/File:ISR-2013-Jerusalem-Temple_Mount-Dome_of_the_Rock-Fa%C3%A7ade_01.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+*צילום: Andrew Shiva · ייחוס: Andrew Shiva / Wikipedia · [מקור](https://commons.wikimedia.org/wiki/File:ISR-2013-Jerusalem-Temple_Mount-Dome_of_the_Rock-Fa%C3%A7ade_01.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 ## מפעל בנייה אומיי
 
