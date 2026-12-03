@@ -1,6 +1,7 @@
 import { QuartzConfig } from "./quartz/cfg"
 import * as Plugin from "./quartz/plugins"
 import { EditorialContent } from "./quartz/components/EditorialContent"
+import { HistoryTimeline } from "./quartz/plugins/emitters/historyTimeline"
 import siteConfig from "./site.config.json"
 
 const config: QuartzConfig = {
@@ -73,6 +74,7 @@ const config: QuartzConfig = {
       Plugin.TagPage(),
       Plugin.ContentIndex({ enableSiteMap: true, enableRSS: true }),
       Plugin.Assets(),
+      HistoryTimeline(),
       Plugin.Static(),
       Plugin.NotFoundPage(),
     ],
