@@ -51,6 +51,16 @@ jobs:
           cd .quartz-runtime
           npx quartz build --concurrency 1
 
+      - name: Verify standalone history timeline and repeat build
+        run: |
+          cd .quartz-runtime
+          test -s public/history-timeline.html
+          cmp history-timeline.html public/history-timeline.html
+          grep -q 'history-timeline.html' public/index.html
+          npx quartz build --concurrency 1
+          cmp history-timeline.html public/history-timeline.html
+          grep -q 'history-timeline.html' public/index.html
+
       - name: Upload GitHub Pages artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v4
