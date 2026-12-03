@@ -6,7 +6,7 @@
     "ADDED": 160,
     "NOT_APPLICABLE": 16,
     "EXISTING": 1,
-    "SEARCHED_NO_VERIFIED_IMAGE": 1
+    "CONTEXT_PHOTO": 1
   },
   "status": "REVIEWED_WITH_EXCLUSIONS",
   "verified": [
@@ -3602,5 +3602,29 @@
     }
   ],
   "coverage_file": "PLACES_IMAGES_COVERAGE.md",
-  "excluded_with_candidate": []
+  "excluded_with_candidate": [],
+  "context_photos": [
+    {
+      "path": "01-Destination/Mitzpe-Naftoach.md",
+      "entry_id": "Mitzpe-Naftoach",
+      "source_url": "https://commons.wikimedia.org/wiki/File:IHM_%D7%9E%D7%A6%D7%A4%D7%94_%D7%A0%D7%A4%D7%AA%D7%95%D7%97.jpeg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/IHM_%D7%9E%D7%A6%D7%A4%D7%94_%D7%A0%D7%A4%D7%AA%D7%95%D7%97.jpeg",
+      "creator": "bentzy",
+      "license": "Public Domain (PD-self)",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+      "alt_he": "טרסות אבן ומדרון ירוק באזור מצפה נפתוח",
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "image_http": 200,
+      "image_content_type": "image/jpeg",
+      "bytes": 944738,
+      "status": "CONTEXT_PHOTO",
+      "implementation_allowed": true,
+      "checked_on": "2026-12-03",
+      "evidence": "Commons file-page description/author/PD-self; direct JPEG HTTP 200 and complete Pillow decode. Commons map 31.804354,35.193691 differs from embedded EXIF 31.806244,35.197189.",
+      "selection_reason": "ויקישיתוף משייך את התצלום למצפה נפתוח; נקודת הצילום הרשומה בעמוד אינה תואמת לנתוני ה־EXIF. התמונה משמשת להמחשת הנוף באזור בלבד, לא לזיהוי המצפור או הכניסה לשביל."
+    }
+  ]
 }
