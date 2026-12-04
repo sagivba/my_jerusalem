@@ -1,0 +1,2916 @@
+{
+  "schema_version": "2.0",
+  "repository": "sagivba/my_jerusalem",
+  "as_of": "2026-12-04",
+  "crs": "WGS84 / EPSG:4326",
+  "map_usage": {
+    "site_location": "Use latitude and longitude for display or exploration. Label according to point_type.",
+    "visitor_entrance": "Text descriptions may be shown separately. Only a non-null verified point can be labeled an entrance pin.",
+    "recommended_navigation": "Use operator destinations for directions when present. Keep site references as map-display links."
+  },
+  "summary": {
+    "count": 82,
+    "withheld_verified_draft": [
+      "Damascus-Gate",
+      "Herods-Gate",
+      "Lions-Gate",
+      "Museum-on-the-Seam",
+      "Musrara",
+      "Rockefeller-Archaeological-Museum"
+    ],
+    "primary_selection_count": 64
+  },
+  "pages": [
+    {
+      "page_id": "Western-Wall",
+      "page_path": "01-Destination/Western-Wall.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Western-Wall",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "e0987181d94a2d43b07a3552873632c5db87d0f8",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 1,
+      "site_location": {
+        "latitude": 31.77667,
+        "longitude": 35.23417,
+        "point_type": "monument_reference",
+        "source_url": "https://mapcarta.com/26260138",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/26260138",
+          "note": "GeoNames 6957230; named wall reference, not a verified visitor gate or plaza access point.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Church-of-Holy-Sepulchre",
+      "page_path": "01-Destination/Church-of-Holy-Sepulchre.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Church-of-Holy-Sepulchre",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "b92cde7a8733377fb63eeb6e5851808d5cf1b293",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 2,
+      "site_location": {
+        "latitude": 31.77849,
+        "longitude": 35.22961,
+        "point_type": "complex_reference",
+        "source_url": "https://www.visit-a-church.info/sacred-buildings/church/detail/1586656853683?lang=en",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://www.visit-a-church.info/sacred-buildings/church/detail/1586656853683?lang=en",
+          "note": "Published coordinates for church compound; distinct from route stops; not entrance.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Tower-of-David",
+      "page_path": "01-Destination/Tower-of-David.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Tower-of-David",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "4bee34997524d7861073333eae280d06b9cdc9fb",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 3,
+      "site_location": {
+        "latitude": 31.7767,
+        "longitude": 35.2277,
+        "point_type": "complex_reference",
+        "source_url": "https://crusaderatlas.com/sites/jerusalem-citadel-tower-of-david/",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://crusaderatlas.com/sites/jerusalem-citadel-tower-of-david/",
+          "supporting_source_url": "https://www.tod.org.il/en/directions/",
+          "finding": "מצודת מגדל דוד; המוזיאון מתאר את הכניסה הראשית בשער המצודה המקורי מול הדואר, כ־200 מטר לאחר שער יפו."
+        }
+      },
+      "visitor_entrance": {
+        "status": "description_verified",
+        "point": null,
+        "description": "השער המקורי של המצודה מול הדואר, כ־200 מטר אחרי שער יפו.",
+        "source_url": "https://www.tod.org.il/en/directions/",
+        "checked_on": "2026-12-04"
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Jaffa-Gate",
+      "page_path": "01-Destination/Jaffa-Gate.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Jaffa-Gate",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "9633dbe1aa38486d1aaabc13cb75b11424e4fc26",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 4,
+      "site_location": {
+        "latitude": 31.77653,
+        "longitude": 35.22769,
+        "point_type": "gate_reference",
+        "source_url": "https://mapcarta.com/26260126",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/26260126",
+          "note": "GeoNames 6957224; named gate reference distinct from adjacent route anchor.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Dung-Gate",
+      "page_path": "01-Destination/Dung-Gate.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Dung-Gate",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "58c2a27a45708b3c98e477b0e4923a317a96c378",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 7,
+      "site_location": {
+        "latitude": 31.77483,
+        "longitude": 35.23417,
+        "point_type": "gate_reference",
+        "source_url": "https://mapcarta.com/26260120",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/26260120",
+          "note": "OSM node 29944308; city gate, not Temple Mount Mughrabi Gate.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Zion-Gate",
+      "page_path": "01-Destination/Zion-Gate.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Zion-Gate",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "60e289592563dd254860c7c10b3099e3d84cf9bf",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 8,
+      "site_location": {
+        "latitude": 31.77286,
+        "longitude": 35.22964,
+        "point_type": "gate_reference",
+        "source_url": "https://mapcarta.com/26260132",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/26260132",
+          "note": "OSM node 5003920348; agrees with route point.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "New-Gate",
+      "page_path": "01-Destination/New-Gate.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/New-Gate",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "e4cb83a4f18be7389b485bbc4937f1c30240f81d",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 9,
+      "site_location": {
+        "latitude": 31.77931,
+        "longitude": 35.22619,
+        "point_type": "gate_reference",
+        "source_url": "https://mapcarta.com/26260130",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/26260130",
+          "note": "OSM node 561085431; named gate.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Golden-Gate",
+      "page_path": "01-Destination/Golden-Gate.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Golden-Gate",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "c94bfea46fec51c65f887d49c17f9421c6f32327",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 10,
+      "site_location": {
+        "latitude": 31.77896,
+        "longitude": 35.23709,
+        "point_type": "gate_reference",
+        "source_url": "https://mapcarta.com/26260122/Map",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/26260122/Map",
+          "note": "OSM way 291836693; sealed historical gate, not visitor access.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Temple-Mount",
+      "page_path": "01-Destination/Temple-Mount.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Temple-Mount",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "47d7b858143b7b79bc8a0a3e37a13672405ad6d6",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 11,
+      "site_location": {
+        "latitude": 31.77801,
+        "longitude": 35.23595,
+        "point_type": "area_reference",
+        "source_url": "https://mapcarta.com/34863088",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/34863088",
+          "note": "GeoNames 11258705; compound reference separate from Dome of the Rock and Qibli Mosque.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Dome-of-the-Rock",
+      "page_path": "01-Destination/Dome-of-the-Rock.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Dome-of-the-Rock",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "8dc0f56149b0a9a3df0e6fad166e1c177669cbca",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 12,
+      "site_location": {
+        "latitude": 31.77802,
+        "longitude": 35.2353,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/24884902",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/24884902",
+          "note": "OSM way 4709536; named building in Jerusalem, not similarly named place in Gaza.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Al-Aqsa-Mosque",
+      "page_path": "01-Destination/Al-Aqsa-Mosque.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Al-Aqsa-Mosque",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "210ae0ae9e11257faa875843cc263ef24eaf75da",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 13,
+      "site_location": {
+        "latitude": 31.7761111,
+        "longitude": 35.2358333,
+        "point_type": "building_reference",
+        "source_url": "https://www.wikidata.org/wiki/Q66360909",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://www.wikidata.org/wiki/Q66360909",
+          "supporting_source_url": "https://en.wikipedia.org/wiki/Al-Aqsa_Mosque",
+          "finding": "מסגד אל־קיבלי בדרום המתחם, בהמרה ממעלות־דקות־שניות; הגישה למתחם והכניסה לתפילה דורשות אימות נפרד."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Cardo",
+      "page_path": "01-Destination/Cardo.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Cardo",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "9d6c075bcd72f2ec6f288e2f0dd35017ec543814",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 14,
+      "site_location": {
+        "latitude": 31.7750333,
+        "longitude": 35.2309667,
+        "point_type": "interpretive_marker_reference",
+        "source_url": "https://www.hmdb.org/m.asp?m=219069",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://www.hmdb.org/m.asp?m=219069",
+          "supporting_source_url": "https://en.haatika.co.il/category/the-cardo",
+          "finding": "שלט הקארדו המערבי ברחוב היהודים 124, סמוך לעוגני JWR-12 ו־JWR-24. הערך דן גם בקארדו המזרחי וברצף הרחוב העתיק."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Hurva-Synagogue",
+      "page_path": "01-Destination/Hurva-Synagogue.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Hurva-Synagogue",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "bbe5b4277d5ac04a6a654f13ab754c9e4bed08e8",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 15,
+      "site_location": {
+        "latitude": 31.77533,
+        "longitude": 35.23134,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/W45081545",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W45081545",
+          "note": "OSM way 45081545; synagogue building, distinct from adjacent route anchor.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Four-Sephardic-Synagogues",
+      "page_path": "01-Destination/Four-Sephardic-Synagogues.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Four-Sephardic-Synagogues",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "5e932d4fdf1e8a5d6e5f37a2be2b4bf78e3b53cc",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 16,
+      "site_location": {
+        "latitude": 31.77463,
+        "longitude": 35.23155,
+        "point_type": "complex_reference",
+        "source_url": "https://mapcarta.com/W29265134",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W29265134",
+          "supporting_source_url": "https://www.outdooractive.com/en/poi/jerusalem/the-four-sephardic-synagogue/807837307/",
+          "finding": "מתחם ארבעת בתי הכנסת, כ־1.4 מטרים מהפין המפורסם במקור השני."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Burnt-House",
+      "page_path": "01-Destination/Burnt-House.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Burnt-House",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "8cc6f8d18a53541b057f489fdb2ae5874d256998",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 17,
+      "site_location": {
+        "latitude": 31.7755667,
+        "longitude": 35.2325833,
+        "point_type": "interpretive_marker_reference",
+        "source_url": "https://www.hmdb.org/m.asp?m=219153",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://www.hmdb.org/m.asp?m=219153",
+          "supporting_source_url": "https://travelrova.co.il/הבית-השרוף-2/",
+          "finding": "נקודת שלט זיהוי ליד אתר הבית השרוף במשגב לדך, בהמרה מדקות עשרוניות; שרידי הבית מתחת למפלס הרחוב."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Herodian-Quarter",
+      "page_path": "01-Destination/Herodian-Quarter.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Herodian-Quarter",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "af2da3df669aa616e3fd3291ce4650adedf9eaf3",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 18,
+      "site_location": {
+        "latitude": 31.7752,
+        "longitude": 35.23214,
+        "point_type": "attraction_reference",
+        "source_url": "https://aroundus.com/p/7780964-the-herodian-quarter",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://aroundus.com/p/7780964-the-herodian-quarter",
+          "supporting_source_url": "https://travelrova.co.il/הרובע-ההרודיאני-בתי-הכהנים/",
+          "finding": "פין לבתי הכוהנים התת־קרקעיים; עוגן JWR-12 נמצא במרחק כחמישה מטרים. אין להשתמש בפין הכניסה לקרדו לפעולה זו."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Muristan",
+      "page_path": "01-Destination/Muristan.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Muristan",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "5d5052f6f17af7809b7614953682b48854bd4ece",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 19,
+      "site_location": {
+        "latitude": 31.7775,
+        "longitude": 35.22989,
+        "point_type": "area_reference",
+        "source_url": "https://mapcarta.com/34654468",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/34654468",
+          "supporting_source_url": "https://en.wikipedia.org/wiki/Muristan",
+          "finding": "נקודה במתחם הסמטאות והשוק הקרובה לעוגן JWR-13; מתאימה כנקודת ייחוס אזורית."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Saint-Anne-Church",
+      "page_path": "01-Destination/Saint-Anne-Church.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Saint-Anne-Church",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "d59cb8a33d516bd208cbcde8e667e6a84f514f55",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 20,
+      "site_location": {
+        "latitude": 31.78137,
+        "longitude": 35.23643,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/W126864879",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W126864879",
+          "note": "OSM way 126864879; church building represents combined church and Bethesda pools page, not entrance.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Church-of-the-Redeemer",
+      "page_path": "01-Destination/Church-of-the-Redeemer.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Church-of-the-Redeemer",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "8e210d5aedb2263be411d3ac2b79a2648bc50226",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 21,
+      "site_location": {
+        "latitude": 31.77789,
+        "longitude": 35.23056,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/W29268902",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W29268902",
+          "supporting_source_url": "https://architect-atlas.com/buildings/church-of-the-redeemer-jerusalem/",
+          "finding": "כנסיית הגואל הלותרנית; נבחר שטח המבנה. עוגן המסלול מצפון קרוב ונשמר."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Saint-James-Cathedral",
+      "page_path": "01-Destination/Saint-James-Cathedral.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Saint-James-Cathedral",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "43a32e1fc2dd394e6cfe93f63cb183913c854d9b",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 22,
+      "site_location": {
+        "latitude": 31.77453,
+        "longitude": 35.22908,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/39561478",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/39561478",
+          "supporting_source_url": "https://en.wikipedia.org/wiki/Cathedral_of_Saint_James%2C_Jerusalem",
+          "finding": "קתדרלת יעקב הקדוש ברובע הארמני. תחנת JWR-11 נמצאת כ־40 מטר מערבה; אין להסיק ממנה כניסה."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Cotton-Market",
+      "page_path": "01-Destination/Cotton-Market.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Cotton-Market",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "84ab8fedaed23e819ef731cf8e528662320052de",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 23,
+      "site_location": {
+        "latitude": 31.7779472,
+        "longitude": 35.2337833,
+        "point_type": "linear_reference",
+        "source_url": "https://www.islamicarchitecturalheritage.com/listings/the-cotton-merchants-market-suq-al-qattanin-in-al-masjid-al-aqsa",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://www.islamicarchitecturalheritage.com/listings/the-cotton-merchants-market-suq-al-qattanin-in-al-masjid-al-aqsa",
+          "supporting_source_url": "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Bpa%3BMon01%3B6%3Ben&pageD=N",
+          "finding": "נקודת ייחוס לסוק, בהמרת DMS ממאגר המורשת של IRCICA. עוגן JWR-14 קרוב בכחמישה מטרים. כניסה המתאימה לביקור דורשת בדיקה מול הרחוב והר הבית."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "City-of-David",
+      "page_path": "01-Destination/City-of-David.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/City-of-David",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "aaebed565b5d54341075465e1fae77837df1519b",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 24,
+      "site_location": {
+        "latitude": 31.77243,
+        "longitude": 35.23572,
+        "point_type": "area_reference",
+        "source_url": "https://mapcarta.com/W147608623",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W147608623",
+          "supporting_source_url": "https://cityofdavid.org.il/en/product/entrance-to-the-city-of-david-national-park/",
+          "finding": "נקודת ייחוס לשטח הארכאולוגי. קישור ההגעה של המפעיל מצביע בנפרד על אזור מרכז המבקרים בצפון."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "operator_published_destination",
+        "point": {
+          "latitude": 31.7748064,
+          "longitude": 35.2355348,
+          "point_type": "operator_navigation_destination",
+          "source_url": "https://www.waze.com/live-map/directions?navigate=yes&to=ll.31.7748064,35.2355348"
+        },
+        "source_url": "https://cityofdavid.org.il/en/product/entrance-to-the-city-of-david-national-park/",
+        "description": "יעד ההגעה הכללי לפי Waze של המפעיל, ליד הצד הצפוני של האתר.",
+        "checked_on": "2026-12-04"
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Gihon-Spring",
+      "page_path": "01-Destination/Gihon-Spring.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Gihon-Spring",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "e5588821ff0f0652eb3780c7f8ad8ba0b8454911",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 25,
+      "site_location": {
+        "latitude": 31.77324,
+        "longitude": 35.23683,
+        "point_type": "spring_reference",
+        "source_url": "https://mapcarta.com/N1608094098",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/N1608094098",
+          "supporting_source_url": "https://cityofdavid.org.il/wp-content/uploads/2023/03/Traveler_COD_Eng_2022_lowrez.pdf#page=1",
+          "finding": "מיפוי המעיין על המדרון המזרחי תואם את תרשים המפעיל. המקור החלופי Holymap מציב פין צפונה־מערבה, מחוץ למיקום הצפוי של המעיין לפי התרשים."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Davidson-Center-Archaeological-Park",
+      "page_path": "01-Destination/Davidson-Center-Archaeological-Park.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Davidson-Center-Archaeological-Park",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "43e333e1b62356680c91a51ba0d6c8cd2a1129ba",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 28,
+      "site_location": {
+        "latitude": 31.77501,
+        "longitude": 35.2345,
+        "point_type": "complex_reference",
+        "source_url": "https://mapcarta.com/W147608624",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W147608624",
+          "supporting_source_url": "https://travelrova.co.il/הגן-הארכיאולוגי-מרכז-דוידסון/",
+          "finding": "פין לגן ולמרכז דוידסון. המפעיל מציין כתובת ברחוב מעלות הרב גורן, צמוד לשער האשפות."
+        }
+      },
+      "visitor_entrance": {
+        "status": "description_verified",
+        "point": null,
+        "description": "כניסת האתר ברחוב מעלות הרב גורן, סמוך לשער האשפות.",
+        "source_url": "https://travelrova.co.il/הגן-הארכיאולוגי-מרכז-דוידסון/",
+        "checked_on": "2026-12-04"
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Zedekiah-Cave",
+      "page_path": "01-Destination/Zedekiah-Cave.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Zedekiah-Cave",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "fe3fa46ea1749ab4bce8e66cff80c621737516d7",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 30,
+      "site_location": {
+        "latitude": 31.78229,
+        "longitude": 35.23126,
+        "point_type": "attraction_reference",
+        "source_url": "https://mapcarta.com/W624799545",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W624799545",
+          "note": "OSM museum feature; does not represent extent of underground cave or confirmed entrance.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Tombs-of-the-Kings",
+      "page_path": "01-Destination/Tombs-of-the-Kings.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Tombs-of-the-Kings",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "303554270e64790d26340ac7940c3ccc92d099ae",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 31,
+      "site_location": {
+        "latitude": 31.78851,
+        "longitude": 35.22921,
+        "point_type": "complex_reference",
+        "source_url": "https://mapcarta.com/W375109288",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W375109288",
+          "supporting_source_url": "https://cja.huji.ac.il/index.php?f=object&id=476&mode=treefriend",
+          "finding": "תחום מתחם הקבורה ברחוב צלאח א־דין. המקור מציג גם עיגול ל־31.7885; השער ושעות הגישה טעונים אימות."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Absaloms-Pillar",
+      "page_path": "01-Destination/Absaloms-Pillar.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Absaloms-Pillar",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "1ac6fa56c30511471a7909d83b5ece0c5f8e8a4e",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 32,
+      "site_location": {
+        "latitude": 31.77725,
+        "longitude": 35.2389,
+        "point_type": "monument_reference",
+        "source_url": "https://mapcarta.com/W137729556",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W137729556",
+          "note": "OSM way 137729556; named tomb footprint.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Zechariahs-Tomb",
+      "page_path": "01-Destination/Zechariahs-Tomb.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Zechariahs-Tomb",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "956580eb4cdfebc03e3a9988c69ea10b1841b9a0",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 33,
+      "site_location": {
+        "latitude": 31.77661,
+        "longitude": 35.23898,
+        "point_type": "monument_reference",
+        "source_url": "https://historicalsitesinisrael.com/en/zechariah-tomb-jerusalem/",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://historicalsitesinisrael.com/en/zechariah-tomb-jerusalem/",
+          "supporting_source_url": "https://mapy.com/en/?id=1050776111&source=osm",
+          "finding": "הפין הנקוב מעוגל לחמש ספרות ומתאים לאנדרטה; המועמד הקודם מהאוניברסיטה העברית נשמר, הדף הישיר הציג מסך אימות בבדיקה הנוכחית."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Benei-Hezir-Tomb",
+      "page_path": "01-Destination/Benei-Hezir-Tomb.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Benei-Hezir-Tomb",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "4e620495e7f42ba7e483ffb26e2e3c219f3733ef",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 34,
+      "site_location": {
+        "latitude": 31.77678,
+        "longitude": 35.23887,
+        "point_type": "monument_reference",
+        "source_url": "https://mapcarta.com/W288284732",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W288284732",
+          "note": "OSM way 288284732; named tomb footprint distinct from Absalom.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Garden-of-Gethsemane",
+      "page_path": "01-Destination/Garden-of-Gethsemane.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Garden-of-Gethsemane",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "cfd3889ec19113f10d0fd16077a1eb2a8fd46d73",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 35,
+      "site_location": {
+        "latitude": 31.7796,
+        "longitude": 35.23967,
+        "point_type": "area_reference",
+        "source_url": "https://mapcarta.com/W56711604",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W56711604",
+          "note": "OSM way 56711604; garden distinct from adjacent church.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Church-of-All-Nations",
+      "page_path": "01-Destination/Church-of-All-Nations.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Church-of-All-Nations",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "3f01418aa1f7ff1c7b0a0f117f19ebeb51496089",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 36,
+      "site_location": {
+        "latitude": 31.77931,
+        "longitude": 35.23977,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/W137729554",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W137729554",
+          "note": "OSM church way 137729554; separate from garden.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Dominus-Flevit",
+      "page_path": "01-Destination/Dominus-Flevit.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Dominus-Flevit",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "78ed5895aea2268ff1772099b3ba9a458ce2f9eb",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 37,
+      "site_location": {
+        "latitude": 31.77799,
+        "longitude": 35.24191,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/W280345343",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W280345343",
+          "note": "OSM way 280345343; named church building.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Church-of-Mary-Magdalene",
+      "page_path": "01-Destination/Church-of-Mary-Magdalene.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Church-of-Mary-Magdalene",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "e4504e36527cd4ac4ace6d62d8e9c80b47e93fb2",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 38,
+      "site_location": {
+        "latitude": 31.7789,
+        "longitude": 35.24086,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/36524158",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/36524158",
+          "supporting_source_url": "https://en.wikipedia.org/wiki/Church_of_Mary_Magdalene",
+          "finding": "הכנסייה במדרון הר הזיתים, בנפרד מגן גת שמנים ומהכניסה למתחם. במקור Commons קודם נמצא היפוך בכיווני N/E; נבחר המיפוי עם צירים מסומנים."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Tomb-of-the-Virgin-Mary",
+      "page_path": "01-Destination/Tomb-of-the-Virgin-Mary.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Tomb-of-the-Virgin-Mary",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "13491aa17ad27551af83855c8bfc921903ac9982",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 39,
+      "site_location": {
+        "latitude": 31.78042,
+        "longitude": 35.23964,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/W280346241",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W280346241",
+          "note": "OSM way 280346241; current named church mapping.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Pater-Noster-Church",
+      "page_path": "01-Destination/Pater-Noster-Church.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Pater-Noster-Church",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "75d235702a3a6f73354a30783f235e7a81a4e110",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 40,
+      "site_location": {
+        "latitude": 31.77811,
+        "longitude": 35.2448,
+        "point_type": "attraction_reference",
+        "source_url": "https://mapcarta.com/N2772835990",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/N2772835990",
+          "note": "OSM node 2772835990; named church.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Chapel-of-the-Ascension",
+      "page_path": "01-Destination/Chapel-of-the-Ascension.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Chapel-of-the-Ascension",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "58e72178018ea009a54ff9250a85c9f88180c1a5",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 41,
+      "site_location": {
+        "latitude": 31.77891,
+        "longitude": 35.24504,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/W156839219",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W156839219",
+          "note": "OSM way 156839219; chapel, not mountain summit.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Saint-Peter-in-Gallicantu",
+      "page_path": "01-Destination/Saint-Peter-in-Gallicantu.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Saint-Peter-in-Gallicantu",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "c92e9fb671cfd37bfd72ea285635875fb8862d05",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 42,
+      "site_location": {
+        "latitude": 31.77127,
+        "longitude": 35.23211,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/W376137590",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W376137590",
+          "note": "OSM way 376137590; revised from 31.77128,35.23207.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "David-Tomb",
+      "page_path": "01-Destination/David-Tomb.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/David-Tomb",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "bd5a8be41445c64bad5658528a7eadd533214c75",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 43,
+      "site_location": {
+        "latitude": 31.77175,
+        "longitude": 35.22924,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/W161058978",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W161058978",
+          "supporting_source_url": "https://assets.itraveljerusalem.com/wp-content/uploads/2018/01/Mount-Zion-map-english.pdf#page=1",
+          "finding": "החלק המזוהה כקבר דוד במתחם רב־מפלסי בהר ציון. פין נפרד לחדר הסעודה האחרונה."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Room-of-Last-Supper",
+      "page_path": "01-Destination/Room-of-Last-Supper.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Room-of-Last-Supper",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "995897defcaf6a029fa12d0c05b69218d48ea587",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 44,
+      "site_location": {
+        "latitude": 31.77192,
+        "longitude": 35.22927,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/W256278896",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W256278896",
+          "supporting_source_url": "https://assets.itraveljerusalem.com/wp-content/uploads/2018/01/Mount-Zion-map-english.pdf#page=1",
+          "finding": "פין לחדר הסעודה האחרונה במפלס העליון של המתחם. הקרבה לקבר דוד משקפת את המבנה המשותף."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Dormition-Abbey",
+      "page_path": "01-Destination/Dormition-Abbey.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Dormition-Abbey",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "f07946da281353959a4dd4e044ea897197ee4e38",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 45,
+      "site_location": {
+        "latitude": 31.7721919,
+        "longitude": 35.2288439,
+        "point_type": "building_reference",
+        "source_url": "https://www.wikidata.org/wiki/Q18620590",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://www.wikidata.org/wiki/Q18620590",
+          "supporting_source_url": "https://assets.itraveljerusalem.com/wp-content/uploads/2018/01/Mount-Zion-map-english.pdf#page=1",
+          "finding": "נקודת הכנסייה במנזר, לפי המרת DMS; מפת הר ציון מזהה את המנזר בנפרד מקבר דוד והסעודה האחרונה."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Hinnom-Suspension-Bridge",
+      "page_path": "01-Destination/Hinnom-Suspension-Bridge.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Hinnom-Suspension-Bridge",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "b952d6d6a3cbd0630d7e1138860f6c2c4c340fe6",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 46,
+      "site_location": {
+        "latitude": 31.7690548,
+        "longitude": 35.22946433,
+        "point_type": "linear_reference",
+        "source_url": "https://www.wikidata.org/wiki/Q126469011",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://www.wikidata.org/wiki/Q126469011",
+          "supporting_source_url": "https://www.itraveljerusalem.com/he/attraction/hinom-valley-bridge",
+          "finding": "נקודת גוף הגשר. לקישור המפה של iTravel נקודה קרובה במרחק כ־9 מטרים והוא מתאר גישה רגלית דרך החווה. שני קצות הגשר עדיין טעונים אימות."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Sultans-Pool",
+      "page_path": "01-Destination/Sultans-Pool.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Sultans-Pool",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "20cd634250fc2333c6b408de6afaf0c28be8a8b9",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 47,
+      "site_location": {
+        "latitude": 31.77169,
+        "longitude": 35.2262,
+        "point_type": "area_reference",
+        "source_url": "https://www.ambassadorsclub.org.il/locations/sultans-pool/",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://www.ambassadorsclub.org.il/locations/sultans-pool/",
+          "supporting_source_url": "https://aroundus.com/p/10491591-sultan-s-pool",
+          "finding": "פין בשטח הבריכה המשמשת גם הופעות. מקור שני מציב נקודה כ־52 מטר צפונה. עוגן המסלול הצפוני נשמר."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Montefiore-Windmill",
+      "page_path": "01-Destination/Montefiore-Windmill.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Montefiore-Windmill",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "42afcd2b5a7b5c370050a04cc77b181667712d7d",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 48,
+      "site_location": {
+        "latitude": 31.77153,
+        "longitude": 35.22421,
+        "point_type": "site_reference",
+        "source_url": "https://mapcarta.com/N343653197",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/N343653197",
+          "note": "OSM node 343653197, historic windmill point.",
+          "scope": "Published geographic reference; official operator corroborates identity/address, not exact coordinates or entrance.",
+          "official_source_url": "https://jerusalemwineries.co.il/en/our-visitor-centers/visitors-center/"
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Teddy-Park",
+      "page_path": "01-Destination/Teddy-Park.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Teddy-Park",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "9449a8fb5361f2aac1fdad573c75a39e09ee1b87",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 49,
+      "site_location": {
+        "latitude": 31.775583,
+        "longitude": 35.226583,
+        "point_type": "area_reference",
+        "source_url": "https://en.wikipedia.org/wiki/Teddy_Park_%28Jerusalem%29",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://en.wikipedia.org/wiki/Teddy_Park_%28Jerusalem%29",
+          "supporting_source_url": "https://thejerusalemfilmfund.com/location/teddy-park/",
+          "finding": "הפין המציין את הפארק קרוב לעוגן JWR-06 בכ־12 מטרים. פין ההגעה בדף iTravel מופיע כ־390 מטר דרומה, ליד בריכת הסולטן, ונפסל להכוונה לפארק."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "King-David-Hotel",
+      "page_path": "01-Destination/King-David-Hotel.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/King-David-Hotel",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "7747f13f8a1a438d4e556ead2b67bb4b8a858d19",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 50,
+      "site_location": {
+        "latitude": 31.77438,
+        "longitude": 35.22263,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/W38548747/Map",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W38548747/Map",
+          "supporting_source_url": "https://mapcarta.com/32598176",
+          "finding": "מרכז המבנה המסומן במפה, לצד פין מלונאי אחר ועוגן מסלול. מיקום הכניסה ואזור הורדת נוסעים טעונים אימות."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Jerusalem-YMCA",
+      "page_path": "01-Destination/Jerusalem-YMCA.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Jerusalem-YMCA",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "51a8d455f876d4502db1e1484d7081e7e61ef8c7",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 51,
+      "site_location": {
+        "latitude": 31.7743099,
+        "longitude": 35.2214359,
+        "point_type": "address_reference",
+        "source_url": "https://il.near-place.com/jerusalem-international-ymca-king-david-street-26-jerusalem/en",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://il.near-place.com/jerusalem-international-ymca-king-david-street-26-jerusalem/en",
+          "supporting_source_url": "https://www.ymca3arches.com/contact-us",
+          "finding": "נקודת כתובת המלך דוד 26 במתחם YMCA; נתמכת גם בפין המוסד ב־AroundUs. גישת מבקרים למגדל דורשת בדיקה נפרדת."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Ticho-House",
+      "page_path": "01-Destination/Ticho-House.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Ticho-House",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "693445376512270a461ea72b494f67863432df32",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 52,
+      "site_location": {
+        "latitude": 31.783467,
+        "longitude": 35.219717,
+        "point_type": "building_reference",
+        "source_url": "https://www.outdooractive.com/en/poi/jerusalem/ticho-house/807635073/",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://www.outdooractive.com/en/poi/jerusalem/ticho-house/807635073/",
+          "supporting_source_url": "https://il.near-place.com/ticho-house-hrb-gn-10-yrwslym",
+          "finding": "נקודת האתר תואמת לכתובת הרב אג״ן 10 בפער כארבעה מטרים בין שני הפינים; נקודות המסלול האחרות נשמרו בהיסטוריה."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Old-Jerusalem-Railway-Station",
+      "page_path": "01-Destination/Old-Jerusalem-Railway-Station.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Old-Jerusalem-Railway-Station",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "ebe5a418ef5dfa07a1ea3d1e4f5871dfa0857a23",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 53,
+      "site_location": {
+        "latitude": 31.7672159,
+        "longitude": 35.2242817,
+        "point_type": "address_reference",
+        "source_url": "https://il.near-place.com/the-first-station-david-remez-street-4-jerusalem/en",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://il.near-place.com/the-first-station-david-remez-street-4-jerusalem/en",
+          "supporting_source_url": "https://www.firststation.co.il/en/contact-us/",
+          "finding": "פין כתובת התחנה הראשונה בדוד רמז. המפעיל מציין בנפרד חניון עם כניסה מדרך חברון 31."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Israel-Museum",
+      "page_path": "01-Destination/Israel-Museum.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Israel-Museum",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "2d2a62d13b2e0e198a6b259985d3b60f7a2908f1",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 54,
+      "site_location": {
+        "latitude": 31.77229,
+        "longitude": 35.20325,
+        "point_type": "complex_reference",
+        "source_url": "https://mapcarta.com/32803460",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/32803460",
+          "note": "OSM way 44307909; museum complex reference.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Shrine-of-the-Book",
+      "page_path": "01-Destination/Shrine-of-the-Book.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Shrine-of-the-Book",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "058620267be53de51ac20d2f665fa941300050a6",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 55,
+      "site_location": {
+        "latitude": 31.77345,
+        "longitude": 35.20297,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/W136009915",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W136009915",
+          "note": "Named OSM museum building; nearby independent published reference 31.77333,35.20278 https://en.wikipedia.org/wiki/Shrine_of_the_Book; distant 31.77066,35.20167 not selected.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Second-Temple-Jerusalem-Model",
+      "page_path": "01-Destination/Second-Temple-Jerusalem-Model.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Second-Temple-Jerusalem-Model",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "96917c481240452c658ba0f8323c8a93b5ade0c0",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 56,
+      "site_location": {
+        "latitude": 31.77326,
+        "longitude": 35.20223,
+        "point_type": "exhibit_reference",
+        "source_url": "https://aroundus.com/p/172091138-model-of-jerusalem-in-2nd-temple-period",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://aroundus.com/p/172091138-model-of-jerusalem-in-2nd-temple-period",
+          "supporting_source_url": "https://www.imj.org.il/en/node/6594684",
+          "finding": "מיקום הדגם בתוך מוזיאון ישראל. אין ליצור הוראות הגעה בכביש אל הדגם."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Bible-Lands-Museum",
+      "page_path": "01-Destination/Bible-Lands-Museum.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Bible-Lands-Museum",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "4978d625d0e34700a0b2bfdaa5b91dc60a118672",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 57,
+      "site_location": {
+        "latitude": 31.77491,
+        "longitude": 35.20244,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/W216674312",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W216674312",
+          "note": "OSM way 216674312; museum building.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Museum-for-Islamic-Art",
+      "page_path": "01-Destination/Museum-for-Islamic-Art.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Museum-for-Islamic-Art",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "ce3d526e9daffbff0bac4d2f8a6ad253d3e1066e",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 58,
+      "site_location": {
+        "latitude": 31.7686,
+        "longitude": 35.21302,
+        "point_type": "attraction_reference",
+        "source_url": "https://mapcarta.com/N1731465814",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/N1731465814",
+          "note": "OSM node 1731465814; named museum, not route stop outside building.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Bloomfield-Science-Museum",
+      "page_path": "01-Destination/Bloomfield-Science-Museum.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Bloomfield-Science-Museum",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "8dfeaa5812286288705afd26b5f97784ddd738e5",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 59,
+      "site_location": {
+        "latitude": 31.7784,
+        "longitude": 35.20037,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/W216820829",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W216820829",
+          "supporting_source_url": "https://www.israel.com/he/businesses/jerusalem/museums/bloomfield-science-museum-jerusalem",
+          "finding": "מבנה המוזיאון. המקור השני מציג אותו מיפוי OSM; עוגן JWR-32 מדרום לו."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "National-Library-of-Israel",
+      "page_path": "01-Destination/National-Library-of-Israel.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/National-Library-of-Israel",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "31dd8664ef9cbeee144a6539bef8034f82c61253",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 60,
+      "site_location": {
+        "latitude": 31.77669,
+        "longitude": 35.20312,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/W1056806872",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W1056806872",
+          "note": "OSM way 1056806872; current new building near Knesset, not historic library at Mount Scopus; page confirms new building.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Knesset",
+      "page_path": "01-Destination/Knesset.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Knesset",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "83a5cbc76dbd8108fc19593d76f897b0233d958a",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 61,
+      "site_location": {
+        "latitude": 31.77647,
+        "longitude": 35.20542,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/28712084",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/28712084",
+          "note": "OSM way 551414758; parliament building reference.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Mount-Herzl",
+      "page_path": "01-Destination/Mount-Herzl.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Mount-Herzl",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "874230c2fa3392a323925bf47c7c4fa6df5bed60",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 62,
+      "site_location": {
+        "latitude": 31.77377,
+        "longitude": 35.18008,
+        "point_type": "plaza_reference",
+        "source_url": "https://mapcarta.com/W244544994",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W244544994",
+          "supporting_source_url": "https://www.herzl.org.il/index.php?cs=3104&dir=site&op=item&page=content",
+          "finding": "רחבת הר הרצל המשמשת נקודת ייחוס למתחם. שער המבקרים ומוזיאון הרצל הם מוקדים נפרדים."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Yad-Vashem",
+      "page_path": "01-Destination/Yad-Vashem.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Yad-Vashem",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "cc10da75f72fd79140ae20bd63849d6fe8672b7d",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 63,
+      "site_location": {
+        "latitude": 31.77408,
+        "longitude": 35.1752,
+        "point_type": "complex_reference",
+        "source_url": "https://mapcarta.com/W73989602",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W73989602",
+          "note": "OSM way 73989602; mapped museum compound, not visitor center or bus stop.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": true
+    },
+    {
+      "page_id": "Monastery-of-the-Cross",
+      "page_path": "01-Destination/Monastery-of-the-Cross.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Monastery-of-the-Cross",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "8847e075aecdabbcddb5f2c8518301e6cf3490bb",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 64,
+      "site_location": {
+        "latitude": 31.77202,
+        "longitude": 35.20825,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/28712088",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/28712088",
+          "supporting_source_url": "https://www.geonames.org/8183205/monastery-of-the-cross.html",
+          "finding": "נקודה בשטח המנזר היווני־אורתודוקסי. נבדקה התאמה למתחם ההיסטורי בעמק המצלבה."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Gazelle-Valley",
+      "page_path": "01-Destination/Gazelle-Valley.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Gazelle-Valley",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "4bad481fe4f4bd8e728fe61ff4104801cabefc59",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 65,
+      "site_location": {
+        "latitude": 31.76021,
+        "longitude": 35.19581,
+        "point_type": "area_reference",
+        "source_url": "https://mapcarta.com/W1248321427",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W1248321427",
+          "supporting_source_url": "https://www.gazelle-valley.com/צור-קשר/",
+          "finding": "נקודה בתוך שטח הפארק המסומן; פין משני דרומי ועוגן JWR-30 נשמרו. דף המפעיל מציע חיפוש ניווט לפי שם הפארק."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Jerusalem-Botanical-Gardens",
+      "page_path": "01-Destination/Jerusalem-Botanical-Gardens.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Jerusalem-Botanical-Gardens",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "00825f019573c0cc1f0a8bca6315236297acb618",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 66,
+      "site_location": {
+        "latitude": 31.7687306,
+        "longitude": 35.2000889,
+        "point_type": "area_reference",
+        "source_url": "https://www.wikidata.org/wiki/Q503498",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://www.wikidata.org/wiki/Q503498",
+          "supporting_source_url": "https://www.botanic.co.il/before-you-arrive/",
+          "finding": "נקודת הייחוס הגאוגרפית מתייחסת לגן האוניברסיטאי בגבעת רם. המפעיל מבחין בין שער האגם לבין ביתן מרגוליס; הבחירה תלויה בסוג הביקור."
+        }
+      },
+      "visitor_entrance": {
+        "status": "description_verified",
+        "point": null,
+        "description": "המפעיל מפריד בין שער האגם לביקור יום וביתן מרגוליס באירועים מסוימים.",
+        "source_url": "https://www.botanic.co.il/before-you-arrive/",
+        "checked_on": "2026-12-04"
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Armon-Hanatziv-Promenade",
+      "page_path": "01-Destination/Armon-Hanatziv-Promenade.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Armon-Hanatziv-Promenade",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "6ecd50d569115fd897a6d3b45ef751da7203cf0b",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 67,
+      "site_location": {
+        "latitude": 31.75567,
+        "longitude": 35.23442,
+        "point_type": "area_reference",
+        "source_url": "https://aroundus.com/p/10492382-armon-hanatziv-promenade",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://aroundus.com/p/10492382-armon-hanatziv-promenade",
+          "supporting_source_url": "https://commons.wikimedia.org/wiki/Category%3AArmon_Hanatziv_Promenade",
+          "finding": "פין אזורי לרצף הטיילות, תואם את נקודת קטגוריית המפות ב־Commons. קק״ל מתארת את מצפור האז, שמיקומו הנפרד דורש אימות לפני ניווט."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Underground-Prisoners-Museum",
+      "page_path": "01-Destination/Underground-Prisoners-Museum.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Underground-Prisoners-Museum",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "110a38d4a758aad51aee80766f8e08368ceb2381",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 69,
+      "site_location": {
+        "latitude": 31.78191,
+        "longitude": 35.22407,
+        "point_type": "building_reference",
+        "source_url": "https://www.israel.com/businesses/jerusalem/museums/underground-prisoners-museum-jerusalem",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://www.israel.com/businesses/jerusalem/museums/underground-prisoners-museum-jerusalem",
+          "supporting_source_url": "https://museums.mod.gov.il/sites/Jerusalem/Pages/maagar.aspx",
+          "finding": "המוזיאון במשעול הגבורה שבמגרש הרוסים. נקודת הכתובת המשנית במרחק קצר; הפין הרחוק ממאגר latitude.to נדחה."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Mount-Scopus-Viewpoint",
+      "page_path": "01-Destination/Mount-Scopus-Viewpoint.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Mount-Scopus-Viewpoint",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "e1595a51224bbb31e77280e3a3dba89f1a9b6eaf",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": 70,
+      "site_location": {
+        "latitude": 31.79194,
+        "longitude": 35.24681,
+        "point_type": "viewpoint_reference",
+        "source_url": "https://aroundus.com/p/7781132-mount-scopus-theatre",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://aroundus.com/p/7781132-mount-scopus-theatre",
+          "supporting_source_url": "https://bmfc.huji.ac.il/אתרי-תיירות-בקרבת-מקום",
+          "finding": "תיאטרון המעלות, התצפית המזרחית שהערך מתאר. פין זה אינו מכסה את נקודות המבט על העיר העתיקה במקומות אחרים בהר."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Armenian-Quarter",
+      "page_path": "01-Destination/Armenian-Quarter.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Armenian-Quarter",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "2ab030cb98e2f0c385e145967858760b770002fe",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": null,
+      "site_location": {
+        "latitude": 31.77502,
+        "longitude": 35.22908,
+        "point_type": "area_reference",
+        "source_url": "https://mapcarta.com/N2710783599",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/N2710783599",
+          "note": "OSM neighborhood node 2710783599; representative point.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Augusta-Victoria",
+      "page_path": "01-Destination/Augusta-Victoria.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Augusta-Victoria",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "2231f14e8e59dde24d6f1d43220e027906edec14",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": null,
+      "site_location": {
+        "latitude": 31.78667,
+        "longitude": 35.24917,
+        "point_type": "complex_reference",
+        "source_url": "https://en.wikipedia.org/wiki/Augusta_Victoria_Hospital",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://en.wikipedia.org/wiki/Augusta_Victoria_Hospital",
+          "note": "Compound reference, corroborated by first stop of tourism trail at 31.7872,35.249 https://www.enjoyjerusalem.org/explore/paths-and-trails/path/280; reject distant 31.78533,35.24283.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Beit-Avi-Chai",
+      "page_path": "01-Destination/Beit-Avi-Chai.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Beit-Avi-Chai",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "d9087ffe9f95dee865322ed3a83ad1f10f9c8a11",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": null,
+      "site_location": {
+        "latitude": 31.77739,
+        "longitude": 35.21587,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/W44298681",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W44298681",
+          "note": "OSM way 44298681, cultural centre building; preferred over theatre POI node 560652056 (31.77754,35.21589).",
+          "scope": "Published geographic reference; official operator corroborates identity/address, not exact coordinates or entrance.",
+          "official_source_url": "https://www.bac.org.il/en/about",
+          "additional_map_source": "https://mapcarta.com/N560652056"
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Christian-Quarter",
+      "page_path": "01-Destination/Christian-Quarter.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Christian-Quarter",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "e6c0f28b64b061c4e6dd6d7ab62d997fe7dd0d6f",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": null,
+      "site_location": {
+        "latitude": 31.77814,
+        "longitude": 35.22987,
+        "point_type": "area_reference",
+        "source_url": "https://mapcarta.com/N2710783597",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/N2710783597",
+          "note": "OSM neighborhood node 2710783597; representative point.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Ein-Lavan",
+      "page_path": "01-Destination/Ein-Lavan.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Ein-Lavan",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "0c1961538d9a183296bddeed5d6f8f76ec994ece",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": null,
+      "site_location": {
+        "latitude": 31.7497,
+        "longitude": 35.15954,
+        "point_type": "spring_reference",
+        "source_url": "https://mapcarta.com/28712214",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/28712214",
+          "supporting_source_url": "https://www.parks.org.il/article/h-morim-3/",
+          "finding": "נקודת ייחוס למעיין עין לבן. הפין החלופי כ־61 מטר דרומה נשמר כמועמד נפרד לבריכה; נדרש זיהוי לפני שימוש בו."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Friends-of-Zion-Museum",
+      "page_path": "01-Destination/Friends-of-Zion-Museum.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Friends-of-Zion-Museum",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "aa4ee641ad28d76933d92ab5855de990b9db2322",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": null,
+      "site_location": {
+        "latitude": 31.78013,
+        "longitude": 35.22018,
+        "point_type": "attraction_reference",
+        "source_url": "https://mapcarta.com/N4351586552",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/N4351586552",
+          "supporting_source_url": "https://fozmuseum.com/contact/",
+          "finding": "תואם לכתובת המוזיאון יוסף ריבלין 20 ולמקור הקואורדינטות הנוסף מ־R04."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Italian-Jewish-Art-Museum",
+      "page_path": "01-Destination/Italian-Jewish-Art-Museum.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Italian-Jewish-Art-Museum",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "10f62ce198e9843e81411d6d872b83f095059226",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": null,
+      "site_location": {
+        "latitude": 31.7804,
+        "longitude": 35.2186,
+        "point_type": "attraction_reference",
+        "source_url": "https://mapcarta.com/N560652021",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/N560652021",
+          "supporting_source_url": "https://www.aejm.org/members/umberto-nahon-museum-of-italian-jewish-art/",
+          "finding": "מוזיאון יהדות איטליה בהלל 25. איגוד המוזיאונים היהודיים באירופה מתעד את הכתובת."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Jerusalem-Bird-Observatory",
+      "page_path": "01-Destination/Jerusalem-Bird-Observatory.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Jerusalem-Bird-Observatory",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "973b7c0b0bfebd7e60483be6c77cae3149687ea0",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": null,
+      "site_location": {
+        "latitude": 31.77935,
+        "longitude": 35.20608,
+        "point_type": "area_reference",
+        "source_url": "https://mapcarta.com/W57259644",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W57259644",
+          "supporting_source_url": "https://natureisrael.org/jbo/",
+          "finding": "תחום הגן של התחנה לחקר ציפורים, סמוך לכנסת ברחוב רוטשילד לפי החברה להגנת הטבע."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Jerusalem-Theatre",
+      "page_path": "01-Destination/Jerusalem-Theatre.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Jerusalem-Theatre",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "3179bc9a6c7110a6a6512c4e97061b4fe5ccb756",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": null,
+      "site_location": {
+        "latitude": 31.76897,
+        "longitude": 35.21549,
+        "point_type": "building_reference",
+        "source_url": "https://mapcarta.com/W44285817",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W44285817",
+          "note": "OSM way 44285817, building reference.",
+          "scope": "Published geographic reference; official operator corroborates identity/address, not exact coordinates or entrance.",
+          "official_source_url": "https://www.jerusalem-theatre.co.il/eng/Accessible_entrances_to_the_theatre_halls"
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Jewish-Quarter",
+      "page_path": "01-Destination/Jewish-Quarter.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Jewish-Quarter",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "454d0fba51fcb814ecd10b939547010b25cfc7f5",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": null,
+      "site_location": {
+        "latitude": 31.77535,
+        "longitude": 35.23176,
+        "point_type": "area_reference",
+        "source_url": "https://mapcarta.com/N2710783598",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/N2710783598",
+          "note": "OSM neighborhood node 2710783598; representative point.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Lifta",
+      "page_path": "01-Destination/Lifta.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Lifta",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "66e90359e27de71d3a01fd3e3dfc5a4f84e3f0fa",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": null,
+      "site_location": {
+        "latitude": 31.79441,
+        "longitude": 35.19652,
+        "point_type": "spring_reference",
+        "source_url": "https://mapcarta.com/N13059953743",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/N13059953743",
+          "note": "OSM node 13059953743, natural=spring; representative spring for village-and-spring page; distinct from mapped ruins; corroborating published reference https://israelspot.com/spots/waters-of-nephtoah at 31.7944,35.1965 (lineage not established).",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Mishkenot-Shaananim",
+      "page_path": "01-Destination/Mishkenot-Shaananim.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Mishkenot-Shaananim",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "c9b8d86502d202386ee2568761c77ed78318eb13",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": null,
+      "site_location": {
+        "latitude": 31.7714,
+        "longitude": 35.22435,
+        "point_type": "area_reference",
+        "source_url": "https://aroundus.com/p/7779623-mishkenot-sha-ananim",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://aroundus.com/p/7779623-mishkenot-sha-ananim",
+          "supporting_source_url": "https://www.mishkenot.org.il/he/company/contact/main/",
+          "finding": "נקודת ייחוס למשכנות שאננים סמוך לשורת המבנים ההיסטוריים. המקור הרשמי מספק פרטי קשר למרכז התרבות; כניסה למבנה מסוים טעונה אימות."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Muslim-Quarter",
+      "page_path": "01-Destination/Muslim-Quarter.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Muslim-Quarter",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "35a505d2c636edd0c76f42a03a517e25feb70782",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": null,
+      "site_location": {
+        "latitude": 31.7813,
+        "longitude": 35.23289,
+        "point_type": "area_reference",
+        "source_url": "https://mapcarta.com/N2710783600",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/N2710783600",
+          "note": "OSM node 2710783600; neighborhood reference, not boundary or entrance.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Old-City",
+      "page_path": "01-Destination/Old-City.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Old-City",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "a48140c2a78258d0defd2465a49f54d7f98ac482",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": null,
+      "site_location": {
+        "latitude": 31.7777778,
+        "longitude": 35.2316667,
+        "point_type": "area_reference",
+        "source_url": "https://whc.unesco.org/en/list/148",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://whc.unesco.org/en/list/148",
+          "note": "UNESCO property 148rev coordinates N31 46 40 E35 13 54 converted to decimal; not entrance or centroid.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Russian-Compound",
+      "page_path": "01-Destination/Russian-Compound.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Russian-Compound",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "465bd7d0df2cf76b97f842b30fc3556ab6738e12",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": null,
+      "site_location": {
+        "latitude": 31.78137,
+        "longitude": 35.223,
+        "point_type": "area_reference",
+        "source_url": "https://mapcarta.com/N11933331820",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/N11933331820",
+          "note": "OSM suburb node 11933331820; representative point.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Safra-Square",
+      "page_path": "01-Destination/Safra-Square.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Safra-Square",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "3096f24d50f647563eb1599d084c2c57f1e580ca",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": null,
+      "site_location": {
+        "latitude": 31.78035,
+        "longitude": 35.22369,
+        "point_type": "area_reference",
+        "source_url": "https://mapcarta.com/W4709579",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://mapcarta.com/W4709579",
+          "note": "OSM way 4709579; named square reference.",
+          "scope": "Named published geographic reference point, not verified entrance, surveyed position or full independent corroboration."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "reused_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Supreme-Court-of-Israel",
+      "page_path": "01-Destination/Supreme-Court-of-Israel.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Supreme-Court-of-Israel",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "17819c9daea68af5b354806fdd9bc9a2eac0ab06",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": null,
+      "site_location": {
+        "latitude": 31.78083,
+        "longitude": 35.20361,
+        "point_type": "building_reference",
+        "source_url": "https://en.wikipedia.org/wiki/Supreme_Court_of_Israel_Building",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://en.wikipedia.org/wiki/Supreme_Court_of_Israel_Building",
+          "supporting_source_url": "https://aroundus.com/p/7777048-israeli-supreme-court",
+          "finding": "מיקום מבנה בית המשפט העליון בקריית הממשלה. כניסת מבקרים וסיורים דורשים אימות תפעולי מול הרשות השופטת."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    },
+    {
+      "page_id": "Tiferet-Israel-Synagogue",
+      "page_path": "01-Destination/Tiferet-Israel-Synagogue.md",
+      "site_url": "https://sagivba.github.io/my_jerusalem/01-Destination/Tiferet-Israel-Synagogue",
+      "repo_revision": {
+        "ref": "main",
+        "page_blob_sha": "784af13fc7f4e4a00743ed13d84d8283acc79aeb",
+        "draft": false,
+        "commit": "0868dbbdfcaa95c1bd67c47439d932955d1a7b68",
+        "location_like_frontmatter_fields": []
+      },
+      "selection_rank": null,
+      "site_location": {
+        "latitude": 31.775371,
+        "longitude": 35.232369,
+        "point_type": "building_reference",
+        "source_url": "https://www.outdooractive.com/en/poi/jerusalem/tiferet-yisrael-synagogue/807789152/",
+        "evidence": {
+          "checked_on": "2026-12-04",
+          "source_url": "https://www.outdooractive.com/en/poi/jerusalem/tiferet-yisrael-synagogue/807789152/",
+          "supporting_source_url": "https://architect-atlas.com/buildings/tiferet-yisrael-synagogue/",
+          "finding": "מיקום בית הכנסת ניסן ב״ק. יש ליישב תנאי ביקור עם המפעיל; פין מזוהה אחר מרוחק נשמר רק אם מופיע בחומרי המקור."
+        }
+      },
+      "visitor_entrance": {
+        "status": "unverified",
+        "point": null
+      },
+      "recommended_navigation": {
+        "status": "unverified",
+        "point": null
+      },
+      "research_status_v2": "newly_verified",
+      "additional_research_excluded": false
+    }
+  ]
+}
