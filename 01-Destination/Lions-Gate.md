@@ -1,4 +1,5 @@
 ---
+draft: true
 type: place
 name: Lions Gate
 name_he: "שער האריות"
