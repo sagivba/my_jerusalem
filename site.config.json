@@ -24,6 +24,10 @@
       "slug": "00-Index/Architecture"
     },
     {
+      "label": "מדריך ויטרוביוס",
+      "slug": "static/guides/vitruvius-jerusalem.html"
+    },
+    {
       "label": "טבע",
       "slug": "00-Index/Nature"
     }

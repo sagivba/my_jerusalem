@@ -7,6 +7,7 @@ tags: [index, architecture]
 
 העיר היא גם ספר בנייה פתוח: האבן, הפתח והקיר מאפשרים להבין כיצד אנשים בנו וחיו כאן. ערכי המדור מתווספים בהדרגה.
 
+- [ירושלים בעיניו של ויטרוביוס — מדריך מאויר](https://sagivba.github.io/my_jerusalem/static/guides/vitruvius-jerusalem.html)
 - [[Jerusalem-Stone|האבן הירושלמית]]
 - [[Traditional-Stone-Dressing|סיתות אבן מסורתי]]
 - [[Traditional-Stone-Walls|קירות אבן מסורתיים]]

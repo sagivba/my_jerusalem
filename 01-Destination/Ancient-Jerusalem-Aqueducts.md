@@ -26,8 +26,13 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 **שימו לב:** במקטע שמוסדר לביקור בחנו את הרוחב, את חיפוי התעלה ואת הכיוון שלה ביחס לקו הגובה. רכס יכול להסביר מדוע האמה מתארכת הרבה מעבר למרחק האווירי. יש להישאר במעברים מוסדרים ולבדוק מראש את הגישה למקטע המסוים.
 
+## בעיניו של ויטרוביוס
+
+במנהרת ארמון הנציב, קטע של האמה התחתונה שתוארך למאה הראשונה לפנה״ס, החציבה ברכס אפשרה לשמור על תוואי להולכת מים בכוח הכבידה. כך אפשר להבין את הצורך בפילוס ובבקרת השיפוע שעליהם כתב ויטרוביוס. כלי המדידה ששימשו את החוצבים אינם ידועים. להרחבה ראו את [פילוס והולכת מים](https://sagivba.github.io/my_jerusalem/static/guides/vitruvius-jerusalem.html#lower-aqueduct).
+
 ## מקורות
 
 - [The Aqueducts and Water Supply of Ancient Jerusalem, Groundwater, 2025](https://doi.org/10.1111/gwat.70000) — סקירת המערכת ומקורות קודמים
 - [UNESCO Tentative Lists, Jerusalem water system: Qanat es-Sabeel](https://whc.unesco.org/en/tentativelists/6958/) — רכיבים, תוואים ותחזוקה; מסמך מועמדות
 - [משרד החוץ, חשיפת מקטע האמה התחתונה ליד רמת רחל, 11.10.2026](https://www.gov.il/en/pages/section-of-jerusalem-s-aqueduct-uncovered-in-archaeological-excavations-near-ramat-rachel-11-oct-2026) — הודעת גילוי הכוללת דברי מנהלי החפירה; ממתינים לדוח מחקרי מלא
+- [גבריאלה ביז׳ובסקי, מטבעות ממנהרת ארמון הנציב](https://publications.iaa.org.il/atiqot/vol90/iss1/11/) — תיארוך בניית המנהרה לפי המטבעות מתעלת היסוד.
