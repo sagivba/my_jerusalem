@@ -641,3 +641,21 @@
 :root[saved-theme="dark"] .page #quartz-body .center .atlas-category .route-index .atlas-route-access-icon {
   color: #ff8290;
 }
+
+
+.page #quartz-body .center .atlas-route-access-notice {
+  border: 1px solid var(--atlas-border);
+  border-inline-start: 3px solid #a51828;
+  border-radius: 0.4rem;
+  margin-block: 0.6rem 0.9rem;
+  padding: 0.55rem 0.8rem;
+  background-color: var(--light);
+
+  strong { color: #a51828; }
+  p { margin-block: 0.2rem 0; }
+}
+
+:root[saved-theme="dark"] .page #quartz-body .center .atlas-route-access-notice {
+  border-inline-start-color: #ff8290;
+  strong { color: #ff8290; }
+}
