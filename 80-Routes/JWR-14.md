@@ -4,6 +4,7 @@ type: route
 name: Muslim Quarter Markets and Institutions
 name_he: 'הרובע המוסלמי: שוק, מדרסות ומים'
 route_id: JWR-14
+route_access_notice: true
 route_summary: |
   ברובע המוסלמי אפשר ללמוד כיצד שווקים, מוסדות לימוד והקדשים דתיים השתלבו בחיי היומיום של העיר.
 
