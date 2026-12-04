@@ -3,6 +3,8 @@ import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
 import type { QuartzComponent } from "./quartz/components/types"
 import { AtlasPageHeading, AtlasPlaceAccessNotice, AtlasRouteAccessNotice, AtlasRouteSummary, isAtlasRoute } from "./quartz/components/atlasPages"
+import CityMap from "./quartz/components/CityMap"
+import { jerusalemMap } from "./quartz/components/jerusalemMap"
 import siteConfig from "./site.config.json"
 
 const travelExplorer = Component.Explorer({
@@ -63,6 +65,7 @@ export const defaultContentPageLayout: PageLayout = {
     Component.TagList(),
     RouteTableOfContents,
     Component.RouteMap(),
+    CityMap(jerusalemMap),
   ],
   left: [travelExplorer],
   right: [

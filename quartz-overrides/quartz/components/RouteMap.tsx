@@ -2,7 +2,7 @@ import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } fro
 import style from "./styles/routeMap.scss"
 import { resolveRelative } from "../util/path"
 // @ts-expect-error Quartz loads inline client scripts as strings.
-import script from "./scripts/routeMap.inline"
+import script from "./scripts/maps.inline"
 
 type MapPoint = { lat: number; lon: number }
 type MapStop = MapPoint & { page?: string; label: string; via?: MapPoint[] }

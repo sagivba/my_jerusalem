@@ -32,3 +32,9 @@ PowerShell:
 
 
 Permanent version pin: `QUARTZ_VERSION`. `QUARTZ_VERSION` in the environment can override it for one validation run.
+
+## מפה אינטראקטיבית
+
+הרכיב `CityMap` מציג מפת עיר ומפות קומפקטיות לפי הגדרות העיר שמועברות אליו ב־`quartz.layout.ts`. לשימוש ברומא או ב־Template V2, העבירו את הרכיב, סגנונותיו וקוד המפות המשותף, והחליפו את המתאם `jerusalemMap.ts` בנתוני העיר ובדף המפה שלה.
+
+סקריפטי ההכנה מעתיקים את נתוני ירושלים המאומתים אל סביבת הבנייה. הרכיב משלב רשומות שתואמות לדפים ש־Quartz מפרסם. הקואורדינטות להצגה מגיעות מ־`site_location`. המתאם מקבל יעדי ניווט מפורשים מתוך `recommended_navigation` ומשאיר את תיאורי הכניסה כטקסט.

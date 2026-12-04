@@ -21,6 +21,7 @@ if ($NeedsClone) {
 
 Copy-Item (Join-Path $Root 'quartz-overrides\*') $Runtime -Recurse -Force
 Copy-Item (Join-Path $Root 'site.config.json') (Join-Path $Runtime 'site.config.json') -Force
+Copy-Item (Join-Path $Root 'content-planning/audits/GEOGRAPHIC-RESEARCH/MY_JERUSALEM_GEOGRAPHIC_VERIFIED_PLACES.json') (Join-Path $Runtime 'city-map-data.json') -Force
 
 # Apply the Hebrew UI fixes to the pinned upstream sources, including on repeat builds.
 $HebrewUiPatch = Join-Path $Root 'quartz-overrides/patches/hebrew-ui.patch'
