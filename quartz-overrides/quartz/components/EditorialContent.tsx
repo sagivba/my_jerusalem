@@ -178,7 +178,14 @@ function KnowledgeCatalog(props: QuartzComponentProps) {
             <h2 id={id}>{title}</h2>
             <ul class="knowledge-entries">
               {notes.sort((left, right) => noteTitle(left).localeCompare(noteTitle(right), "he")).map((note) => (
-                <li><a href={resolveRelative(atlasSlugs.knowledge, note.slug)}>{noteTitle(note)}</a></li>
+                <li>
+                  <a href={resolveRelative(atlasSlugs.knowledge, note.slug)}>{noteTitle(note)}</a>
+                  {typeof note.frontmatter?.place_access_notice === "string" &&
+                    note.frontmatter.place_access_notice.trim() !== "" && (
+                      <span class="atlas-place-access-icon" role="img" aria-label="בדיקת גישה לפני היציאה"
+                        title="בדיקת גישה לפני היציאה">!</span>
+                    )}
+                </li>
               ))}
             </ul>
           </section>

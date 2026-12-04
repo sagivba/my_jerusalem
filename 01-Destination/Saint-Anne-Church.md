@@ -1,5 +1,7 @@
 ---
 type: place
+place_access_notice: >-
+  הכניסה לאתר היא ברחוב שער האריות. אם אתם מתכננים להגיע דרך השער, בדקו באותו יום את תנאי המעבר, במיוחד סביב תפילות יום שישי, ופעלו לפי הנחיות המשטרה במקום.
 name: Saint Anne Church and Pools of Bethesda
 name_he: "כנסיית סנט אנה ובריכות בית חסדא"
 city: Jerusalem
