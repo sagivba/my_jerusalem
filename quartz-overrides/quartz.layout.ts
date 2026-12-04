@@ -9,8 +9,23 @@ import siteConfig from "./site.config.json"
 
 const travelExplorer = Component.Explorer({
   title: siteConfig.explorerTitle,
-  // Quartz serializes this callback for the browser, so it cannot close over siteConfig.
+  // Quartz serializes these callbacks for the browser, so they cannot close over local variables.
   filterFn: (node) => !["tags", "Templates", "assets"].includes(node.slugSegment),
+  // Sort by the original names before applying the Hebrew display labels.
+  order: ["filter", "sort", "map"],
+  mapFn: (node) => {
+    if (!node.isFolder) return
+    const labels: Record<string, string> = {
+      "00-Index/index": "מדריכי האתר",
+      "01-Destination/index": "אתרים ומקומות",
+      "02-Day-Trips/index": "טיולי יום מחוץ לעיר",
+      "60-Nature/index": "טבע ונוף",
+      "70-People/index": "אישים ודמויות",
+      "80-Routes/index": "מסלולי הליכה",
+    }
+    const label = labels[node.slug]
+    if (label) node.displayName = label
+  },
 })
 
 const breadcrumbs = Component.Breadcrumbs({
