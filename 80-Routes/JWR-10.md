@@ -1,5 +1,5 @@
 ---
-draft: false
+draft: true
 type: route
 name: Musrara and the Seam
 name_he: מוסררה וקווי התפר

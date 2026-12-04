@@ -1,4 +1,5 @@
 ---
+draft: true
 type: place
 name: Musrara
 name_he: "מוסררה"
