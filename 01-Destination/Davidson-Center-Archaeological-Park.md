@@ -34,6 +34,10 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 המדרגות שקשת רובינסון נשאה נועדו לחבר את הרחוב למפלס הרחבה. הצורך לעבור בין שני המפלסים מסביר את תפקיד הקשת וממחיש את דרישת השימושיות של ויטרוביוס. מערכת הגישה שייכת למפעל שהחל בימי הורדוס. מועד השלמתה נותר מסויג. להרחבה ראו את [עקרון השימושיות](https://sagivba.github.io/my_jerusalem/static/guides/vitruvius-jerusalem.html#robinson-arch).
 
+![שחזור קשת רובינסון ומדרגות העלייה להר הבית, עם תקריב של אבני הטריז וחתך מפלסים](../assets/images/explainers/vitruvius-jerusalem-robinson-reconstruction.webp)
+
+*האיור מציג שחזור פרשני של מערכת המדרגות שקישרה בין הרחוב למפלס הר הבית. הגדלת אבני הטריז ממחישה כיצד הקשת העבירה את העומס אל התמיכות.*
+
 ## מקורות
 
 - [IAA, Baruch, Rom et al., Jerusalem, the Old City, the Archaeological Park (A-9477), 2026](https://publications.iaa.org.il/ha-esi/vol138/iss1/3/) — חפירות 2019–2023, שלבים ותעלת ניקוז

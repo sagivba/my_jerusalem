@@ -2420,11 +2420,18 @@ generated_editorial_illustrations:
     dimensions: [1300, 975]
     verification_date: "2026-12-04"
   - page: "quartz-overrides/quartz/static/guides/vitruvius-jerusalem.html"
-    file: "assets/images/explainers/vitruvius-jerusalem-arch.webp"
-    creator: "Generated with ChatGPT for My Jerusalem"
-    permission: "Project-requested illustration; publication authorized by site owner"
-    description: "Schematic exploded view of a masonry arch and its supports; not a measured drawing or reconstruction"
-    dimensions: [1300, 975]
+    file: "assets/images/explainers/vitruvius-jerusalem-robinson-reconstruction.webp"
+    creator: "Illustration supplied by the site owner"
+    permission: "Publication authorized by site owner"
+    description: "Interpretive reconstruction of Robinson’s Arch and the Temple Mount staircase, with an arch detail and schematic section"
+    dimensions: [1536, 1024]
+    verification_date: "2026-12-04"
+  - page: "01-Destination/Davidson-Center-Archaeological-Park.md"
+    file: "assets/images/explainers/vitruvius-jerusalem-robinson-reconstruction.webp"
+    creator: "Illustration supplied by the site owner"
+    permission: "Publication authorized by site owner"
+    description: "Interpretive reconstruction of Robinson’s Arch and the Temple Mount staircase, with an arch detail and schematic section"
+    dimensions: [1536, 1024]
     verification_date: "2026-12-04"
   - page: "quartz-overrides/quartz/static/guides/vitruvius-jerusalem.html"
     file: "assets/images/explainers/vitruvius-jerusalem-aqueduct.webp"
