@@ -4,6 +4,7 @@ type: route
 name: Via Dolorosa and Pilgrimage
 name_he: 'ויה דולורוזה: גאוגרפיה של מסורת'
 route_id: JWR-18
+route_access_notice: true
 route_summary: |
   נתחיל בשער האריות, שער בחומה העות'מאנית, ונמשיך אל מתחם כנסיית סנט אנה ובריכות בית חסדא, מקום שבו נפגשים שרידים של מערכות מים ומסורות נוצריות.
 
