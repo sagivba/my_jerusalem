@@ -4,6 +4,7 @@ import { isAtlasCategory } from "./atlasPages"
 import type { QuartzComponent, QuartzComponentProps } from "./types"
 import { FullSlug, resolveRelative } from "../util/path"
 import { atlasSlugs, noteTitle, publicAtlas, routeIsPreview, routeStopCount } from "./atlasData"
+import { jerusalemMap } from "./jerusalemMap"
 import styles from "./styles/editorialContent.scss"
 
 const OriginalContent = Content()
@@ -78,6 +79,7 @@ function EditorialHome({ allFiles }: QuartzComponentProps) {
           <div class="atlas-actions">
             <a class="atlas-button" href={href(atlasSlugs.routes)}>בחרו מסלול הליכה</a>
             <a class="atlas-button atlas-button-alt" href={href(atlasSlugs.places)}>גלו מקומות ושכונות</a>
+            <a class="atlas-button atlas-button-alt" href={href(jerusalemMap.slug)}>{jerusalemMap.title}</a>
             <a class="atlas-button atlas-button-alt" href="./history-timeline.html" data-router-ignore="true">ירושלים לאורך ההיסטוריה — מסע בין התקופות · Beta</a>
           </div>
         </div>

@@ -24,6 +24,7 @@ fi
 
 cp -R "$ROOT/quartz-overrides/." "$RUNTIME/"
 cp "$ROOT/site.config.json" "$RUNTIME/site.config.json"
+cp "$ROOT/content-planning/audits/GEOGRAPHIC-RESEARCH/MY_JERUSALEM_GEOGRAPHIC_VERIFIED_PLACES.json" "$RUNTIME/city-map-data.json"
 
 # Apply the Hebrew UI fixes to the pinned upstream sources, including on repeat builds.
 HEBREW_UI_PATCH="$ROOT/quartz-overrides/patches/hebrew-ui.patch"
