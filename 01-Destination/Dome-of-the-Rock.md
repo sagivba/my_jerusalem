@@ -1,5 +1,7 @@
 ---
 type: place
+place_access_notice: >-
+  כיפת הסלע נמצאת בתוך מתחם הר הבית. הביקור למבקרים שאינם מוסלמים הוא ברחבה, והתצפית על המבנה היא מבחוץ. הגישה לרחבה היא דרך שער המוגרבים ובכפוף להסדרי הביקור.
 name: Dome of the Rock
 name_he: "כיפת הסלע"
 name_local: "قبة الصخرة"
@@ -38,3 +40,4 @@ recheck_before_visit: [גישה למתחם, מגבלות ביקור]
 - [Elizabeth Macaulay, Smarthistory, תכנית המבנה ותולדותיו](https://smarthistory.org/the-dome-of-the-rock-qubbat-al-sakhra/)
 - [Ana Botchkareva, The Metropolitan Museum of Art, כיפת הסלע](https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/where-in-the-world/posts/dome-of-the-rock)
 - [מוזיאון ישראל, הקרמיקה הירושלמית וחיפוי כיפת הסלע](https://www.imj.org.il/en/exhibitions/glimpse-paradise)
+- [מידע למבקר בהר הבית, אתר התיירות של ירושלים](https://www.itraveljerusalem.com/he/attraction/temple-mount)

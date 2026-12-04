@@ -1,5 +1,7 @@
 ---
 type: place
+place_access_notice: >-
+  המסגד נמצא בתוך מתחם הר הבית. לפי אתר התיירות של ירושלים, הביקור למבקרים שאינם מוסלמים הוא ברחבה, והמבט על המסגד הוא מבחוץ. בררו את הסדרי הכניסה לרחבה לפני היציאה.
 name: Al-Aqsa Mosque / Al-Qibli Mosque
 name_he: "מסגד אל־אקצא (אל־ג׳אמע אל־קיבלי)"
 name_local: "الجامع القبلي"
@@ -48,3 +50,4 @@ recheck_before_visit: [גישה למתחם, מגבלות ביקור]
 - [The Metropolitan Museum of Art, ירושלים של ימי הביניים](https://www.metmuseum.org/exhibitions/listings/2016/jerusalem/exhibition-galleries)
 - [נאסר ח׳וסרו, ספר המסעות — פנים מסגד אל־אקצא ב־1047](https://avande1.sites.luc.edu/jerusalem/sources/nasir.htm) (תרגום היסטורי, 1893).
 - [נאסר ח׳וסרו, ספר המסעות, סעיף 32, תיאור אולם אל־אקצא (פרסית)](https://ganjoor.net/naserkhosro/safarname/sh32)
+- [מידע למבקר בהר הבית, אתר התיירות של ירושלים](https://www.itraveljerusalem.com/he/attraction/temple-mount)

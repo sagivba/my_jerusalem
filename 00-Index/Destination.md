@@ -52,9 +52,9 @@ tags: [index, destination]
 - [[Muslim-Quarter|הרובע המוסלמי]]
 - [[Christian-Quarter|הרובע הנוצרי]]
 - [[Armenian-Quarter|הרובע הארמני]]
-- [[Temple-Mount|הר הבית / אל־חרם א־שריף]]
-- [[Dome-of-the-Rock|כיפת הסלע]]
-- [[Al-Aqsa-Mosque|מסגד אל־אקצא]]
+- [[Temple-Mount|הר הבית / אל־חרם א־שריף]] <span class="atlas-place-access-icon" role="img" aria-label="בדיקת גישה לפני היציאה" title="בדיקת גישה לפני היציאה">!</span>
+- [[Dome-of-the-Rock|כיפת הסלע]] <span class="atlas-place-access-icon" role="img" aria-label="בדיקת גישה לפני היציאה" title="בדיקת גישה לפני היציאה">!</span>
+- [[Al-Aqsa-Mosque|מסגד אל־אקצא]] <span class="atlas-place-access-icon" role="img" aria-label="בדיקת גישה לפני היציאה" title="בדיקת גישה לפני היציאה">!</span>
 - [[Cardo|הקארדו]]
 - [[Hurva-Synagogue|בית הכנסת החורבה]]
 - [[Tiferet-Israel-Synagogue|בית הכנסת תפארת ישראל]]
@@ -72,8 +72,8 @@ tags: [index, destination]
 - [[Mamluk-Architecture|מדרסות ומבני ציבור ממלוכיים]]
 - [[Goldsmiths-Market|שוק הצורפים]]
 - [[Mughrabi-Quarter|שכונת המוגרבים]]
-- [[Via-Dolorosa|ויה דולורוזה]]
-- [[Saint-Anne-Church|כנסיית סנט אנה ובריכות בית חסדא]]
+- [[Via-Dolorosa|ויה דולורוזה]] <span class="atlas-place-access-icon" role="img" aria-label="בדיקת גישה לפני היציאה" title="בדיקת גישה לפני היציאה">!</span>
+- [[Saint-Anne-Church|כנסיית סנט אנה ובריכות בית חסדא]] <span class="atlas-place-access-icon" role="img" aria-label="בדיקת גישה לפני היציאה" title="בדיקת גישה לפני היציאה">!</span>
 - [[Church-of-the-Redeemer|כנסיית הגואל]]
 - [[Saint-James-Cathedral|קתדרלת שני הקדושים יעקב]]
 - [[Western-Wall|הכותל המערבי]]
@@ -93,7 +93,7 @@ tags: [index, destination]
 - [[Western-Wall-Tunnels|מנהרות הכותל]]
 - [[Ancient-Jerusalem-Aqueducts|אמות המים הקדומות לירושלים]]
 - [[Solomons-Pools|בריכות שלמה ומערכת אספקת המים האזורית]]
-- [[Zedekiah-Cave|מערת צדקיהו]]
+- [[Zedekiah-Cave|מערת צדקיהו]] <span class="atlas-place-access-icon" role="img" aria-label="בדיקת גישה לפני היציאה" title="בדיקת גישה לפני היציאה">!</span>
 - [[Tombs-of-the-Kings|קברי המלכים]]
 - [[Absaloms-Pillar|יד אבשלום]]
 - [[Zechariahs-Tomb|קבר זכריה]]

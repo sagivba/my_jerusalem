@@ -1,5 +1,7 @@
 ---
 type: place
+place_access_notice: >-
+  ביקור ברחבה כפוף לשעות ולבדיקה ביטחונית. כניסת מבקרים שאינם מוסלמים היא דרך שער המוגרבים, סמוך לרחבת הכותל. בררו מראש את הסדרי הגישה למועד הביקור ופעלו לפי ההנחיות במקום.
 name: Temple Mount / Haram al-Sharif
 name_he: "הר הבית / אל־חרם א־שריף"
 name_local: "الحرم الشريف"
@@ -48,3 +50,4 @@ recheck_before_visit: [גישה, מגבלות ביקור, הסדרים עדכנ�
 - [בית המלוכה ההאשמי, תפקידה של ירדן במקומות הקדושים](https://www.rhc.jo/en/the-hashemite-custodianship-of-islamic-and-christian-holy-sites-in-jerusalem)
 - [Congressional Research Service, רקע למסגרת הניהול והסטטוס קוו](https://www.everycrsreport.com/files/2022-06-15_RL33476_5eda2d5485bee50781186ef70ccb317c77142deb.html)
 - [משנה, מידות ב, ב — סדר ההקפה והפנייה לאבל](https://www.jtsa.edu/torah/middot-22/) (לשון המשנה).
+- [מידע למבקר בהר הבית, אתר התיירות של ירושלים](https://www.itraveljerusalem.com/he/attraction/temple-mount)

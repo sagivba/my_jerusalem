@@ -1,5 +1,7 @@
 ---
 type: place
+place_access_notice: >-
+  פתח המערה נמצא בין שער שכם לשער הפרחים. לפני היציאה בדקו את הגישה לרחוב הסמוך לחומה ואת שעות הביקור מול מפעיל המערה, במיוחד בימי שישי. בעת התקהלות פעלו לפי הנחיות המשטרה במקום.
 name: Zedekiah Cave
 name_he: "מערת צדקיהו"
 city: Jerusalem
@@ -36,3 +38,4 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 - [זלינגר, רשות העתיקות, דוח 2012](https://hadashot.iaa.org.il/report_detail_eng.aspx?id=2064) — חפירת ניסיון, שימושים מאוחרים ומגבלות תיארוך
 - [זלינגר, רשות העתיקות, דוח 2013](https://hadashot.iaa.org.il/Report_Detail_Eng.aspx?id=5450) — חפירת הצלה
 - [Lewy, 2006, Geological and religious factors for subsurface quarrying](https://doi.org/10.1002/gea.20104) — השערה גאולוגית־היסטורית
+- [מיקום הכניסה, החברה לפיתוח מזרח ירושלים](https://www.pami.co.il/en/attractions/zedekiahs-cave/)
