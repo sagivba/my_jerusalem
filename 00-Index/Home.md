@@ -14,6 +14,7 @@ tags: [index]
 
 **[ירושלים לאורך ההיסטוריה — מסע בין התקופות](../history-timeline.html)** (Beta)
 
+- [ירושלים בעיניו של ויטרוביוס — מדריך מאויר](https://sagivba.github.io/my_jerusalem/static/guides/vitruvius-jerusalem.html)
 - [[Destination|ירושלים: מקומות ושכונות]]
 - [[Architecture|אדריכלות ושיטות בנייה]]
 - [[Nature|טבע בירושלים]]

@@ -2412,3 +2412,24 @@ generated_editorial_illustrations:
     permission: "Project-requested illustration; publication authorized by site owner"
     description: "Schematic exploded view of a typical tower windmill, not a measured drawing or reconstruction"
     dimensions: [1122, 1402]
+  - page: "quartz-overrides/quartz/static/guides/vitruvius-jerusalem.html"
+    file: "assets/images/explainers/vitruvius-jerusalem-retaining-wall.webp"
+    creator: "Generated with ChatGPT for My Jerusalem"
+    permission: "Project-requested illustration; publication authorized by site owner"
+    description: "Schematic exploded view of a retaining wall, fill and platform; not a measured drawing or reconstruction"
+    dimensions: [1400, 868]
+    verification_date: "2026-12-04"
+  - page: "quartz-overrides/quartz/static/guides/vitruvius-jerusalem.html"
+    file: "assets/images/explainers/vitruvius-jerusalem-arch.webp"
+    creator: "Generated with ChatGPT for My Jerusalem"
+    permission: "Project-requested illustration; publication authorized by site owner"
+    description: "Schematic exploded view of a masonry arch and its supports; not a measured drawing or reconstruction"
+    dimensions: [1400, 868]
+    verification_date: "2026-12-04"
+  - page: "quartz-overrides/quartz/static/guides/vitruvius-jerusalem.html"
+    file: "assets/images/explainers/vitruvius-jerusalem-aqueduct.webp"
+    creator: "Generated with ChatGPT for My Jerusalem"
+    permission: "Project-requested illustration; publication authorized by site owner"
+    description: "Schematic exploded view of a gravity-fed channel through a ridge; not a measured drawing or reconstruction"
+    dimensions: [1400, 868]
+    verification_date: "2026-12-04"

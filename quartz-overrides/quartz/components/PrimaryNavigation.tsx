@@ -31,7 +31,8 @@ const PrimaryNavigation: QuartzComponent = ({ cfg, fileData }: QuartzComponentPr
         <ul id="primary-navigation-items">
           {siteConfig.navigation.map(({ label, slug }) => (
             <li>
-              <a href={href(slug as FullSlug)} class="internal"
+              <a href={href(slug as FullSlug)} class={slug.endsWith(".html") ? undefined : "internal"}
+                data-router-ignore={slug.endsWith(".html") ? "true" : undefined}
                 aria-current={current === slug ? "page" : undefined}>
                 {label}
               </a>
