@@ -1,4 +1,5 @@
 ---
+draft: true
 type: place
 name: Museum on the Seam
 name_he: "מוזיאון על התפר"

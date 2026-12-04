@@ -2,7 +2,7 @@ import { h } from "preact"
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
 import type { QuartzComponent } from "./quartz/components/types"
-import { AtlasPageHeading, AtlasRouteSummary, isAtlasRoute } from "./quartz/components/atlasPages"
+import { AtlasPageHeading, AtlasPlaceAccessNotice, AtlasRouteAccessNotice, AtlasRouteSummary, isAtlasRoute } from "./quartz/components/atlasPages"
 import siteConfig from "./site.config.json"
 
 const travelExplorer = Component.Explorer({
@@ -55,6 +55,8 @@ export const defaultContentPageLayout: PageLayout = {
     breadcrumbs,
     AtlasPageHeading,
     Component.ArticleTitle(),
+    AtlasRouteAccessNotice,
+    AtlasPlaceAccessNotice,
     AtlasRouteSummary,
     Component.VisitStatus(),
     Component.ContentMeta({ showComma: false }),

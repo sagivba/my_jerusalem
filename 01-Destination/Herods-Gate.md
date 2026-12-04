@@ -1,4 +1,5 @@
 ---
+draft: true
 type: place
 name: Herod's Gate
 name_he: "שער הפרחים"

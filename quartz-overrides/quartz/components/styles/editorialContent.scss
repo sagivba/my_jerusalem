@@ -443,6 +443,18 @@
     text-underline-offset: 0.2em;
   }
 
+  .atlas-route-access-icon {
+    display: inline-grid;
+    place-items: center;
+    inline-size: 1.3rem;
+    block-size: 1.3rem;
+    margin-inline-start: 0.35rem;
+    flex: none;
+    color: #a51828;
+
+    svg { inline-size: 100%; block-size: 100%; }
+  }
+
   .atlas-route-row-meta {
     display: inline-flex;
     flex-wrap: wrap;
@@ -624,3 +636,44 @@
   .atlas-elevation-profile > details { display: none; }
   .atlas-elevation-profile:has(details[open]) > p { display: block; }
 }
+
+
+:root[saved-theme="dark"] .page #quartz-body .center .atlas-category .route-index .atlas-route-access-icon {
+  color: #ff8290;
+}
+
+
+.page #quartz-body .center .atlas-route-access-notice {
+  border: 1px solid var(--atlas-border);
+  border-inline-start: 3px solid #a51828;
+  border-radius: 0.4rem;
+  margin-block: 0.6rem 0.9rem;
+  padding: 0.55rem 0.8rem;
+  background-color: var(--light);
+
+  strong { color: #a51828; }
+  p { margin-block: 0.2rem 0; }
+}
+
+:root[saved-theme="dark"] .page #quartz-body .center .atlas-route-access-notice {
+  border-inline-start-color: #ff8290;
+  strong { color: #ff8290; }
+}
+
+
+.atlas-place-access-icon {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 1.1em;
+  block-size: 1.1em;
+  margin-inline-start: 0.35em;
+  vertical-align: 0.02em;
+  box-sizing: border-box;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  color: #a51828;
+  font-weight: 800;
+  line-height: 1;
+}
+
+:root[saved-theme="dark"] .atlas-place-access-icon { color: #ff8290; }

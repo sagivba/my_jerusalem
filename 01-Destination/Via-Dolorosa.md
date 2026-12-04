@@ -1,5 +1,7 @@
 ---
 type: place
+place_access_notice: >-
+  הדרך המקובלת לתחילת המסלול עוברת באזור שער האריות. אם אתם מגיעים דרך השער, בדקו מראש את תנאי המעבר, במיוחד סביב תפילות יום שישי. אם יש התקהלות או שינוי בגישה, פעלו לפי הנחיות המשטרה במקום.
 name: Via Dolorosa
 name_he: "ויה דולורוזה"
 city: Jerusalem
@@ -56,3 +58,4 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 - [Terra Sancta Museum — ארבע־עשרה התחנות](https://www.terrasanctamuseum.org/en/discover-more/the-fourteen-stations-of-the-sorrowful-way/) — תיעוד התחנות, הבנייה והמסורות הפרנציסקניות
 - [Jerome Murphy-O'Connor — Tracing the Via Dolorosa, Oxford, 2012](https://doi.org/10.1093/acprof:oso/9780199642021.003.0006) — תקציר מאונדקס לפרק מחקרי על היסטוריית המסלול והבעיה הטופוגרפית; העמוד הישיר לא נפתח
 - [Biblical Archaeology Society — OnSite: The Via Dolorosa](https://www.biblicalarchaeology.org/media/video/onsite-via-dolorosa/) — הקשר היסטורי לשינויים במסלול
+- [מידע על הגישה לעיר העתיקה, אתר התיירות של ירושלים](https://www.itraveljerusalem.com/he/article/tourist-information-old-city)

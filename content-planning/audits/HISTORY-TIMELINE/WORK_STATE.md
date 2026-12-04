@@ -26,3 +26,9 @@ Quartz v4.5.0 built twice with concurrency 1. On both builds the standalone outp
 All 36 same-site links in the built timeline resolved. Chromium 158 checked the full page at 320, 390, 768 and 1280 px in both light and dark mode. All six added images rendered in each size/theme combination using the downloaded source bytes. With image requests deliberately blocked, the illustration or map placeholder appeared in each case. The test also exercised the period panels, table of contents and theme toggle. No horizontal document overflow or JavaScript exceptions were detected.
 
 A direct browser check at 390 px in light mode loaded all six additions. Wikimedia rate-limited some repeated live requests during QA. The existing Cotton Market image returned HTTP 429 on refetch and used the fallback during the direct browser check. The branch retains external delivery and the established fallback.
+
+## Synchronization with current main · 2026-12-04
+
+The PR's HTML changes overlapped newer edits to the timeline. Ported only the thirteen media and credit replacements onto main at `31224c1`; reversing those replacements reproduces main's original HTML byte for byte, preserving the expanded Bronze Age hall and later link removals. The 1858 map retains its existing position in the map comparison after the Madaba exhibit.
+
+Reopened all six source pages and decoded all six media responses (HTTP 200). Two consecutive Quartz builds passed, with the standalone output matching the source and linked from the homepage. Checked all internal timeline links and fragment IDs. Chromium rendered all six assets at 320, 390, 768 and 1440 pixels using the retrieved source bytes. Blocking image requests at 390 pixels confirmed the illustrations or map fallbacks; the page showed no horizontal overflow or script errors in these checks.
