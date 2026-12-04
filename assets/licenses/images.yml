@@ -2417,19 +2417,19 @@ generated_editorial_illustrations:
     creator: "Generated with ChatGPT for My Jerusalem"
     permission: "Project-requested illustration; publication authorized by site owner"
     description: "Schematic exploded view of a retaining wall, fill and platform; not a measured drawing or reconstruction"
-    dimensions: [1400, 868]
+    dimensions: [1300, 975]
     verification_date: "2026-12-04"
   - page: "quartz-overrides/quartz/static/guides/vitruvius-jerusalem.html"
     file: "assets/images/explainers/vitruvius-jerusalem-arch.webp"
     creator: "Generated with ChatGPT for My Jerusalem"
     permission: "Project-requested illustration; publication authorized by site owner"
     description: "Schematic exploded view of a masonry arch and its supports; not a measured drawing or reconstruction"
-    dimensions: [1400, 868]
+    dimensions: [1300, 975]
     verification_date: "2026-12-04"
   - page: "quartz-overrides/quartz/static/guides/vitruvius-jerusalem.html"
     file: "assets/images/explainers/vitruvius-jerusalem-aqueduct.webp"
     creator: "Generated with ChatGPT for My Jerusalem"
     permission: "Project-requested illustration; publication authorized by site owner"
     description: "Schematic exploded view of a gravity-fed channel through a ridge; not a measured drawing or reconstruction"
-    dimensions: [1400, 868]
+    dimensions: [1300, 975]
     verification_date: "2026-12-04"
