@@ -23,7 +23,7 @@ const RouteIndex: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProp
           <li>
             <a href={resolveRelative(slug, file.slug)} class="internal">
               {title}
-              {file.frontmatter?.route_access_notice === true && (
+              {typeof file.frontmatter?.route_access_notice === "string" && file.frontmatter.route_access_notice.trim() !== "" && (
                 <span class="atlas-route-access-icon" role="img"
                   aria-label="בדיקת גישה לפני היציאה" title="בדיקת גישה לפני היציאה">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"

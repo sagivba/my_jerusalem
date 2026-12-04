@@ -30,6 +30,21 @@ export function isAtlasRoute(fileData: QuartzPluginData) {
   return fileData.slug?.startsWith("80-Routes/") === true && fileData.frontmatter?.type === "route"
 }
 
+export const AtlasRouteAccessNotice: QuartzComponent = ({ fileData }) => {
+  if (!isAtlasRoute(fileData)) return null
+  const notice = fileData.frontmatter?.route_access_notice
+  if (typeof notice !== "string" || !notice.trim()) return null
+
+  return (
+    <aside class="atlas-route-access-notice" aria-labelledby="route-access-title">
+      <strong id="route-access-title">בדיקת גישה לפני היציאה</strong>
+      <p>{notice}{" "}
+        <a href="https://www.gov.il/he/pages/police_information_center_110">מוקד המידע של משטרת ישראל 110</a>
+      </p>
+    </aside>
+  )
+}
+
 export const AtlasRouteSummary: QuartzComponent = ({ fileData }) => {
   const slug = fileData.slug
   if (!slug || !isAtlasRoute(fileData)) return null
