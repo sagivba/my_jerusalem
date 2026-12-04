@@ -2316,6 +2316,75 @@ images:
     image_content_type: "image/jpeg"
     image_dimensions: [960, 540]
 
+# Standalone history timeline images (section IDs locate their use).
+  - page: "quartz-overrides/history-timeline.html"
+    section: "babylon"
+    image_url: "https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0266085.g003&size=large"
+    source_url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0266085#pone-0266085-g003"
+    creator: "Dafna Gazit / Israel Antiquities Authority; Amir et al. (2022), PLOS ONE, Fig. 3"
+    license: "CC BY 4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    verification_date: "2026-12-04"
+    image_http: 200
+    image_content_type: "image/png"
+    image_dimensions: [2250, 1627]
+  - page: "quartz-overrides/history-timeline.html"
+    section: "persian"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/0/05/JUDAEA%2C_Persian_Period._Anonymous._Circa_375-332_BCE.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:JUDAEA%2C_Persian_Period._Anonymous._Circa_375-332_BCE.jpg"
+    creator: "Classical Numismatic Group, Inc."
+    license: "CC BY-SA 2.5"
+    license_url: "https://creativecommons.org/licenses/by-sa/2.5/"
+    verification_date: "2026-12-04"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [800, 394]
+    credit_url: "https://www.cngcoins.com/"
+  - page: "quartz-overrides/history-timeline.html"
+    section: "hellenistic"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/b/b9/Alexander_Jannaeus_coin.JPG"
+    source_url: "https://commons.wikimedia.org/wiki/File:Alexander_Jannaeus_coin.JPG"
+    creator: "Atzmonit (אוסף איתמר עצמון)"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-04"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [1274, 616]
+  - page: "quartz-overrides/history-timeline.html"
+    section: "roman"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Old_Gate_beneath_Damascus_Gate.jpg/960px-Old_Gate_beneath_Damascus_Gate.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Old_Gate_beneath_Damascus_Gate.jpg"
+    creator: "Davidbena"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-04"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 640]
+  - page: "quartz-overrides/history-timeline.html"
+    section: "byzantine"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Madaba_Jerusalem_Mosaic.jpg/960px-Madaba_Jerusalem_Mosaic.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Madaba_Jerusalem_Mosaic.jpg"
+    creator: "David Bjorgen"
+    license: "CC BY-SA 2.5"
+    license_url: "https://creativecommons.org/licenses/by-sa/2.5/"
+    verification_date: "2026-12-04"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 640]
+  - page: "quartz-overrides/history-timeline.html"
+    section: "ottoman"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/d/d9/National_Library_of_Israel_-_Carel_Willem_Meredith_van_de_Velde_Plan_of_the_town_and_environs_of_Jerusalem.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:National_Library_of_Israel_-_Carel_Willem_Meredith_van_de_Velde_Plan_of_the_town_and_environs_of_Jerusalem.jpg"
+    creator: "C. W. M. van de Velde / Eran Laor Cartographic Collection, National Library of Israel"
+    license: "Public Domain (PD-Art)"
+    license_url: "https://creativecommons.org/publicdomain/mark/1.0/"
+    verification_date: "2026-12-04"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [2660, 2041]
+
 # Site-branding illustrations supplied by the site owner; generated with ChatGPT.
 # These are illustrations, not documentary photographs. No third-party license is asserted.
 site_branding_illustrations:
