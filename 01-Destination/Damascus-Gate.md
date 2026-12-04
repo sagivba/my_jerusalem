@@ -1,4 +1,5 @@
 ---
+draft: true
 type: place
 name: Damascus-Gate
 name_he: "שער שכם"

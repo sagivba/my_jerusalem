@@ -1,4 +1,5 @@
 ---
+draft: true
 type: place
 name: Rockefeller Museum Building
 name_he: "מוזיאון רוקפלר: המבנה ותולדות הקמתו"

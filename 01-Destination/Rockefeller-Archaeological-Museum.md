@@ -1,4 +1,5 @@
 ---
+draft: true
 type: place
 name: Rockefeller Museum Collections
 name_he: "מוזיאון רוקפלר: האוספים והפריטים הארכאולוגיים"
