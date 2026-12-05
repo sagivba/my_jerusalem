@@ -10,7 +10,7 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 ---
 # שער הרחמים
 
-בחומה המזרחית של [[Temple-Mount|הר הבית / אל־חרם א־שריף]] נראים שני פתחים מקושתים ואטומים, זה לצד זה. הם פונים להר הזיתים ונבדלים מן השערים שדרכם נכנסים לעיר. צורתם, גילם והמסורות שנקשרו אליהם הפכו את שער הרחמים למוקד של זיכרון דתי גם בתקופות שבהן לא שימש מעבר.
+בחומה המזרחית של [[Temple-Mount|הר הבית]] נראים שני פתחים מקושתים ואטומים, זה לצד זה. הם פונים להר הזיתים ונבדלים מן השערים שדרכם נכנסים לעיר. צורתם, גילם והמסורות שנקשרו אליהם הפכו את שער הרחמים למוקד של זיכרון דתי גם בתקופות שבהן לא שימש מעבר.
 
 ![שער הרחמים בחומה המזרחית ושתי קשתותיו האטומות](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Golden_Gate_Jerusalem_01.jpg/960px-Golden_Gate_Jerusalem_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20140624123453)
 
@@ -34,4 +34,4 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 
 - [Abu Sarah, The Gate of Mercy as a Contested Monument, Journal of Islamic Studies 35(2), 2024, עמ׳ 179–215 — תקציר מחקר](https://doi.org/10.1093/jis/etad032)
 - [Madain Project — Golden Gate, תיעוד אדריכלי](https://www.madainproject.com/golden_gate_jerusalem) — מקור תיאורי משני; לא להסתמך עליו לבדו לתיארוך
-- [Archnet — Haram al-Sharif, הקשר למתחם](https://next.archnet.org/sites/4348)
+- [Archnet — הר הבית, הקשר למתחם](https://next.archnet.org/sites/4348)
