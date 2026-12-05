@@ -160,6 +160,10 @@ route_map:
 
 עם כ־55 דקות לעצירות, הקצו כ־78 דקות. זמן ההליכה מבוסס על אומדן קצב בשבילים.
 
+## צומח לאורך המסלול
+
+ברשימת הצומח של עמק הצבאים מתועדים [[Palestine-Oak|אלון מצוי]], [[Mastic|אלת המסטיק]] ו[[Sea-Squill|חצב מצוי]]. את האלון אפשר לזהות לפי העלים הקשיחים ואת אלת המסטיק לפי העלה המחולק לעלעלים. מן השביל ליד הבריכות כדאי להביט גם אל פני המים, שם גדלה נימפאה לבנה, שעליה צפים.
+
 ## סדר התחנות
 
 מהשער הראשי ממשיכים בשביל הפנימי לשביל החצץ שליד נחל רחביה. חוזרים לצומת הקטן וממשיכים צפונה בשביל העפר עד החיבור לשביל הבוסתן. מאזור הבריכות ממשיכים בדרך הפארק צפונה עד החיבור לשביל המקביל, וחוזרים בו דרומה עד השער הראשי.
@@ -200,3 +204,5 @@ route_map:
 - [OpenStreetMap, שביל הבוסתן](https://www.openstreetmap.org/way/1243641007)
 - [OpenStreetMap](https://www.openstreetmap.org/copyright)
 - [Copernicus DEM](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM)
+- [פארק עמק הצבאים, רשימת המינים שתועדו בפארק](https://www.gazelle-valley.com/wp-content/uploads/2020/10/flora-and-fauna-gazelle-valley.pdf)
+- [פארק עמק הצבאים, נימפאה לבנה בבריכות](https://www.gazelle-valley.com/our-ecosystem/)

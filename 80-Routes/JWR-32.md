@@ -93,6 +93,10 @@ route_map:
 
 זמן ההליכה אינו כולל עצירות, ביקורים או המתנה.
 
+## צומח לאורך המסלול
+
+אם נכנסים לגן הבוטני, בחלקת הים התיכון אפשר להשוות בין [[Olive|זית אירופי]], בעל עלים צרים שבצדם התחתון גוון כסוף, לבין אלון התבור, בעל עלים רחבים ובלוטים גדולים. לצדם גדל אלון השעם, שקל לזהות לפי קליפת הגזע העבה והמחוספסת. אלה צמחים מאוסף הגן.
+
 ## סדר התחנות
 
 מתחילים על שביל הולכי הרגל ביהודה בורלא ליד הדרך לשער האגם. ממשיכים צפונה על החלק המיועד להולכי רגל לצד שביל האופניים. אחרי כיכר דב אשבל ממשיכים בשביל לאורך שמואל וייז עד המפגש עם שדרת המוזיאונים, סמוך למוזיאון המדע.
@@ -126,3 +130,6 @@ route_map:
 - [OpenStreetMap, שביל יהודה בורלא](https://www.openstreetmap.org/way/1199490463)
 - [OpenStreetMap, המשך השביל בשמואל וייז](https://www.openstreetmap.org/way/1176447577)
 - [OpenStreetMap](https://www.openstreetmap.org/copyright) · [Copernicus DEM](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM)
+- [הגן הבוטני האוניברסיטאי, אלון התבור](https://www.botanic.co.il/flowers/אלון-התבור/)
+- [הגן הבוטני האוניברסיטאי, אלון השעם](https://www.botanic.co.il/flowers/אלון-השעם/)
+- [הגן הבוטני האוניברסיטאי, זית אירופי](https://www.botanic.co.il/flowers/זית-אירופ/)

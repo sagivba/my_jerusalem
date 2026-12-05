@@ -136,6 +136,10 @@ route_map:
 
 עצרו לפי הקצב שלכם. המדידה מבוססת על פרופיל הליכה במפה ואינה כוללת זמן ביקור, המתנה או מנוחה.
 
+## צומח לאורך המסלול
+
+בביקור המשך במנזר האחיות ציון אפשר להשקיף על כרמי [[Olive|הזיתים]] שבמדרונות שמתחת לעין כרם. העלווה הכסופה מסייעת לזהות את העצים גם מרחוק, ושורות הנטיעה מבליטות את קווי הטרסות.
+
 ## סדר התחנות
 
 מתחילים בסמטה שליד כנסיית יוחנן בהרים. עוברים בין סמטאות עין כרם לכיוון שביל החומה ורחוב השער, יורדים לאזור המעיין וממשיכים במעלה האכסניה. אחרי העצירה ליד מעיין מרים חוזרים לציר העלייה וממשיכים במדרגות הביקור לכנסייה.
@@ -170,3 +174,4 @@ route_map:
 - [רשות הטבע והגנים, שביל סובב עין כרם](https://www.parks.org.il/trip/encarem/)
 - [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) ו־[FOSSGIS OSRM](https://routing.openstreetmap.de/about.html) למדידת התוואי.
 - [Copernicus DEM](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM) לפרופיל הגובה.
+- [רשות הטבע והגנים, כרמי הזית בגן הלאומי עין כרם](https://www.parks.org.il/reserve-park/גן-לאומי-עין-כרם/)
