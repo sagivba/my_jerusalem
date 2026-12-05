@@ -201,6 +201,10 @@ route_map:
 
 זמן ההליכה אינו כולל עצירות, ביקורים או המתנה.
 
+## טבע לאורך המסלול
+
+לצד הסיתות והקמרונות, כדאי להביט גם בסדקים שבקירות האבן. [[Caper|צלף]] תועד בצמחיית הקירות בעיר העתיקה. ענפיו הקשתיים והפרחים הבהירים עם האבקנים הארוכים בולטים במיוחד מול האבן.
+
 ## סדר התחנות
 
 מכיכר ספרא יורדים דרך שלומציון המלכה ובן סירא לשדרת ממילא. ממשיכים במפלס הולכי הרגל אל רחבת שער יפו ונכנסים לרחוב דוד. מרחוב דוד עוברים דרך סנט מארק, אררט ואור החיים ועולים במדרגות לרחוב היהודים. עוצרים מעל הקארדו וממשיכים לרחבת החורבה.
@@ -238,3 +242,4 @@ route_map:
 - [OpenStreetMap, שדרת ממילא](https://www.openstreetmap.org/way/29256018)
 - [OpenStreetMap, רחוב היהודים](https://www.openstreetmap.org/way/4710079)
 - [OpenStreetMap](https://www.openstreetmap.org/copyright) · [Copernicus DEM](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM) · [FOSSGIS OSRM](https://routing.openstreetmap.de/about.html)
+- [עיריית ירושלים ו־ICLEI, דוח המגוון הביולוגי של ירושלים, צמחיית קירות, עמ׳ 24](https://web.archive.org/web/20251029143801id_/https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf#page=24)

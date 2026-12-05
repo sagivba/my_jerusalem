@@ -246,9 +246,11 @@ route_map:
 
 עם כ־50 דקות לעצירות, הקצו כ־127 דקות. זמן ההליכה מבוסס על אומדן קצב בשבילים.
 
-## צומח לאורך המסלול
+## טבע לאורך המסלול
 
 בטרסות גן אוסטרליה אפשר לראות זה לצד זה עצי בוסתן כמו [[Fig|תאנה]] ו[[Olive|זית]] ועצי יער נטועים כמו [[Aleppo-Pine|אורן ירושלים]] וברוש מצוי. כדאי לחפש גם [[Palestine-Oak|אלון מצוי]] וכליל החורש. באביב בולטים פרחיו הוורודים של כליל החורש, היוצאים גם מענפים שעדיין חשופים מעלים.
+
+ביערות במרחב המערבי של ירושלים תועד שועל מצוי. תצפית בו בשעות ההליכה תלויה במזל. בשולי החורשה כדאי לעצור לרגע ולהקשיב לציפורים בין העצים, במיוחד במעבר מהשביל הפתוח ליער.
 
 ## סדר התחנות
 
@@ -292,3 +294,4 @@ route_map:
 - [OpenStreetMap, שביל הארז](https://www.openstreetmap.org/relation/6408157)
 - [OpenStreetMap](https://www.openstreetmap.org/copyright)
 - [Copernicus DEM](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM)
+- [ynet, תיעוד שועל ביער במרחב בית זית והרי ירושלים](https://www.ynet.co.il/articles/0,7340,L-4041632,00.html)

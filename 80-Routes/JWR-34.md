@@ -53,9 +53,11 @@ route_map:
 
 טבע, טרסות וזיכרון.
 
-## צומח לאורך המסלול
+## טבע לאורך המסלול
 
 במדרון היורד לנחל עין כרם תועדו [[Palestine-Oak|אלון מצוי]], סירה קוצנית, קורנית מקורקפת ולוטם שעיר בין עצי היער הנטוע. בטרסות ששוקמו בערוץ אפשר לראות [[Fig|תאנה]], [[Olive|זית]] ותות שניטעו כחלק מחידוש הבוסתנים.
+
+במדרונות המיוערים כדאי להקשיב לנקישות מגזעי העצים. [[Syrian-Woodpecker|נקר סורי]] מופיע במאגר התצפיות של אזור עין כרם. אפשר לזהות אותו לפי הדגם השחור־לבן והכתם האדום שמתחת לזנב.
 
 ## נתוני מסלול
 | שדה | ערך |
@@ -128,3 +130,4 @@ WGS84 מוצג בסדר Latitude, Longitude. `TBD` משמעו שאין נקוד�
 - [קק״ל – יער ירושלים](https://www.kkl-jnf.org/tourism-and-recreation/forests-and-parks/jerusalem-forest/): תוואי הר הרצל לעין כרם ותיאור שביל הארז.
 - [תוכנית האב, JWR-34](https://github.com/sagivba/my_jerusalem/blob/main/content-planning/jerusalem_routes_master_plan.md#jwr-34)
 - [קק״ל, נחל עין כרם והצומח לאורך השביל](https://www.kkl.org.il/travel/trips/2949/)
+- [מאגר המידע הלאומי לציפורי ישראל, עין כרם](https://www.birdsbase.com/bbis_test/heb/location.jsp?id=2923)
