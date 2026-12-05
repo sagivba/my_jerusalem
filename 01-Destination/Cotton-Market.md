@@ -10,7 +10,7 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 ---
 # שוק הכותנה
 
-בשוק הכותנה כדאי להביט לאורך שורות הפתחים הקטנים של החנויות. בקצה השוק ממתין פתח מסוג אחר לגמרי: שער גדול ומעוטר המוביל אל [[Temple-Mount|אל־חרם א־שריף]]. המעבר בין החנויות לשער ממחיש את הקרבה בירושלים בין חיי המסחר למקומות הקדושים.
+בשוק הכותנה כדאי להביט לאורך שורות הפתחים הקטנים של החנויות. בקצה השוק ממתין פתח מסוג אחר לגמרי: שער גדול ומעוטר המוביל אל [[Temple-Mount|הר הבית]]. המעבר בין החנויות לשער ממחיש את הקרבה בירושלים בין חיי המסחר למקומות הקדושים.
 
 
 ![שוק הכותנה בירושלים, דוכנים לאורך מעבר מקורה בקשתות](https://upload.wikimedia.org/wikipedia/commons/1/16/Jerusalem-Cotton-Market-855.jpg)
@@ -36,4 +36,4 @@ recheck_before_visit: [גישה, נגישות, תנאי ביקור]
 - [Daʿadli & Barbé, The Development of Sūq al-Qattānīn Quarter, Jerusalem, Der Islam 94(1), 2017, עמ׳ 66–93](https://doi.org/10.1515/islam-2017-0004)
 - [האוניברסיטה העברית — רשומת המאמר ותקצירו](https://cris.huji.ac.il/en/publications/the-development-of-s%C5%ABq-al-qatt%C4%81n%C4%ABn-quarter-jerusalem/)
 - [רשות העתיקות — פרסום מקביל במסגרת Cornerstone](https://publications.iaa.org.il/cornerstone/vol10/iss1/49/)
-- [Archnet — Haram al-Sharif, שער שוק הכותנה בהקשר המתחם](https://next.archnet.org/sites/4348)
+- [Archnet — הר הבית, שער שוק הכותנה בהקשר המתחם](https://next.archnet.org/sites/4348)

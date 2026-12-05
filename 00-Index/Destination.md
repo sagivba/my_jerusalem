@@ -52,7 +52,7 @@ tags: [index, destination]
 - [[Muslim-Quarter|הרובע המוסלמי]]
 - [[Christian-Quarter|הרובע הנוצרי]]
 - [[Armenian-Quarter|הרובע הארמני]]
-- [[Temple-Mount|הר הבית / אל־חרם א־שריף]] <span class="atlas-place-access-icon" role="img" aria-label="בדיקת גישה לפני היציאה" title="בדיקת גישה לפני היציאה">!</span>
+- [[Temple-Mount|הר הבית]] <span class="atlas-place-access-icon" role="img" aria-label="בדיקת גישה לפני היציאה" title="בדיקת גישה לפני היציאה">!</span>
 - [[Dome-of-the-Rock|כיפת הסלע]] <span class="atlas-place-access-icon" role="img" aria-label="בדיקת גישה לפני היציאה" title="בדיקת גישה לפני היציאה">!</span>
 - [[Al-Aqsa-Mosque|מסגד אל־אקצא]] <span class="atlas-place-access-icon" role="img" aria-label="בדיקת גישה לפני היציאה" title="בדיקת גישה לפני היציאה">!</span>
 - [[Cardo|הקארדו]]

@@ -2,16 +2,15 @@
 type: place
 place_access_notice: >-
   ביקור ברחבה כפוף לשעות ולבדיקה ביטחונית. כניסת מבקרים שאינם מוסלמים היא דרך שער המוגרבים, סמוך לרחבת הכותל. בררו מראש את הסדרי הגישה למועד הביקור ופעלו לפי ההנחיות במקום.
-name: Temple Mount / Haram al-Sharif
-name_he: "הר הבית / אל־חרם א־שריף"
-name_local: "الحرم الشريف"
+name: Temple Mount
+name_he: "הר הבית"
 city: Jerusalem
 visit_status: candidate
 content_status: draft
 tags: [place, jerusalem]
 recheck_before_visit: [גישה, מגבלות ביקור, הסדרים עדכניים]
 ---
-# הר הבית / אל־חרם א־שריף
+# הר הבית
 
 ממערב ומדרום להר הבית נראים הפרשי גובה גדולים בין הרחובות לבין מפלס הרחבה. זו אחת הדרכים להבין מה נעשה כאן מבחינה הנדסית. כדי ליצור משטח רחב על גבעה היה צורך בקירות תמך, במילוי ובבינוי שאִפשר לגשר על הפרשי הגובה.
 
@@ -49,7 +48,7 @@ recheck_before_visit: [גישה, מגבלות ביקור, הסדרים עדכנ�
 
 ## מקורות
 
-- [Archnet, המתחם והמונומנטים של אל־חרם א־שריף](https://next.archnet.org/sites/4348)
+- [Archnet, המתחם והמונומנטים של הר הבית](https://next.archnet.org/sites/4348)
 - [רשות העתיקות, חפירות ממערב למתחם ההר ברחבת הכותל](https://publications.iaa.org.il/ha-esi/vol138/iss1/57/)
 - [בית המלוכה ההאשמי, תפקידה של ירדן במקומות הקדושים](https://www.rhc.jo/en/the-hashemite-custodianship-of-islamic-and-christian-holy-sites-in-jerusalem)
 - [Congressional Research Service, רקע למסגרת הניהול והסטטוס קוו](https://www.everycrsreport.com/files/2022-06-15_RL33476_5eda2d5485bee50781186ef70ccb317c77142deb.html)
