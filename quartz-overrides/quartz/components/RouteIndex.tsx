@@ -34,18 +34,20 @@ const RouteIndex: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProp
                 </span>
               )}
             </a>
-            <span class="atlas-route-row-meta">
-              {preview && <strong>גרסה מוקדמת</strong>}
-              {stops !== undefined && <span><bdi>{stops}</bdi> תחנות</span>}
-            </span>
-            {paragraphs.length > 0 && (
-              <details class="route-index-details">
-                <summary aria-label={`תיאור המסלול — ${title}`}>תיאור המסלול</summary>
-                <div class="route-index-summary">
-                  {paragraphs.map((paragraph) => <p>{paragraph}</p>)}
-                </div>
-              </details>
-            )}
+            <div>
+              <span class="atlas-route-row-meta">
+                {preview && <strong>גרסה מוקדמת</strong>}
+                {stops !== undefined && <span><bdi>{stops}</bdi> תחנות</span>}
+              </span>
+              {paragraphs.length > 0 && (
+                <details class="route-index-details">
+                  <summary aria-label={`תיאור המסלול — ${title}`}>תיאור המסלול</summary>
+                  <div class="route-index-summary">
+                    {paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+                  </div>
+                </details>
+              )}
+            </div>
           </li>
         )
       })}
