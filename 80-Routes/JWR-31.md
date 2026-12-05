@@ -49,9 +49,11 @@ route_map:
 
 טבע, נדידה ומורשת.
 
-## צומח לאורך המסלול
+## טבע לאורך המסלול
 
 בסתיו כדאי להביט בכיסי האדמה שבין הסלעים בעמק המצלבה. בעמק תועדו [[Stevens-Colchicum|סתוונית היורה]] ו[[Jerusalem-Colchicum|סתוונית ירושלים]]. לשתיהן פרחים בגוני ורוד וסגול. פרחי סתוונית ירושלים לרוב גדולים יותר, אבל הגודל לבדו אינו מספיק לזיהוי.
+
+בתחנה לחקר ציפורי ירושלים תועדו [[Palestine-Sunbird|צופית בוהקת]] ו[[House-Sparrow|דרור הבית]]. את הצופית אפשר לחפש סביב הפרחים ולזהות לפי המקור הדק והכפוף. באביב ובסתיו עוברות בתחנה גם ציפורים נודדות, והרכב המינים משתנה לאורך העונה.
 
 ## נתוני מסלול
 | שדה | ערך |
@@ -124,3 +126,4 @@ WGS84 מוצג בסדר Latitude, Longitude. `TBD` משמעו שאין נקוד�
 - [אספת ראשי הכנסיות הקתוליות – קוסטודיה](https://aocts.org/directory-of-the-catholic-church-in-the-holy-land/custody-of-the-holy-land): זיהוי מוסדות בגת שמנים, דומינוס פלוויט והר ציון; לא שעות ביקור.
 - [תוכנית האב, JWR-31](https://github.com/sagivba/my_jerusalem/blob/main/content-planning/jerusalem_routes_master_plan.md#jwr-31)
 - [כלנית, תצפיות סתווניות בעמק המצלבה](https://www.kalanit.org.il/category/phenology/harbingers-of-rain/)
+- [מכון ירושלים למחקרי מדיניות והחברה להגנת הטבע, תצפיות ציפורים בגן התחנה, עמ׳ 34](https://jerusaleminstitute.org.il/wp-content/uploads/2020/09/Living_Roofs-1-amir-balaban-14.9.20-min.pdf#page=34)

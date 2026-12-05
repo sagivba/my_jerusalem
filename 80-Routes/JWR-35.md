@@ -136,9 +136,11 @@ route_map:
 
 עצרו לפי הקצב שלכם. המדידה מבוססת על פרופיל הליכה במפה ואינה כוללת זמן ביקור, המתנה או מנוחה.
 
-## צומח לאורך המסלול
+## טבע לאורך המסלול
 
 בביקור המשך במנזר האחיות ציון אפשר להשקיף על כרמי [[Olive|הזיתים]] שבמדרונות שמתחת לעין כרם. העלווה הכסופה מסייעת לזהות את העצים גם מרחוק, ושורות הנטיעה מבליטות את קווי הטרסות.
+
+גם במטעים ובגינות בעין כרם אפשר להאזין לנקישות של [[Syrian-Woodpecker|נקר סורי]], שתועד באזור. אם רואים אותו, כדאי לחפש ציפור שחורה־לבנה המטפסת על הגזע בתנועות קצרות.
 
 ## סדר התחנות
 
@@ -176,3 +178,4 @@ route_map:
 - [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) ו־[FOSSGIS OSRM](https://routing.openstreetmap.de/about.html) למדידת התוואי.
 - [Copernicus DEM](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM) לפרופיל הגובה.
 - [רשות הטבע והגנים, כרמי הזית בגן הלאומי עין כרם](https://www.parks.org.il/reserve-park/גן-לאומי-עין-כרם/)
+- [מאגר המידע הלאומי לציפורי ישראל, עין כרם](https://www.birdsbase.com/bbis_test/heb/location.jsp?id=2923)

@@ -175,9 +175,11 @@ route_map:
 
 עם כ־45 דקות לעצירות, הקצו כ־73 דקות. זמן ההליכה מבוסס על אומדן קצב בשבילים.
 
-## צומח לאורך המסלול
+## טבע לאורך המסלול
 
 בירידה למעיין ליפתא כדאי להביט בטרסות ובבוסתנים שסביבו. טיפוסיים למקום עצי [[Fig|תאנה]] בעלי עלים רחבים ומפורצים, וכן עצי שזיף ושקד. בחורף אפשר לעיתים לזהות את השקד לפי הפריחה הלבנה או הוורדרדה, שמופיעה לרוב לפני העלים.
+
+בסדקים של קירות אבן ומחשופי סלע בירושלים גדל גם [[Caper|צלף]]. קירות האבן בליפתא הם מקום מתאים לחפש אותו מן השביל. חפשו ענפים קשתיים, עלים עגולים ובעונת הפריחה פרח בהיר עם אבקנים ארוכים. לצד המעיין שווה לעצור ולהביט בשולי הבריכות. לפי רשות הטבע והגנים, במי המעיין מתרבים דו־חיים. בהמשך, במרחב הפתוח של עמק הארזים, תועדו [[Mountain-Gazelle|צבאים ישראליים]].
 
 ## סדר התחנות
 
@@ -221,3 +223,5 @@ route_map:
 - [Copernicus DEM](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM)
 - [iTravelJerusalem, עצי הבוסתן ליד מעיין ליפתא](https://www.itraveljerusalem.com/he/attraction/lifta-nature-reserve)
 - [החברה להגנת הטבע, פריחת שקדיות בליפתא](https://www.teva.org.il/product/ofra-lifta-family)
+- [עיריית ירושלים ו־ICLEI, צמחי קירות בעיר, עמ׳ 24](https://web.archive.org/web/20251029143801id_/https://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf#page=24)
+- [מסע אחר, תצלום צבאים בעמק הארזים](https://www.masa.co.il/article/מפגשים-עם-בעלי-חיים-בטבע-הישראלי/)

@@ -160,9 +160,11 @@ route_map:
 
 עם כ־55 דקות לעצירות, הקצו כ־78 דקות. זמן ההליכה מבוסס על אומדן קצב בשבילים.
 
-## צומח לאורך המסלול
+## טבע לאורך המסלול
 
 ברשימת הצומח של עמק הצבאים מתועדים [[Palestine-Oak|אלון מצוי]], [[Mastic|אלת המסטיק]] ו[[Sea-Squill|חצב מצוי]]. את האלון אפשר לזהות לפי העלים הקשיחים ואת אלת המסטיק לפי העלה המחולק לעלעלים. מן השביל ליד הבריכות כדאי להביט גם אל פני המים, שם גדלה נימפאה לבנה, שעליה צפים.
+
+מן השבילים אפשר לחפש [[Mountain-Gazelle|צבאים ישראליים]] בשטח הפתוח. ליד הבריכות תועדו [[Eurasian-Moorhen|סופיות]], [[Eurasian-Coot|אגמיות]] ו[[White-Throated-Kingfisher|שלדגים לבני־חזה]]. גם [[Levant-Water-Frog|צפרדע נחלים]] תועדה בפארק, ולעיתים שומעים אותה לפני שרואים אותה. הסקר תיעד גם [[Common-Rock-Agama|חרדון מצוי]], שכדאי לחפש על אבנים חשופות לשמש.
 
 ## סדר התחנות
 
@@ -207,3 +209,4 @@ route_map:
 - [Copernicus DEM](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM)
 - [פארק עמק הצבאים, רשימת המינים שתועדו בפארק](https://www.gazelle-valley.com/wp-content/uploads/2020/10/flora-and-fauna-gazelle-valley.pdf)
 - [פארק עמק הצבאים, נימפאה לבנה בבריכות](https://www.gazelle-valley.com/our-ecosystem/)
+- [פארק עמק הצבאים, בתי הגידול וציפורי המים](https://www.gazelle-valley.com/our-ecosystem/)
