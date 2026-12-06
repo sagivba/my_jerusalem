@@ -2429,7 +2429,7 @@ images:
     verification_date: "2026-12-06"
     image_content_type: "image/jpeg"
     image_dimensions: [960,741]
-    verification_note: "Existing hall hero; earlier registry verification 2026-12-02 for identical image URL on Dome-of-the-Rock.md. License reconfirmed 2026-12-06; direct image retrieval in this review unavailable. Live load remains to be checked."
+    verification_note: "Existing hall hero; earlier registry verification 2026-12-02 for identical image URL on Dome-of-the-Rock.md. License reconfirmed 2026-12-06; exact image URL returned HTTP 200 (JPEG, 960x741) in the publication check. In-page visual review remains with the site owner."
   - page: "quartz-overrides/history-timeline.html"
     section: "early-islam"
     image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Jerusalem-2013-Temple_Mount-Dome_of_the_Rock-Detail_01.jpg/1280px-Jerusalem-2013-Temple_Mount-Dome_of_the_Rock-Detail_01.jpg"
