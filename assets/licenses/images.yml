@@ -2418,6 +2418,31 @@ images:
     image_content_type: "image/jpeg"
     image_dimensions: [2660, 2041]
 
+  - page: "quartz-overrides/history-timeline.html"
+    section: "early-islam"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/ISR-2013-Jerusalem-Temple_Mount-Dome_of_the_Rock-Fa%C3%A7ade_01.jpg/960px-ISR-2013-Jerusalem-Temple_Mount-Dome_of_the_Rock-Fa%C3%A7ade_01.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:ISR-2013-Jerusalem-Temple_Mount-Dome_of_the_Rock-Fa%C3%A7ade_01.jpg"
+    creator: "Andrew Shiva"
+    attribution: "Andrew Shiva / Wikipedia"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-06"
+    image_content_type: "image/jpeg"
+    image_dimensions: [960,741]
+    verification_note: "Existing hall hero; earlier registry verification 2026-12-02 for identical image URL on Dome-of-the-Rock.md. License reconfirmed 2026-12-06; exact image URL returned HTTP 200 (JPEG, 960x741) in the publication check. In-page visual review remains with the site owner."
+  - page: "quartz-overrides/history-timeline.html"
+    section: "early-islam"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Jerusalem-2013-Temple_Mount-Dome_of_the_Rock-Detail_01.jpg/1280px-Jerusalem-2013-Temple_Mount-Dome_of_the_Rock-Detail_01.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Temple_Mount-Dome_of_the_Rock-Detail_01.jpg"
+    creator: "Andrew Shiva"
+    attribution: "Andrew Shiva / Wikipedia"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-06"
+    image_content_type: "image/jpeg"
+    image_dimensions: [1280,886]
+    verification_note: "Exact 1280px thumbnail opened and visually checked 2026-12-06. Northeast facade ceramic panel, Arabic inscriptions, geometric and vegetal decoration; modern photograph of later cladding, not evidence of Umayyad mosaic. Display resized without content modification."
+
 # Site-branding illustrations supplied by the site owner; generated with ChatGPT.
 # These are illustrations, not documentary photographs. No third-party license is asserted.
 site_branding_illustrations:
