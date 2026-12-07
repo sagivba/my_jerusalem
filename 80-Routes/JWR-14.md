@@ -4,6 +4,7 @@ type: route
 name: Muslim Quarter Markets and Institutions
 name_he: 'הרובע המוסלמי: שוק, מדרסות ומים'
 route_id: JWR-14
+route_passes_places: [Cardo, Via-Dolorosa]
 route_access_notice: >-
   במסלול עוברים באזור שער הפרחים ושער שכם ומסיימים בשער האריות. לפני היציאה בדקו אם יש הגבלות מעבר בשערים, במיוחד סביב תפילות יום שישי. אם יש התקהלות, התרחקו ופעלו לפי הנחיות המשטרה.
 route_summary: |

@@ -4,6 +4,7 @@ type: route
 name: Via Dolorosa and Pilgrimage
 name_he: 'ויה דולורוזה: גאוגרפיה של מסורת'
 route_id: JWR-18
+route_passes_places: [Via-Dolorosa]
 route_access_notice: >-
   המסלול מתחיל בשער האריות. לפני היציאה בדקו אם יש הגבלות מעבר באזור השער, במיוחד סביב תפילות יום שישי. אם יש התקהלות, התרחקו ופעלו לפי הנחיות המשטרה.
 route_summary: |

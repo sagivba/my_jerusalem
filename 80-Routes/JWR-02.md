@@ -4,6 +4,7 @@ type: route
 name: Jaffa Road and the Market
 name_he: מרחוב יפו אל השוק
 route_id: JWR-02
+route_passes_places: [Jaffa-Street]
 route_summary: |
   רחוב יפו מספר כיצד נוצר מרכז עירוני מחוץ לחומות ירושלים, ולא רק כיצד מגיעים ממקום למקום.
 
