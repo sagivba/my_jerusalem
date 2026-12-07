@@ -4,6 +4,7 @@ type: route
 name: Jewish Quarter Layers
 name_he: 'הרובע היהודי: חורבן, בנייה וקהילה'
 route_id: JWR-12
+route_passes_places: [Jewish-Quarter]
 route_summary: |
   ברובע היהודי אפשר לעבור בתוך כמה דקות בין תקופות שרחוקות זו מזו מאות ואלפי שנים.
 
@@ -44,7 +45,7 @@ route_map:
     label: תפארת ישראל
     lat: 31.775372
     lon: 35.232427
-  - page: null
+  - page: Herodian-Quarter
     label: הרובע ההרודיאני
     lat: 31.77523
     lon: 35.232098

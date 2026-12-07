@@ -677,3 +677,15 @@
 }
 
 :root[saved-theme="dark"] .atlas-place-access-icon { color: #ff8290; }
+
+.place-walking-routes {
+  margin-block: 2rem 1.5rem;
+  padding-block-start: 1rem;
+  border-block-start: 1px solid var(--lightgray);
+  text-align: start;
+
+  h2 { margin-block-start: 0; }
+  ul { padding-inline-start: 1.4rem; }
+  li + li { margin-block-start: 0.4rem; }
+  a { overflow-wrap: anywhere; }
+}

@@ -3,7 +3,7 @@ import RouteIndex from "./RouteIndex"
 import { isAtlasCategory } from "./atlasPages"
 import type { QuartzComponent, QuartzComponentProps } from "./types"
 import { FullSlug, resolveRelative } from "../util/path"
-import { atlasSlugs, noteTitle, publicAtlas, routeIsPreview, routeStopCount } from "./atlasData"
+import { atlasSlugs, noteTitle, publicAtlas, routeIsPreview, routeStopCount, routesForPlace } from "./atlasData"
 import { jerusalemMap } from "./jerusalemMap"
 import styles from "./styles/editorialContent.scss"
 
@@ -215,6 +215,26 @@ function AtlasCategory(props: QuartzComponentProps) {
   )
 }
 
+function PlaceContent(props: QuartzComponentProps) {
+  const slug = props.fileData.slug!
+  const routes = routesForPlace(slug, props.allFiles)
+  return (
+    <>
+      <OriginalContent {...props} />
+      {routes.length > 0 && (
+        <section class="place-walking-routes" aria-labelledby="place-walking-routes-title" dir="rtl">
+          <h2 id="place-walking-routes-title">מסלולי הליכה שעוברים כאן</h2>
+          <ul>
+            {routes.map((route) => (
+              <li key={route.slug}><a class="internal" href={resolveRelative(slug, route.slug)}>{noteTitle(route)}</a></li>
+            ))}
+          </ul>
+        </section>
+      )}
+    </>
+  )
+}
+
 export const EditorialContent: QuartzComponent = (props) => {
   switch (props.fileData.slug) {
     case atlasSlugs.home:
@@ -222,6 +242,7 @@ export const EditorialContent: QuartzComponent = (props) => {
     case atlasSlugs.knowledge:
       return <KnowledgeCatalog {...props} />
     default:
+      if (props.fileData.slug && props.fileData.frontmatter?.type === "place") return <PlaceContent {...props} />
       return isAtlasCategory(props.fileData.slug)
         ? <AtlasCategory {...props} />
         : <OriginalContent {...props} />

@@ -43,6 +43,24 @@ function isListedRoute(note: PublicNote) {
     note.frontmatter?.type === "route" && note.frontmatter.draft === false
 }
 
+// Match route metadata, not generic backlinks: a source or suggested reading is not a stop.
+export function routesForPlace(slug: FullSlug, allFiles: QuartzPluginData[]) {
+  const { places, routes } = publicAtlas(allFiles)
+  if (!places.some((place) => place.slug === slug)) return []
+
+  const basename = slug.split("/").at(-1)
+  const uniqueBasename = places.filter((place) => place.slug.split("/").at(-1) === basename).length === 1
+  const matches = (target: unknown) =>
+    target === slug || (uniqueBasename && target === basename)
+
+  return routes.filter((route) => {
+    const map = route.frontmatter?.route_map as { stops?: Array<{ page?: unknown } | null> } | undefined
+    if (Array.isArray(map?.stops) && map.stops.some((stop) => matches(stop?.page))) return true
+    const passages = route.frontmatter?.route_passes_places
+    return Array.isArray(passages) && passages.some(matches)
+  })
+}
+
 export function noteTitle(note: PublicNote) {
   const name = note.frontmatter?.name_he
   return typeof name === "string" && name.trim() ? name : note.frontmatter?.title ?? note.slug

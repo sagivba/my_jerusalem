@@ -4,6 +4,7 @@ type: route
 name: First Neighborhoods and Mount Zion
 name_he: משכנות שאננים, חומה והר ציון
 route_id: JWR-06
+route_passes_places: [Yemin-Moshe, Armenian-Quarter]
 route_summary: |
   במסלול הזה הטופוגרפיה של ירושלים חשובה לא פחות מהמבנים. נרד מן השכונות שמחוץ לחומה אל הגיא ונעלה שוב אל העיר העתיקה.
 
