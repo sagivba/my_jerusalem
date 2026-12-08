@@ -47,14 +47,17 @@ export const AtlasPlaceAccessNotice: QuartzComponent = ({ fileData }) => {
 export const AtlasRouteAccessNotice: QuartzComponent = ({ fileData }) => {
   if (!isAtlasRoute(fileData)) return null
   const notice = fileData.frontmatter?.route_access_notice
-  if (typeof notice !== "string" || !notice.trim()) return null
+  const hasSpecificNotice = typeof notice === "string" && notice.trim() !== ""
 
   return (
     <aside class="atlas-route-access-notice" aria-labelledby="route-access-title">
       <strong id="route-access-title">בדיקת גישה לפני היציאה</strong>
-      <p>{notice}{" "}
-        <a href="https://www.gov.il/he/pages/police_information_center_110">מוקד המידע של משטרת ישראל 110</a>
-      </p>
+      <p>בדיקת המסלול משקפת את המידע שהיה זמין בזמן הכנתו, ולכן לפני היציאה יש לוודא שהתוואי, החציות והגישה לתחנות מתאימים להליכה.</p>
+      {hasSpecificNotice && (
+        <p>{notice}{" "}
+          <a href="https://www.gov.il/he/pages/police_information_center_110">מוקד המידע של משטרת ישראל 110</a>
+        </p>
+      )}
     </aside>
   )
 }
