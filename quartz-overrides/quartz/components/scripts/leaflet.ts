@@ -4,12 +4,12 @@ export type LeafletMap = {
   remove(): void
   closePopup(): void
   setView(point: Coordinate, zoom: number): void
-  fitBounds(points: Coordinate[], options: { padding: Coordinate; maxZoom: number }): void
+  fitBounds(points: Coordinate[], options: { padding: Coordinate; paddingTopLeft?: Coordinate; maxZoom: number }): void
 }
 
 type LeafletLayer = { addTo(map: LeafletMap): void }
 type LeafletMarker = LeafletLayer & {
-  bindPopup(content: HTMLElement): LeafletMarker
+  bindPopup(content: HTMLElement, options?: { autoPan?: boolean; maxWidth?: number }): LeafletMarker
   openPopup(): void
 }
 type LeafletCluster = LeafletLayer & {

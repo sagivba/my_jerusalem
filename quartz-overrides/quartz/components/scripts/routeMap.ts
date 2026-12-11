@@ -46,10 +46,12 @@ export async function renderRouteMap(container: HTMLElement) {
         const popup = document.createElement("div")
         popup.dir = "rtl"
         popup.textContent = label
-        marker.bindPopup(popup)
+        marker.bindPopup(popup, { autoPan: false, maxWidth: 150 })
       }
     })
-    map.fitBounds([...path, ...points], { padding: [24, 24], maxZoom: 17 })
+    map.fitBounds([...path, ...points], orientation
+      ? { padding: [75, 26], paddingTopLeft: [75, 78], maxZoom: 17 }
+      : { padding: [24, 24], maxZoom: 17 })
     window.addCleanup(() => {
       map?.remove()
       delete container.dataset.mapInitialized
