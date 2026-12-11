@@ -19,7 +19,7 @@ type LeafletCluster = LeafletLayer & {
 }
 
 type Leaflet = {
-  map(node: HTMLElement, options: { scrollWheelZoom: boolean; maxZoom?: number }): LeafletMap
+  map(node: HTMLElement, options: { scrollWheelZoom: boolean; doubleClickZoom?: boolean; maxZoom?: number }): LeafletMap
   tileLayer(url: string, options: { attribution: string; maxZoom: number }): LeafletLayer & {
     on(event: string, listener: () => void): void
   }

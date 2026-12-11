@@ -22,7 +22,7 @@ export async function renderRouteMap(container: HTMLElement) {
     const leaflet = await loadLeaflet()
     if (!container.isConnected) return
 
-    const renderedMap = leaflet.map(container, { scrollWheelZoom: false })
+    const renderedMap = leaflet.map(container, { scrollWheelZoom: false, doubleClickZoom: !orientation })
     map = renderedMap
     const tiles = osmTiles(leaflet)
     tiles.on("tileerror", showFailure)
