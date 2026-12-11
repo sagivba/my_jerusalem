@@ -12,3 +12,17 @@
 - [iTravelJerusalem, מוזיאון רוקפלר](https://www.itraveljerusalem.com/attraction/rockefeller-archaeological-museum)
 - [OpenStreetMap, מעבר החציה בצנחנים](https://www.openstreetmap.org/way/1422888644)
 - [OpenStreetMap](https://www.openstreetmap.org/copyright) · [Copernicus DEM](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM) · [FOSSGIS OSRM](https://routing.openstreetmap.de/about.html)
+
+
+## סקירת 11.12.2026
+
+תוקנה רשומת המלאי שהציגה את המסלול כפורסם והוצלבו ההשהיה, ה־404 ודוח המדידה. ב־4.12.2026 הוגדר draft גם למסלול וגם לדפי תחנות ששימשו אותו. המדידה של 2,261.4 מ׳ נשמרה והנתונים מייצגים את אימות החוץ מרחוק שכבר בוצע. [מידע למבקרים של מוזיאון ישראל](https://www.imj.org.il/node/898866/מדריך-קולי) עדיין מציין סגירה זמנית של מוזיאון רוקפלר. הוא נשאר תחנת חוץ בגרסת המדידה. אחרי החלטת ההשבה אפשר לבדוק גישה, קישורים לתחנות וביקורת עצמאית על אותה גרסה.
+
+**החלטה:** חסום בהחלטת עריכה, R3 שמור.
+
+**הראיה הנדרשת להמשך:** אישור מפורש של בעל האתר להשבת המסלול ולבחירת דפי התחנות שיחזרו לאתר.
+
+## מקורות
+
+- [החלטת ההסרה, PR #74](https://github.com/sagivba/my_jerusalem/pull/74) · הדף החי החזיר HTTP 404
+- [מלאי והחלטת המקבץ](JWR-remaining-routes-review.md)
