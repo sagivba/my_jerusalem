@@ -22,7 +22,9 @@ export const AtlasPageHeading: QuartzComponent = ({ fileData }) => {
     "70-People": "אנשים בירושלים",
     "80-Routes": "מסלולי הליכה",
   }
-  const label = isAtlasCategory(slug) || slug === atlasSlugs.knowledge ? "מפת הידע" : themes[section]
+  const label = fileData.frontmatter?.visit_map
+    ? "מדריך ביקור"
+    : isAtlasCategory(slug) || slug === atlasSlugs.knowledge ? "מפת הידע" : themes[section]
   return label ? <p class="atlas-page-kicker">{label}</p> : null
 }
 
@@ -44,10 +46,30 @@ export const AtlasPlaceAccessNotice: QuartzComponent = ({ fileData }) => {
   )
 }
 
+export function VisitGuideIcon() {
+  return (
+    <svg class="atlas-visit-guide-icon" viewBox="0 0 24 24" width="20" height="20"
+      fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+      <circle cx="5.5" cy="17.5" r="2.5" />
+      <circle cx="18.5" cy="6.5" r="2.5" />
+      <path d="M8 17.5h6a3 3 0 0 0 0-6h-2a2.5 2.5 0 0 1 0-5h4M3 3l18 18" />
+    </svg>
+  )
+}
+
 export const AtlasRouteAccessNotice: QuartzComponent = ({ fileData }) => {
   if (!isAtlasRoute(fileData)) return null
   const notice = fileData.frontmatter?.route_access_notice
   const hasSpecificNotice = typeof notice === "string" && notice.trim() !== ""
+
+  if (fileData.frontmatter?.visit_map) {
+    return (
+      <aside class="atlas-route-access-notice atlas-visit-guide-notice" aria-labelledby="route-access-title">
+        <strong id="route-access-title"><VisitGuideIcon />מדריך ביקור ללא מסלול הליכה</strong>
+        {hasSpecificNotice && <p>{notice}</p>}
+      </aside>
+    )
+  }
 
   return (
     <aside class="atlas-route-access-notice" aria-labelledby="route-access-title">
@@ -64,7 +86,7 @@ export const AtlasRouteAccessNotice: QuartzComponent = ({ fileData }) => {
 
 export const AtlasRouteSummary: QuartzComponent = ({ fileData }) => {
   const slug = fileData.slug
-  if (!slug || !isAtlasRoute(fileData)) return null
+  if (!slug || !isAtlasRoute(fileData) || fileData.frontmatter?.visit_map) return null
   const note = { ...fileData, slug }
   const stops = routeStopCount(note)
   const preview = routeIsPreview(note)
