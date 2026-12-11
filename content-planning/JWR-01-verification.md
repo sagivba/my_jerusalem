@@ -134,3 +134,17 @@ Contains modified Copernicus DEM 2021 data. Map data © [OpenStreetMap contribut
 - אוהל משה — [אוסף מאה שנים לשכונה](https://www.nli.org.il/he/archives/NNL_ARCHIVE_AL997009628340605171/NLI), [משרד החינוך, מסלול יצחק נבון](https://meyda.education.gov.il/files/Tiyulim/navon.pdf), [קרויאנקר, שער השכונה באגריפס](https://jerudesign.org/item/memorial-plaques/).
 - בתי ברוידא ובתי ראנד — [משרד החינוך, מסלול קאפח, סעיף תיאור המסלול](https://meyda.education.gov.il/files/Tiyulim/kapach.pdf), [קרויאנקר, שער בתי ברוידא](https://jerudesign.org/item/stylized-wrought-iron-gate/), [המועצה הדתית ירושלים, בתי ראנד](https://rabanut.org.il/בתי-ראנד-2/), [כתובת המקווה ברשימת מתקני המועצה](https://rabanut.org.il/wp-content/uploads/2024/07/מכרז-קבלן-מסגרת.pdf), [תצלום הגשר בבתי ראנד מ־2004](https://commons.wikimedia.org/wiki/File:ירושלים_-_בתי_ראנד_הגשר.jpg), [תמצית פסק הדין בעניין הקדש בתי ראנד](https://lawbuzz.co.il/court-decisions/תא-8393-00-הקדש-בתי-ראנד-נ-עירית-ירושלים/).
 - בית הכנסת עדס — [תיק תיעוד אדריכלי](https://www.wallart.org.il/wp-content/uploads/ades_tik-tiud.pdf), [פינת באר שבע וגבע ב־OSM](https://www.openstreetmap.org/node/1352699492).
+
+
+## סקירת 11.12.2026
+
+הוסר קו ההליכה וקישורי הניווט מתצוגת הסקירה ונתוני המדידה נשמרו ונוספו מוקדי ביקור עצמאיים. הצלבת XML של OSM: המעבר 1388665107 מתויג כמסומן, אבל צומת 9131876643 שעליו מתויג כחצייה לא מסומנת. שני צומתי הקצה במפת OSM מתויגים כרמזור. מקור בתים מבפנים מזהה את פינת הנביאים וכי״ח כמקום המפגש שלו והוא אינו מאמת את שפת המדרכה או את העצירות בתבור.
+
+**החלטה:** גרסה מוקדמת גלויה, R1, מדריך ביקור.
+
+**הראיה הנדרשת להמשך:** תיעוד רציף ועדכני משפת כיכר הדוידקה דרך מעבר המסילה ועד המדרכה של כי״ח, כולל צד הרחוב והסימון בשטח.
+
+## מקורות
+
+- [מעבר המסילה 1388665107](https://www.openstreetmap.org/way/1388665107) · [כיכר הדוידקה 263353098](https://www.openstreetmap.org/way/263353098) · [בתים מבפנים, נקודת מפגש](https://batim.itraveljerusalem.com/tour/חצרות-בורות-ונחלאות/)
+- [מלאי והחלטת המקבץ](JWR-remaining-routes-review.md)

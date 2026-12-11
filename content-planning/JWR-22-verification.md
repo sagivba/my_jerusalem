@@ -26,3 +26,17 @@
 
 - [עיר דוד, מפת מבקרים](https://cityofdavid.org.il/wp-content/uploads/2023/03/Traveler_COD_Eng_2022_lowrez.pdf)
 - [עיר דוד, סיור בנקבה](https://cityofdavid.org.il/product/biblical-city-of-david/)
+
+
+## סקירת 11.12.2026
+
+הוכן [מדריך מבקרים](visit-guides/JWR-22.md) עם חלופה יבשה ורטובה והפרדה בין ביקור לחזרה. הסיור המודרך מתאר חלופה בתעלה הכנענית, סיום בבריכת השילוח וחזרה ברגל או בשאטל. המפה החתכית מזהה את הפיצול. 533 מ׳ משויכים רק לנקבה הרטובה, ותנאי הפתחים ומפלס ההליכה עדיין חסרים למדידה.
+
+**החלטה:** מדריך ביקור לסקירה, תוואי R1 חסום.
+
+**הראיה הנדרשת להמשך:** מפת רצפה מדידה מן המפעיל לכל גרסה, כולל פתחי היציאה בפועל והחיבור הרגלי חזרה.
+
+## מקורות
+
+- [עיר דוד, תחילת הסיור וסיומו](https://cityofdavid.org.il/product/biblical-city-of-david/) · [מפת מבקרים](https://cityofdavid.org.il/wp-content/uploads/2023/03/Traveler_COD_Eng_2022_lowrez.pdf) · [רט״ג, 533 מ׳ לנקבה](https://en.parks.org.il/reserve-park/jerusalem-walls-city-of-david-national-park)
+- [מלאי והחלטת המקבץ](JWR-remaining-routes-review.md)
