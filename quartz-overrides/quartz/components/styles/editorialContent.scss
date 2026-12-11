@@ -689,3 +689,23 @@
   li + li { margin-block-start: 0.4rem; }
   a { overflow-wrap: anywhere; }
 }
+
+.atlas-visit-guide-icon {
+  display: inline-block;
+  flex: none;
+  margin-inline-start: 0.35rem;
+  vertical-align: middle;
+}
+
+.page #quartz-body .center .atlas-visit-guide-notice {
+  border-inline-start-color: var(--secondary);
+
+  strong {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    color: var(--secondary);
+  }
+
+  .atlas-visit-guide-icon { margin-inline-start: 0; }
+}

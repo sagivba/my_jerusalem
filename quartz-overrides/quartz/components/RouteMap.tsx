@@ -29,20 +29,25 @@ const googleDirectionsUrl = (stops: MapPoint[]) => {
 
 const RouteMap: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps) => {
   const map = fileData.frontmatter?.route_map as RouteMapData | undefined
-  const preview = map?.verified === false
+  const visitMap = fileData.frontmatter?.visit_map as { points: MapStop[] } | undefined
+  const orientation = visitMap !== undefined
+  const preview = !orientation && map?.verified === false
   if (preview && map?.preview !== true) return null
 
-  const stops = map?.stops?.filter((stop) => stop.label && Number.isFinite(stop.lat) && Number.isFinite(stop.lon))
+  const stops = (visitMap?.points ?? map?.stops)?.filter((stop) => stop.label && Number.isFinite(stop.lat) && Number.isFinite(stop.lon))
   if (!stops || stops.length < 2) return null
 
-  const path = map?.path
+  const path = orientation ? undefined : map?.path
+  const Legend = orientation ? "ul" : "ol"
   const pages = new Map(allFiles.map((file) => [file.slug?.split("/").at(-1), file.slug] as const))
   const pageHref = (page: string) => {
     const slug = pages.get(page)
     return slug && fileData.slug ? resolveRelative(fileData.slug, slug) : undefined
   }
 
-  const navigationPoints = [stops[0], ...stops.slice(1).flatMap((stop) => [...(stop.via ?? []), stop])]
+  const navigationPoints = orientation
+    ? []
+    : [stops[0], ...stops.slice(1).flatMap((stop) => [...(stop.via ?? []), stop])]
   const segments: MapPoint[][] = []
   for (let start = 0; start < navigationPoints.length - 1; start += 4) {
     segments.push(navigationPoints.slice(start, start + 5))
@@ -50,43 +55,46 @@ const RouteMap: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps)
 
   return (
     <section class="route-map" aria-labelledby="route-map-title">
-      <h2 id="route-map-title">מפת המסלול</h2>
-      <p class="route-map__intro">
+      <h2 id="route-map-title">{orientation ? "מפת התמצאות" : "מפת המסלול"}</h2>
+      {orientation ? (
+        <p class="route-map__intro">הסמנים מציינים את כניסות המבקרים לשלושת המוסדות.</p>
+      ) : <p class="route-map__intro">
         {path ? "הקו מציג את תוואי ההליכה שנמדד והמספרים מציינים את התחנות."
           : "המספרים והקו המקווקו מציגים את סדר התחנות."}
         {" Google Maps מחשב תוואי משלו ועשוי לבחור דרך שונה."}
-      </p>
+      </p>}
       <div class="route-map__visual">
         <div
           class="route-map__canvas"
           data-stops={JSON.stringify(stops.map(({ label, lat, lon }) => ({ label, lat, lon })))}
           data-path={path ? JSON.stringify(path) : undefined}
+          data-orientation={orientation ? "true" : undefined}
           role="region"
-          aria-label="מפה אינטראקטיבית של תחנות המסלול"
+          aria-label={orientation ? "מפת כניסות המבקרים" : "מפה אינטראקטיבית של תחנות המסלול"}
         >
           <p class="route-map__status" role="status">המפה האינטראקטיבית נטענת.</p>
         </div>
-        <ol class="route-map__legend">
+        <Legend class="route-map__legend">
           {stops.map((stop) => {
             const href = stop.page ? pageHref(stop.page) : undefined
             return <li>{href ? <a href={href} class="internal">{stop.label}</a> : stop.label}</li>
           })}
-        </ol>
+        </Legend>
       </div>
-      <div class="route-map__actions">
+      {segments.length > 0 && <div class="route-map__actions">
         {segments.map((segment, index) => (
           <a class="route-map__button" href={googleDirectionsUrl(segment)} target="_blank" rel="noopener">
             {segments.length === 1 ? "פתיחת המסלול ב-Google Maps" : `פתיחת חלק ${index + 1} ב-Google Maps`}
           </a>
         ))}
-      </div>
+      </div>}
       {segments.length > 1 && <p class="route-map__note">המסלול פוצל כדי לשמור את כל תחנות הביניים גם בטלפון.</p>}
       {preview && (
         <p class="route-map__note">
           קישורי ההליכה מיועדים לתכנון. ליד המסילה ובחציות פעלו לפי השילוט וההערה בראש הדף.
         </p>
       )}
-      {map?.source && (
+      {!orientation && map?.source && (
         <p class="route-map__source">
           <a href={map.source}>{preview ? "מקור נקודות התחנות" : "מקור האימות"}</a>
           {typeof map.verified === "string" && ` · נבדק ב-${map.verified}`}
