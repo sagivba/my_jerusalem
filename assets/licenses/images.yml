@@ -2555,6 +2555,77 @@ images:
     image_bytes: 315448
     visual_species_match: true
 
+
+  - page: "60-Nature/Plants/Spiny-Burnet.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Sarcopoterium_spinosum_in_Umm_Haratayn_al-Gharbiyah%2C_Syria.jpg/500px-Sarcopoterium_spinosum_in_Umm_Haratayn_al-Gharbiyah%2C_Syria.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260920035541"
+    source_url: "https://commons.wikimedia.org/wiki/File:Sarcopoterium_spinosum_in_Umm_Haratayn_al-Gharbiyah,_Syria.jpg"
+    creator: "Hayan Alhasan"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [500, 667]
+    image_bytes: 193862
+    visual_species_match: true
+
+  - page: "60-Nature/Plants/Hairy-Rockrose.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Pink_Rock-Rose_01.jpg/960px-Pink_Rock-Rose_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20130421201951"
+    source_url: "https://commons.wikimedia.org/wiki/File:Pink_Rock-Rose_01.jpg"
+    creator: "SuperJew"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 723]
+    image_bytes: 291155
+    visual_species_match: true
+
+  - page: "60-Nature/Plants/Syrian-Oregano.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Origanum_syriacum_Nachal_Kziv_2.JPG/960px-Origanum_syriacum_Nachal_Kziv_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20110516111031"
+    source_url: "https://commons.wikimedia.org/wiki/File:Origanum_syriacum_Nachal_Kziv_2.JPG"
+    creator: "Kippi70"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 720]
+    image_bytes: 350383
+    visual_species_match: true
+
+  - page: "60-Nature/Plants/Spiny-Burnet.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Sarcopoterium_spinosum_kz05.jpg/500px-Sarcopoterium_spinosum_kz05.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20230217154116"
+    source_url: "https://commons.wikimedia.org/wiki/File:Sarcopoterium_spinosum_kz05.jpg"
+    creator: "Krzysztof Ziarnek, Kenraiz"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [500, 667]
+    image_bytes: 55590
+    visual_species_match: true
+
+  - page: "60-Nature/Plants/Syrian-Oregano.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Majorana_syriaca_1.jpg/500px-Majorana_syriaca_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20080413152842"
+    source_url: "https://commons.wikimedia.org/wiki/File:Majorana_syriaca_1.jpg"
+    creator: "Gidip"
+    license: "CC BY 3.0"
+    license_url: "https://creativecommons.org/licenses/by/3.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [500, 666]
+    image_bytes: 47557
+    visual_species_match: true
+
 site_branding_illustrations:
   - purpose: "favicon and app icons"
     source_file: "assets/branding/app-icon-source.png"

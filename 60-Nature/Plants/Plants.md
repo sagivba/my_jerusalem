@@ -26,6 +26,9 @@ tags: [index, nature]
 - [[Mastic|אלת המסטיק]]
 - [[Honeysuckle|יערה איטלקית]]
 - [[Caper|צלף קוצני במובן הרחב]]
+- [[Spiny-Burnet|סירה קוצנית]]
+- [[Hairy-Rockrose|לוטם שעיר]]
+- [[Syrian-Oregano|אזוב מצוי]]
 
 ## פרחי בר עונתיים
 
