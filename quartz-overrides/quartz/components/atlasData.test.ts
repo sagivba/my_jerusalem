@@ -2,7 +2,7 @@ import assert from "node:assert/strict"
 import { test } from "node:test"
 import type { QuartzPluginData } from "../plugins/vfile"
 import type { FullSlug } from "../util/path"
-import { publicAtlas, routeIsPreview, routesForPlace } from "./atlasData"
+import { isVisitGuide, publicAtlas, routeIsPreview, routesForPlace } from "./atlasData"
 
 function note(slug: string, fields: Record<string, unknown> = {}): QuartzPluginData {
   return { slug: slug as FullSlug, frontmatter: { title: slug, ...fields } }
@@ -31,6 +31,13 @@ test("counts and lists canonical public notes, with overlapping place and nature
   assert.deepEqual(data.routes.map(({ slug }) => slug), [publishedRoute.slug, anotherRoute.slug])
   assert.equal(routeIsPreview(data.routes[0]), true)
   assert.equal(routeIsPreview(data.routes[1]), false)
+})
+
+test("visit guides keep their label with or without an orientation map", () => {
+  assert.equal(isVisitGuide(note("80-Routes/JWR-29", { visit_guide: true })), true)
+  assert.equal(isVisitGuide(note("80-Routes/JWR-33", { visit_map: { points: [] } })), true)
+  assert.equal(isVisitGuide(note("80-Routes/JWR-20", { route_readiness: "R1" })), false)
+  assert.equal(isVisitGuide(note("80-Routes/JWR-02", { route_map: { verified: true } })), false)
 })
 
 test("an empty public inventory has zero results", () => {

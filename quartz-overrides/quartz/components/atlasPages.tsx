@@ -1,5 +1,5 @@
 import type { QuartzComponent } from "./types"
-import { atlasSlugs, routeIsPreview, routeStopCount } from "./atlasData"
+import { atlasSlugs, isVisitGuide, routeIsPreview, routeStopCount } from "./atlasData"
 import type { QuartzPluginData } from "../plugins/vfile"
 import type { FullSlug } from "../util/path"
 
@@ -22,7 +22,7 @@ export const AtlasPageHeading: QuartzComponent = ({ fileData }) => {
     "70-People": "אנשים בירושלים",
     "80-Routes": "מסלולי הליכה",
   }
-  const label = fileData.frontmatter?.visit_map
+  const label = isVisitGuide(fileData)
     ? "מדריך ביקור"
     : isAtlasCategory(slug) || slug === atlasSlugs.knowledge ? "מפת הידע" : themes[section]
   return label ? <p class="atlas-page-kicker">{label}</p> : null
@@ -62,7 +62,7 @@ export const AtlasRouteAccessNotice: QuartzComponent = ({ fileData }) => {
   const notice = fileData.frontmatter?.route_access_notice
   const hasSpecificNotice = typeof notice === "string" && notice.trim() !== ""
 
-  if (fileData.frontmatter?.visit_map) {
+  if (isVisitGuide(fileData)) {
     return (
       <aside class="atlas-route-access-notice atlas-visit-guide-notice" aria-labelledby="route-access-title">
         <strong id="route-access-title"><VisitGuideIcon />מדריך ביקור ללא מסלול הליכה</strong>
@@ -86,7 +86,7 @@ export const AtlasRouteAccessNotice: QuartzComponent = ({ fileData }) => {
 
 export const AtlasRouteSummary: QuartzComponent = ({ fileData }) => {
   const slug = fileData.slug
-  if (!slug || !isAtlasRoute(fileData) || fileData.frontmatter?.visit_map) return null
+  if (!slug || !isAtlasRoute(fileData) || isVisitGuide(fileData)) return null
   const note = { ...fileData, slug }
   const stops = routeStopCount(note)
   const preview = routeIsPreview(note)
