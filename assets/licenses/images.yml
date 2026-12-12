@@ -2485,6 +2485,76 @@ images:
     image_bytes: 123573
     visual_species_match: true
 
+  - page: "60-Nature/Plants/Judas-Tree.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Cercis_Siliquastrum_Trunk_and_Blossom.jpg/960px-Cercis_Siliquastrum_Trunk_and_Blossom.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20050508124936"
+    source_url: "https://commons.wikimedia.org/wiki/File:Cercis_Siliquastrum_Trunk_and_Blossom.jpg"
+    creator: "Andrew Dunn"
+    license: "CC BY-SA 2.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 720]
+    image_bytes: 318728
+    visual_species_match: true
+
+  - page: "60-Nature/Plants/Palestine-Terebinth.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Pistacia_palaestina.JPG/960px-Pistacia_palaestina.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20110126125614"
+    source_url: "https://commons.wikimedia.org/wiki/File:Pistacia_palaestina.JPG"
+    creator: "איתן פרמן"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 687]
+    image_bytes: 218990
+    visual_species_match: true
+
+  - page: "60-Nature/Plants/Mediterranean-Cypress.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/CypressJerusalem.jpg/500px-CypressJerusalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20261021155408"
+    source_url: "https://commons.wikimedia.org/wiki/File:CypressJerusalem.jpg"
+    creator: "עמית לונן"
+    license: "CC0 1.0"
+    license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [500, 667]
+    image_bytes: 112215
+    visual_species_match: true
+
+  - page: "60-Nature/Plants/Mediterranean-Cypress.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Cupressus_sempervirens_cone_01_by_Line1.jpg/960px-Cupressus_sempervirens_cone_01_by_Line1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20111219063334"
+    source_url: "https://commons.wikimedia.org/wiki/File:Cupressus_sempervirens_cone_01_by_Line1.jpg"
+    creator: "Liné1"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 720]
+    image_bytes: 184865
+    visual_species_match: true
+
+  - page: "60-Nature/Plants/Palestine-Terebinth.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/PikiWiki_Israel_80288_pistacia_palaestina_in_autumn.jpg/960px-PikiWiki_Israel_80288_pistacia_palaestina_in_autumn.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20210816012655"
+    source_url: "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_80288_pistacia_palaestina_in_autumn.jpg"
+    creator: "Uzi Paz Pikiwiki Israel"
+    license: "CC BY 2.5"
+    license_url: "https://creativecommons.org/licenses/by/2.5/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 644]
+    image_bytes: 315448
+    visual_species_match: true
+
 site_branding_illustrations:
   - purpose: "favicon and app icons"
     source_file: "assets/branding/app-icon-source.png"
