@@ -207,6 +207,8 @@ route_map:
 
 ## קריאה משלימה
 
+- ציפורים שתועדו בעמק: [[White-Spectacled-Bulbul|בולבול ממושקף]], [[Hooded-Crow|עורב אפור]] ו[[Laughing-Dove|צוצלת]].
+
 [[Mountain-Gazelle]], [[Eurasian-Coot]], [[Eurasian-Moorhen]], [[Spur-Winged-Lapwing]], [[Green-Toad]], [[Levant-Water-Frog]].
 
 ## מקורות

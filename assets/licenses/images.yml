@@ -2445,6 +2445,46 @@ images:
 
 # Site-branding illustrations supplied by the site owner; generated with ChatGPT.
 # These are illustrations, not documentary photographs. No third-party license is asserted.
+  - page: "60-Nature/Birds/White-Spectacled-Bulbul.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Yellow-vented_Bulbul_%28Pycnonotus_xanthopygos%29.JPG/960px-Yellow-vented_Bulbul_%28Pycnonotus_xanthopygos%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20130607210736"
+    source_url: "https://commons.wikimedia.org/wiki/File:Yellow-vented_Bulbul_%28Pycnonotus_xanthopygos%29.JPG"
+    creator: "Yuvalr"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 640]
+    image_bytes: 77016
+    visual_species_match: true
+  - page: "60-Nature/Birds/Hooded-Crow.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Hooded_Crow%2C_Biblical_Zoo_in_Jerusalem_107035_PikiWiki_Israel.jpg/960px-Hooded_Crow%2C_Biblical_Zoo_in_Jerusalem_107035_PikiWiki_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20240319012522"
+    source_url: "https://commons.wikimedia.org/wiki/File:Hooded_Crow,_Biblical_Zoo_in_Jerusalem_107035_PikiWiki_Israel.jpg"
+    creator: "Davidi Vardi Pikiwiki Israel"
+    license: "CC BY 2.5"
+    license_url: "https://creativecommons.org/licenses/by/2.5/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 640]
+    image_bytes: 150014
+    visual_species_match: true
+  - page: "60-Nature/Birds/Laughing-Dove.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Laughing_Dove_2005.12.23_m051.jpg/960px-Laughing_Dove_2005.12.23_m051.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20060113174649"
+    source_url: "https://commons.wikimedia.org/wiki/File:Laughing_Dove_2005.12.23_m051.jpg"
+    creator: "Ofer Faigon"
+    license: "CC BY 2.5"
+    license_url: "https://creativecommons.org/licenses/by/2.5/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 893]
+    image_bytes: 123573
+    visual_species_match: true
+
 site_branding_illustrations:
   - purpose: "favicon and app icons"
     source_file: "assets/branding/app-icon-source.png"
