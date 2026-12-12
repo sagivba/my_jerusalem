@@ -23,6 +23,8 @@ tags: [index, nature]
 - [[White-Spectacled-Bulbul|בולבול ממושקף]]
 - [[Hooded-Crow|עורב אפור]]
 - [[Laughing-Dove|צוצלת]]
+- [[Eurasian-Jay|עורבני שחור-כיפה]]
+- [[Great-Tit|ירגזי מצוי]]
 
 ## גדות ובריכות
 

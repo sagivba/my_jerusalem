@@ -2626,6 +2626,76 @@ images:
     image_bytes: 47557
     visual_species_match: true
 
+  - page: "60-Nature/Birds/Eurasian-Jay.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/PikiWiki_Israel_42258_garrulus.jpg/500px-PikiWiki_Israel_42258_garrulus.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150422120225"
+    source_url: "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_42258_garrulus.jpg"
+    creator: "Dror Feitelson Pikiwiki Israel"
+    license: "CC BY 2.5"
+    license_url: "https://creativecommons.org/licenses/by/2.5/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [500, 631]
+    image_bytes: 87662
+    visual_species_match: true
+
+  - page: "60-Nature/Birds/Great-Tit.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Great_Tit%2C_Lincoln_Inn_Fields_Park%2C_Holborn%2C_London.jpg/960px-Great_Tit%2C_Lincoln_Inn_Fields_Park%2C_Holborn%2C_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20111011013312"
+    source_url: "https://commons.wikimedia.org/wiki/File:Great_Tit,_Lincoln_Inn_Fields_Park,_Holborn,_London.jpg"
+    creator: "Keven Law"
+    license: "CC BY-SA 2.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 988]
+    image_bytes: 181105
+    visual_species_match: true
+
+  - page: "60-Nature/Mammals/Red-Fox.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Vulpes_vulpes_at_Eshel_HaNasi3%2C_israel.jpg/960px-Vulpes_vulpes_at_Eshel_HaNasi3%2C_israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20141129082211"
+    source_url: "https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_at_Eshel_HaNasi3,_israel.jpg"
+    creator: "מינוזיג - MinoZig"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 624]
+    image_bytes: 219015
+    visual_species_match: true
+
+  - page: "60-Nature/Birds/Eurasian-Jay.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Eurasian_Jay_in_the_Sataf.jpg/960px-Eurasian_Jay_in_the_Sataf.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20110415143703"
+    source_url: "https://commons.wikimedia.org/wiki/File:Eurasian_Jay_in_the_Sataf.jpg"
+    creator: "Matanya"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 721]
+    image_bytes: 218793
+    visual_species_match: true
+
+  - page: "60-Nature/Birds/Great-Tit.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Parus_major_terraesanctae_MHNT.ZOO.2010.11.181.45.jpg/960px-Parus_major_terraesanctae_MHNT.ZOO.2010.11.181.45.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20230212165949"
+    source_url: "https://commons.wikimedia.org/wiki/File:Parus_major_terraesanctae_MHNT.ZOO.2010.11.181.45.jpg"
+    creator: "Roger Culos / Muséum de Toulouse"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 800]
+    image_bytes: 103998
+    visual_species_match: true
+
 site_branding_illustrations:
   - purpose: "favicon and app icons"
     source_file: "assets/branding/app-icon-source.png"

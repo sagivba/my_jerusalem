@@ -18,6 +18,7 @@ tags: [index, nature]
 - [[Southern-White-Breasted-Hedgehog|קיפוד מצוי]]
 - [[Golden-Jackal|תן זהוב]]
 - [[Striped-Hyena|צבוע מפוספס]]
+- [[Red-Fox|שועל מצוי]]
 
 ## פרפרים
 
