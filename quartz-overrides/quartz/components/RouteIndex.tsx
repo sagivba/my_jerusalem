@@ -2,7 +2,7 @@ import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } fro
 import { resolveRelative } from "../util/path"
 import { VisitGuideIcon } from "./atlasPages"
 
-import { noteTitle, publicAtlas, routeIsPreview, routeStopCount } from "./atlasData"
+import { isVisitGuide, noteTitle, publicAtlas, routeIsPreview, routeStopCount } from "./atlasData"
 
 const RouteIndex: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps) => {
   const slug = fileData.slug
@@ -14,7 +14,7 @@ const RouteIndex: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProp
     <ol class="route-index">
       {routes.map((file) => {
         const stops = routeStopCount(file)
-        const visitGuide = Boolean(file.frontmatter?.visit_map)
+        const visitGuide = isVisitGuide(file)
         const preview = !visitGuide && routeIsPreview(file)
         const description = visitGuide ? "תיאור הביקור" : "תיאור המסלול"
         const summary = file.frontmatter?.route_summary

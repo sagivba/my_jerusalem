@@ -1,4 +1,5 @@
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
+import { isVisitGuide } from "./atlasData"
 import style from "./styles/routeMap.scss"
 import { resolveRelative } from "../util/path"
 // @ts-expect-error Quartz loads inline client scripts as strings.
@@ -30,11 +31,11 @@ const googleDirectionsUrl = (stops: MapPoint[]) => {
 const RouteMap: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps) => {
   const map = fileData.frontmatter?.route_map as RouteMapData | undefined
   const visitMap = fileData.frontmatter?.visit_map as { points: MapStop[] } | undefined
-  const orientation = visitMap !== undefined
+  const orientation = isVisitGuide(fileData)
   const preview = !orientation && map?.verified === false
   if (preview && map?.preview !== true) return null
 
-  const stops = (visitMap?.points ?? map?.stops)?.filter((stop) => stop.label && Number.isFinite(stop.lat) && Number.isFinite(stop.lon))
+  const stops = (orientation ? visitMap?.points : map?.stops)?.filter((stop) => stop.label && Number.isFinite(stop.lat) && Number.isFinite(stop.lon))
   if (!stops || stops.length < 2) return null
 
   const path = orientation ? undefined : map?.path
