@@ -2445,6 +2445,257 @@ images:
 
 # Site-branding illustrations supplied by the site owner; generated with ChatGPT.
 # These are illustrations, not documentary photographs. No third-party license is asserted.
+  - page: "60-Nature/Birds/White-Spectacled-Bulbul.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Yellow-vented_Bulbul_%28Pycnonotus_xanthopygos%29.JPG/960px-Yellow-vented_Bulbul_%28Pycnonotus_xanthopygos%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20130607210736"
+    source_url: "https://commons.wikimedia.org/wiki/File:Yellow-vented_Bulbul_%28Pycnonotus_xanthopygos%29.JPG"
+    creator: "Yuvalr"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 640]
+    image_bytes: 77016
+    visual_species_match: true
+  - page: "60-Nature/Birds/Hooded-Crow.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Hooded_Crow%2C_Biblical_Zoo_in_Jerusalem_107035_PikiWiki_Israel.jpg/960px-Hooded_Crow%2C_Biblical_Zoo_in_Jerusalem_107035_PikiWiki_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20240319012522"
+    source_url: "https://commons.wikimedia.org/wiki/File:Hooded_Crow,_Biblical_Zoo_in_Jerusalem_107035_PikiWiki_Israel.jpg"
+    creator: "Davidi Vardi Pikiwiki Israel"
+    license: "CC BY 2.5"
+    license_url: "https://creativecommons.org/licenses/by/2.5/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 640]
+    image_bytes: 150014
+    visual_species_match: true
+  - page: "60-Nature/Birds/Laughing-Dove.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Laughing_Dove_2005.12.23_m051.jpg/960px-Laughing_Dove_2005.12.23_m051.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20060113174649"
+    source_url: "https://commons.wikimedia.org/wiki/File:Laughing_Dove_2005.12.23_m051.jpg"
+    creator: "Ofer Faigon"
+    license: "CC BY 2.5"
+    license_url: "https://creativecommons.org/licenses/by/2.5/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 893]
+    image_bytes: 123573
+    visual_species_match: true
+
+  - page: "60-Nature/Plants/Judas-Tree.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Cercis_Siliquastrum_Trunk_and_Blossom.jpg/960px-Cercis_Siliquastrum_Trunk_and_Blossom.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20050508124936"
+    source_url: "https://commons.wikimedia.org/wiki/File:Cercis_Siliquastrum_Trunk_and_Blossom.jpg"
+    creator: "Andrew Dunn"
+    license: "CC BY-SA 2.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 720]
+    image_bytes: 318728
+    visual_species_match: true
+
+  - page: "60-Nature/Plants/Palestine-Terebinth.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Pistacia_palaestina.JPG/960px-Pistacia_palaestina.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20110126125614"
+    source_url: "https://commons.wikimedia.org/wiki/File:Pistacia_palaestina.JPG"
+    creator: "איתן פרמן"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 687]
+    image_bytes: 218990
+    visual_species_match: true
+
+  - page: "60-Nature/Plants/Mediterranean-Cypress.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/CypressJerusalem.jpg/500px-CypressJerusalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20261021155408"
+    source_url: "https://commons.wikimedia.org/wiki/File:CypressJerusalem.jpg"
+    creator: "עמית לונן"
+    license: "CC0 1.0"
+    license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [500, 667]
+    image_bytes: 112215
+    visual_species_match: true
+
+  - page: "60-Nature/Plants/Mediterranean-Cypress.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Cupressus_sempervirens_cone_01_by_Line1.jpg/960px-Cupressus_sempervirens_cone_01_by_Line1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20111219063334"
+    source_url: "https://commons.wikimedia.org/wiki/File:Cupressus_sempervirens_cone_01_by_Line1.jpg"
+    creator: "Liné1"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 720]
+    image_bytes: 184865
+    visual_species_match: true
+
+  - page: "60-Nature/Plants/Palestine-Terebinth.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/PikiWiki_Israel_80288_pistacia_palaestina_in_autumn.jpg/960px-PikiWiki_Israel_80288_pistacia_palaestina_in_autumn.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20210816012655"
+    source_url: "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_80288_pistacia_palaestina_in_autumn.jpg"
+    creator: "Uzi Paz Pikiwiki Israel"
+    license: "CC BY 2.5"
+    license_url: "https://creativecommons.org/licenses/by/2.5/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 644]
+    image_bytes: 315448
+    visual_species_match: true
+
+
+  - page: "60-Nature/Plants/Spiny-Burnet.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Sarcopoterium_spinosum_in_Umm_Haratayn_al-Gharbiyah%2C_Syria.jpg/500px-Sarcopoterium_spinosum_in_Umm_Haratayn_al-Gharbiyah%2C_Syria.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260920035541"
+    source_url: "https://commons.wikimedia.org/wiki/File:Sarcopoterium_spinosum_in_Umm_Haratayn_al-Gharbiyah,_Syria.jpg"
+    creator: "Hayan Alhasan"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [500, 667]
+    image_bytes: 193862
+    visual_species_match: true
+
+  - page: "60-Nature/Plants/Hairy-Rockrose.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Pink_Rock-Rose_01.jpg/960px-Pink_Rock-Rose_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20130421201951"
+    source_url: "https://commons.wikimedia.org/wiki/File:Pink_Rock-Rose_01.jpg"
+    creator: "SuperJew"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 723]
+    image_bytes: 291155
+    visual_species_match: true
+
+  - page: "60-Nature/Plants/Syrian-Oregano.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Origanum_syriacum_Nachal_Kziv_2.JPG/960px-Origanum_syriacum_Nachal_Kziv_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20110516111031"
+    source_url: "https://commons.wikimedia.org/wiki/File:Origanum_syriacum_Nachal_Kziv_2.JPG"
+    creator: "Kippi70"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 720]
+    image_bytes: 350383
+    visual_species_match: true
+
+  - page: "60-Nature/Plants/Spiny-Burnet.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Sarcopoterium_spinosum_kz05.jpg/500px-Sarcopoterium_spinosum_kz05.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20230217154116"
+    source_url: "https://commons.wikimedia.org/wiki/File:Sarcopoterium_spinosum_kz05.jpg"
+    creator: "Krzysztof Ziarnek, Kenraiz"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [500, 667]
+    image_bytes: 55590
+    visual_species_match: true
+
+  - page: "60-Nature/Plants/Syrian-Oregano.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Majorana_syriaca_1.jpg/500px-Majorana_syriaca_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20080413152842"
+    source_url: "https://commons.wikimedia.org/wiki/File:Majorana_syriaca_1.jpg"
+    creator: "Gidip"
+    license: "CC BY 3.0"
+    license_url: "https://creativecommons.org/licenses/by/3.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [500, 666]
+    image_bytes: 47557
+    visual_species_match: true
+
+  - page: "60-Nature/Birds/Eurasian-Jay.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/PikiWiki_Israel_42258_garrulus.jpg/500px-PikiWiki_Israel_42258_garrulus.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150422120225"
+    source_url: "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_42258_garrulus.jpg"
+    creator: "Dror Feitelson Pikiwiki Israel"
+    license: "CC BY 2.5"
+    license_url: "https://creativecommons.org/licenses/by/2.5/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [500, 631]
+    image_bytes: 87662
+    visual_species_match: true
+
+  - page: "60-Nature/Birds/Great-Tit.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Great_Tit%2C_Lincoln_Inn_Fields_Park%2C_Holborn%2C_London.jpg/960px-Great_Tit%2C_Lincoln_Inn_Fields_Park%2C_Holborn%2C_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20111011013312"
+    source_url: "https://commons.wikimedia.org/wiki/File:Great_Tit,_Lincoln_Inn_Fields_Park,_Holborn,_London.jpg"
+    creator: "Keven Law"
+    license: "CC BY-SA 2.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 988]
+    image_bytes: 181105
+    visual_species_match: true
+
+  - page: "60-Nature/Mammals/Red-Fox.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Vulpes_vulpes_at_Eshel_HaNasi3%2C_israel.jpg/960px-Vulpes_vulpes_at_Eshel_HaNasi3%2C_israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20141129082211"
+    source_url: "https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_at_Eshel_HaNasi3,_israel.jpg"
+    creator: "מינוזיג - MinoZig"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 624]
+    image_bytes: 219015
+    visual_species_match: true
+
+  - page: "60-Nature/Birds/Eurasian-Jay.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Eurasian_Jay_in_the_Sataf.jpg/960px-Eurasian_Jay_in_the_Sataf.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20110415143703"
+    source_url: "https://commons.wikimedia.org/wiki/File:Eurasian_Jay_in_the_Sataf.jpg"
+    creator: "Matanya"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 721]
+    image_bytes: 218793
+    visual_species_match: true
+
+  - page: "60-Nature/Birds/Great-Tit.md"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Parus_major_terraesanctae_MHNT.ZOO.2010.11.181.45.jpg/960px-Parus_major_terraesanctae_MHNT.ZOO.2010.11.181.45.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20230212165949"
+    source_url: "https://commons.wikimedia.org/wiki/File:Parus_major_terraesanctae_MHNT.ZOO.2010.11.181.45.jpg"
+    creator: "Roger Culos / Muséum de Toulouse"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-12"
+    source_page_http: 200
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [960, 800]
+    image_bytes: 103998
+    visual_species_match: true
+
 site_branding_illustrations:
   - purpose: "favicon and app icons"
     source_file: "assets/branding/app-icon-source.png"
@@ -2498,3 +2749,123 @@ generated_editorial_illustrations:
     description: "Schematic exploded view of a gravity-fed channel through a ridge; not a measured drawing or reconstruction"
     dimensions: [1300, 975]
     verification_date: "2026-12-04"
+  - page: "01-Destination/Western-Wall.md"
+    alt: "דגם ירושלים במבט מדרום מערב. הר הבית במרחק, מעבר לבתי העיר העליונה"
+    creator: "Daniel Case"
+    date: "15.4.2009"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Holyland_Jerusalem_model_panorama_from_southwest.jpg/960px-Holyland_Jerusalem_model_panorama_from_southwest.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Holyland_Jerusalem_model_panorama_from_southwest.jpg"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    changes: "ללא עריכה, תצוגה מוקטנת של ויקישיתוף"
+    verification_date: "2026-12-12"
+  - page: "01-Destination/Western-Wall.md"
+    alt: "תקריב של אבנים ומישקים בכותל המערבי"
+    creator: "Danielrosehill"
+    date: "19.9.2025"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Western_Wall_stones%2C_closeup.jpg/960px-Western_Wall_stones%2C_closeup.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File%3AWestern_Wall_stones%2C_closeup.jpg"
+    license: "CC BY 4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    changes: "ללא עריכה, תצוגה מוקטנת של ויקישיתוף"
+    verification_date: "2026-12-12"
+  - page: "01-Destination/Western-Wall.md"
+    alt: "שרידי קשת רובינסון בולטים מן הפן המערבי של הקיר"
+    creator: "Brian Jeffery Beggerly"
+    date: "4.3.2007"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/The_remains_of_Robinson%27s_Arch_on_the_western_side_of_the_Temple_Mount.jpg/960px-The_remains_of_Robinson%27s_Arch_on_the_western_side_of_the_Temple_Mount.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File%3AThe_remains_of_Robinson%27s_Arch_on_the_western_side_of_the_Temple_Mount.jpg"
+    license: "CC BY 2.0"
+    license_url: "https://creativecommons.org/licenses/by/2.0/"
+    changes: "ללא עריכה, תצוגה מוקטנת של ויקישיתוף"
+    verification_date: "2026-12-12"
+  - page: "01-Destination/Western-Wall.md"
+    alt: "מתפללים בסמטה הצרה מול הכותל בראשית המאה העשרים"
+    creator: "צלמי המושבה האמריקאית"
+    date: "תחילת המאה ה-20"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/JerusalemWailingWall.jpg/960px-JerusalemWailingWall.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File%3AJerusalemWailingWall.jpg"
+    license: "נחלת הכלל בארה\"ב"
+    license_url: "https://commons.wikimedia.org/wiki/File%3AJerusalemWailingWall.jpg#Licensing"
+    changes: "ללא עריכה, תצוגה מוקטנת של ויקישיתוף"
+    verification_date: "2026-12-12"
+  - page: "01-Destination/Western-Wall.md"
+    alt: "הרב שלמה גורן תוקע בשופר בין החיילים ליד הכותל"
+    creator: "דוד רובינגר, לע\"מ"
+    date: "7.6.1967"
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Six_Day_War._Army_chief_chaplain_rabbi_Shlomo_Goren%2C_who_is_surrounded_by_IDF_soldiers%2C_blows_the_shofar_in_front_of_the_western_wall_in_Jerusalem._June_1967._D327-043.jpg/500px-thumbnail.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File%3ASix_Day_War._Army_chief_chaplain_rabbi_Shlomo_Goren%2C_who_is_surrounded_by_IDF_soldiers%2C_blows_the_shofar_in_front_of_the_western_wall_in_Jerusalem._June_1967._D327-043.jpg"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    changes: "ללא עריכה, תצוגה מוקטנת של ויקישיתוף"
+    verification_date: "2026-12-12"
+  - page: "01-Destination/Western-Wall.md"
+    alt: "מעמד ברכת הכוהנים בחול המועד סוכות בכותל המערבי"
+    creator: "Eliel Joseph Schafler"
+    date: ""
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/2/26/PRIESTLY_BLESSING_-BIRCAT_CHOHANIM_AT_THE_WESTERN_WALL_HOL_HAMOED_SUCCOT_derived.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File%3APRIESTLY_BLESSING_-BIRCAT_CHOHANIM_AT_THE_WESTERN_WALL_HOL_HAMOED_SUCCOT_derived.jpg"
+    license: "CC BY 3.0"
+    license_url: "https://creativecommons.org/licenses/by/3.0/"
+    changes: "ללא עריכה, תצוגה מוקטנת של ויקישיתוף"
+    verification_date: "2026-12-12"
+  - page: "01-Destination/Western-Wall.md"
+    alt: "פרי בשל של צלף ובו זרעים"
+    creator: "Roberto Ricci"
+    date: ""
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Capparis_Spinosa.jpg/960px-Capparis_Spinosa.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Capparis_Spinosa.jpg"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    changes: "ללא עריכה, תצוגה מוקטנת של ויקישיתוף"
+    verification_date: "2026-12-12"
+  - page: "01-Destination/Western-Wall.md"
+    alt: "סיס חומות במעוף, כנפיו הארוכות מתעקלות כחרמש"
+    creator: "Paweł Kuźniar"
+    date: ""
+    image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Apus_apus_01.jpg/500px-Apus_apus_01.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Apus_apus_01.jpg"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    changes: "ללא עריכה, תצוגה מוקטנת של ויקישיתוף"
+    verification_date: "2026-12-12"
+  - page: "01-Destination/Western-Wall.md"
+    file: "assets/western-wall/v01.svg"
+    creator: "Generated with ChatGPT for My Jerusalem"
+    permission: "Project-requested illustration; publication authorized by site owner"
+    source_url: "https://www.imj.org.il/ar/node/104"
+    description: "המקדש, ההר והרחוב ממערב - המחשה סכמטית ללא קנה מידה"
+    changes: "Original SVG"
+    verification_date: "2026-12-12"
+  - page: "01-Destination/Western-Wall.md"
+    file: "assets/western-wall/v02.svg"
+    creator: "Generated with ChatGPT for My Jerusalem"
+    permission: "Project-requested illustration; publication authorized by site owner"
+    source_url: "https://thekotel.org/he/kotel-about-what_is_western_wall/%D7%9E%D7%94%D7%95-%D7%94%D7%9B%D7%95%D7%AA%D7%9C-%D7%94%D7%9E%D7%A2%D7%A8%D7%91%D7%99/"
+    description: "מפלס אחד למעלה, שניים למטה - המחשה סכמטית ללא קנה מידה"
+    changes: "Original SVG"
+    verification_date: "2026-12-12"
+  - page: "01-Destination/Western-Wall.md"
+    file: "assets/western-wall/v03.svg"
+    creator: "Generated with ChatGPT for My Jerusalem"
+    permission: "Project-requested illustration; publication authorized by site owner"
+    source_url: "https://www.gutenberg.org/cache/epub/20239/pg20239-images.html"
+    description: "מהמחצבה עד לנדבך - המחשה סכמטית ללא קנה מידה"
+    changes: "Original SVG"
+    verification_date: "2026-12-12"
+  - page: "01-Destination/Western-Wall.md"
+    file: "assets/western-wall/v05.svg"
+    creator: "Generated with ChatGPT for My Jerusalem"
+    permission: "Project-requested illustration; publication authorized by site owner"
+    source_url: "https://cojs.org/kathleen-ritmeyer-and-leen-ritmeyer-reconstructing-herods-temple-mount-in-jerusalem-biblical-archaeology-review-15-6-1989/"
+    description: "קשת רובינסון בפירוק לרכיבים - המחשה סכמטית ללא קנה מידה"
+    changes: "Original SVG"
+    verification_date: "2026-12-12"
+  - page: "01-Destination/Western-Wall.md"
+    file: "assets/western-wall/v06.svg"
+    creator: "Generated with ChatGPT for My Jerusalem"
+    permission: "Project-requested illustration; publication authorized by site owner"
+    source_url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0233307"
+    description: "שני סיורים, שתי שאלות - המחשה סכמטית ללא קנה מידה"
+    changes: "Original SVG"
+    verification_date: "2026-12-12"

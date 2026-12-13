@@ -20,6 +20,11 @@ tags: [index, nature]
 - [[Syrian-Woodpecker|נקר סורי]]
 - [[Common-Kestrel|בז מצוי]]
 - [[Tristrams-Starling|טריסטרמית]]
+- [[White-Spectacled-Bulbul|בולבול ממושקף]]
+- [[Hooded-Crow|עורב אפור]]
+- [[Laughing-Dove|צוצלת]]
+- [[Eurasian-Jay|עורבני שחור-כיפה]]
+- [[Great-Tit|ירגזי מצוי]]
 
 ## גדות ובריכות
 

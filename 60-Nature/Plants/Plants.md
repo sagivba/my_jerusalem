@@ -17,12 +17,18 @@ tags: [index, nature]
 - [[Aleppo-Pine|אורן ירושלים]]
 - [[Palestine-Oak|אלון מצוי]]
 - [[Fig|תאנה]]
+- [[Judas-Tree|כליל החורש]]
+- [[Palestine-Terebinth|אלה ארץ-ישראלית]]
+- [[Mediterranean-Cypress|ברוש מצוי]]
 
 ## שיחים, מטפסים וצומח קירות
 
 - [[Mastic|אלת המסטיק]]
 - [[Honeysuckle|יערה איטלקית]]
 - [[Caper|צלף קוצני במובן הרחב]]
+- [[Spiny-Burnet|סירה קוצנית]]
+- [[Hairy-Rockrose|לוטם שעיר]]
+- [[Syrian-Oregano|אזוב מצוי]]
 
 ## פרחי בר עונתיים
 
