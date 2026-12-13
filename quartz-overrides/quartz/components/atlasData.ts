@@ -66,6 +66,10 @@ export function noteTitle(note: PublicNote) {
   return typeof name === "string" && name.trim() ? name : note.frontmatter?.title ?? note.slug
 }
 
+export function isVisitGuide(note: QuartzPluginData) {
+  return note.frontmatter?.visit_guide === true || Boolean(note.frontmatter?.visit_map)
+}
+
 export function routeIsPreview(note: PublicNote) {
   const map = note.frontmatter?.route_map as { preview?: boolean } | undefined
   return note.frontmatter?.route_readiness === "R1" || map?.preview === true
