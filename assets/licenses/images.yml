@@ -1803,6 +1803,18 @@ images:
     verification_date: "2026-12-02"
     image_http: 200
     image_content_type: "image/jpeg"
+  - page: "01-Destination/Nahalat.md"
+    file: "assets/images/nachlaot-neighborhoods-map.jpg"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/6/64/Nachlaot_map.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Nachlaot_map.jpg"
+    creator: "תמר הירדני"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    verification_date: "2026-12-14"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [1000, 778]
+    image_bytes: 221653
   - page: "01-Destination/National-Library-of-Israel.md"
     image_url: "https://upload.wikimedia.org/wikipedia/commons/a/a4/%D7%94%D7%A1%D7%A4%D7%A8%D7%99%D7%99%D7%94_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%AA%2C_%D7%97%D7%96%D7%99%D7%AA_%D7%9E%D7%A2%D7%A8%D7%91%D7%99%D7%AA.jpg"
     source_url: "https://commons.wikimedia.org/wiki/File:%D7%94%D7%A1%D7%A4%D7%A8%D7%99%D7%99%D7%94_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%AA,_%D7%97%D7%96%D7%99%D7%AA_%D7%9E%D7%A2%D7%A8%D7%91%D7%99%D7%AA.jpg"
