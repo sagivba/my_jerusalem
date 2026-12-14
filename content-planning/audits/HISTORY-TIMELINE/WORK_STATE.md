@@ -2,7 +2,7 @@
 
 - 2026-12-05 — הורחבו האולמות הקיימים `#first` ו־`#babylon`. ההרחבה כוללת את המחקר על הביצורים, מפעלי המים והחיים בעיר, וכן את חורבן ירושלים, ההמשכיות ביהודה וחיי הגולים. נשמרו התמונות הקיימות, הקרדיטים ומנגנון הגיבוי; הצעות לנכסים חדשים לא הוטמעו.
 
-Status: six additional images verified for the pull request. Publication awaits review and merge.
+עדכון 14.12.2026 - [דוח קבלה ותוצאות בדיקות](BETA-ACCEPTANCE-2026-12-14.md). המפה של 1858 שוב משובצת באולם העות'מאני. ששת הנכסים מהסבב הקודם תועדו והועלו במסגרת PR #72. התיעוד להלן מתאר את מצבם בסבב ההוא.
 
 The original HTML and manifest in this directory preserve the v4 snapshot. The active page is `quartz-overrides/history-timeline.html`. The snapshot began at `8a5b1894`. On 2026-12-04, `timeline/madaba-verified-source-20261204` was one commit ahead of `main` and two behind. The verified Madaba photograph from `ca4d353` was carried forward onto `main` (`6ce96d5`) with the other image updates.
 

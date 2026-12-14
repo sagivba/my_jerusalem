@@ -2336,8 +2336,12 @@ images:
     creator: "Dafna Gazit / Israel Antiquities Authority; Amir et al. (2022), PLOS ONE, Fig. 3"
     license: "CC BY 4.0"
     license_url: "https://creativecommons.org/licenses/by/4.0/"
-    verification_date: "2026-12-04"
-    image_http: 200
+    verification_date: "2026-12-14"
+    local_file: "quartz-overrides/quartz/static/history/babylon/destruction-jars.webp"
+    local_content_type: "image/webp"
+    local_dimensions: [1400, 1012]
+    modifications: "Figure 3 extracted from the open access publisher PDF, resized and converted to WebP."
+    verification_note: "Publisher image endpoint did not complete its redirect on recheck. Source figure and credit reverified via the PDF."
     image_content_type: "image/png"
     image_dimensions: [2250, 1627]
   - page: "quartz-overrides/history-timeline.html"
@@ -2425,7 +2429,12 @@ images:
     creator: "C. W. M. van de Velde / Eran Laor Cartographic Collection, National Library of Israel"
     license: "Public Domain (PD-Art)"
     license_url: "https://creativecommons.org/publicdomain/mark/1.0/"
-    verification_date: "2026-12-04"
+    verification_date: "2026-12-14"
+    local_file: "quartz-overrides/quartz/static/history/ottoman/van-de-velde-1858.webp"
+    local_content_type: "image/webp"
+    local_dimensions: [1800, 1381]
+    modifications: "Resized and converted to WebP."
+    verification_note: "NLI record confirms public domain and collection credit: https://www.nli.org.il/en/maps/NNL_MAPS_JER990023681940205171/NLI"
     image_http: 200
     image_content_type: "image/jpeg"
     image_dimensions: [2660, 2041]
@@ -2454,6 +2463,23 @@ images:
     image_content_type: "image/jpeg"
     image_dimensions: [1280,886]
     verification_note: "Exact 1280px thumbnail opened and visually checked 2026-12-06. Northeast facade ceramic panel, Arabic inscriptions, geometric and vegetal decoration; modern photograph of later cladding, not evidence of Umayyad mosaic. Display resized without content modification."
+
+  - page: "quartz-overrides/history-timeline.html"
+    section: "ayyubid"
+    image_url: "https://upload.wikimedia.org/wikipedia/commons/8/85/Jerusalem-Church-of-St-Anne-DZCA-1209.jpg"
+    source_url: "https://commons.wikimedia.org/wiki/File:Jerusalem-Church-of-St-Anne-DZCA-1209.jpg"
+    creator: "Bukvoed"
+    license: "CC BY 4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    verification_date: "2026-12-14"
+    image_http: 200
+    image_content_type: "image/jpeg"
+    image_dimensions: [5472, 3648]
+    local_file: "quartz-overrides/quartz/static/history/ayyubid/salahiyya-inscription.webp"
+    local_content_type: "image/webp"
+    local_dimensions: [1500, 1000]
+    modifications: "Resized and converted to WebP."
+    verification_note: "Own work dated 2021-07-24. The inscription and portal match the al-Salahiyya foundation inscription, AH 588 / 1192–1193 (Thesaurus d’Épigraphie Islamique, record 8184)."
 
 # Site-branding illustrations supplied by the site owner; generated with ChatGPT.
 # These are illustrations, not documentary photographs. No third-party license is asserted.
