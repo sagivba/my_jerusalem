@@ -2,7 +2,7 @@ import { h } from "preact"
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
 import type { QuartzComponent } from "./quartz/components/types"
-import { AtlasPageHeading, AtlasPlaceAccessNotice, AtlasRouteAccessNotice, AtlasRouteSummary, isAtlasRoute } from "./quartz/components/atlasPages"
+import { AtlasPageHeading, AtlasPlaceAccessNotice, AtlasRouteAccessNotice, AtlasRouteSummary, AtlasRouteTitle, isAtlasRoute } from "./quartz/components/atlasPages"
 import CityMap from "./quartz/components/CityMap"
 import { jerusalemMap } from "./quartz/components/jerusalemMap"
 import siteConfig from "./site.config.json"
@@ -21,7 +21,7 @@ const travelExplorer = Component.Explorer({
       "02-Day-Trips/index": "טיולי יום מחוץ לעיר",
       "60-Nature/index": "טבע ונוף",
       "70-People/index": "אישים ודמויות",
-      "80-Routes/index": "מסלולי הליכה",
+      "80-Routes/index": "סיורי הליכה ומדריכי ביקור",
     }
     const label = labels[node.slug]
     if (label) node.displayName = label
@@ -34,7 +34,7 @@ const breadcrumbs = Component.Breadcrumbs({
   folderLabels: {
     "00-Index": "מדורים",
     "01-Destination": "מקומות",
-    "80-Routes": "מסלולי הליכה",
+    "80-Routes": "סיורים ומדריכי ביקור",
     "60-Nature": "טבע",
     "60-Nature/Birds": "ציפורים",
     "60-Nature/Mammals": "יונקים ובעלי חיים נוספים",
@@ -43,6 +43,11 @@ const breadcrumbs = Component.Breadcrumbs({
     tags: "תגיות",
   },
 })
+
+const ArticleTitle = Component.ArticleTitle()
+const ContentTitle: QuartzComponent = (props) =>
+  isAtlasRoute(props.fileData) ? h(AtlasRouteTitle, props) : h(ArticleTitle, props)
+Object.assign(ContentTitle, ArticleTitle)
 
 const TableOfContents = Component.TableOfContents()
 const RouteTableOfContents: QuartzComponent = ({ fileData, ...props }) => {
@@ -71,7 +76,7 @@ export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
     breadcrumbs,
     AtlasPageHeading,
-    Component.ArticleTitle(),
+    ContentTitle,
     AtlasRouteAccessNotice,
     AtlasPlaceAccessNotice,
     AtlasRouteSummary,

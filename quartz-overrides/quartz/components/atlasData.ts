@@ -35,7 +35,8 @@ export function publicAtlas(allFiles: QuartzPluginData[]) {
   const places = knowledge.filter((note) => note.frontmatter?.type === "place")
   const nature = knowledge.filter((note) => topLevel(note.slug) === "60-Nature")
   const routes = content.filter(isListedRoute).sort((left, right) => left.slug.localeCompare(right.slug))
-  return { notes, knowledge, places, nature, routes }
+  return { notes, knowledge, places, nature, routes,
+    walkingTours: routes.filter(isWalkingTour), visitGuides: routes.filter(isVisitGuide) }
 }
 
 function isListedRoute(note: PublicNote) {
@@ -45,7 +46,7 @@ function isListedRoute(note: PublicNote) {
 
 // Match route metadata, not generic backlinks: a source or suggested reading is not a stop.
 export function routesForPlace(slug: FullSlug, allFiles: QuartzPluginData[]) {
-  const { places, routes } = publicAtlas(allFiles)
+  const { places, walkingTours } = publicAtlas(allFiles)
   if (!places.some((place) => place.slug === slug)) return []
 
   const basename = slug.split("/").at(-1)
@@ -53,7 +54,7 @@ export function routesForPlace(slug: FullSlug, allFiles: QuartzPluginData[]) {
   const matches = (target: unknown) =>
     target === slug || (uniqueBasename && target === basename)
 
-  return routes.filter((route) => {
+  return walkingTours.filter((route) => {
     const map = route.frontmatter?.route_map as { stops?: Array<{ page?: unknown } | null> } | undefined
     if (Array.isArray(map?.stops) && map.stops.some((stop) => matches(stop?.page))) return true
     const passages = route.frontmatter?.route_passes_places
@@ -66,8 +67,27 @@ export function noteTitle(note: PublicNote) {
   return typeof name === "string" && name.trim() ? name : note.frontmatter?.title ?? note.slug
 }
 
-export function isVisitGuide(note: QuartzPluginData) {
+// Keep explicit map mode independent of the public classification, so existing
+// orientation and preliminary route maps are preserved unchanged.
+export function hasVisitGuideMapMode(note: QuartzPluginData) {
   return note.frontmatter?.visit_guide === true || Boolean(note.frontmatter?.visit_map)
+}
+
+export function isWalkingTour(note: QuartzPluginData) {
+  const readiness = note.frontmatter?.route_readiness
+  const map = note.frontmatter?.route_map as { verified?: boolean | string; preview?: boolean } | undefined
+  return note.frontmatter?.type === "route" && !hasVisitGuideMapMode(note) && (readiness === "R3" || readiness === "R4") &&
+    map?.verified === true &&
+    map.preview !== true
+}
+
+export function isVisitGuide(note: QuartzPluginData) {
+  return note.frontmatter?.type === "route" && !isWalkingTour(note)
+}
+
+export function hasRouteAccessNotice(note: QuartzPluginData) {
+  const notice = note.frontmatter?.route_access_notice
+  return typeof notice === "string" && notice.trim() !== ""
 }
 
 export function routeIsPreview(note: PublicNote) {

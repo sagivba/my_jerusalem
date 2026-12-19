@@ -117,7 +117,7 @@
 
   .atlas-metrics {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 1px;
     border: 1px solid var(--atlas-border);
     border-radius: 8px;
@@ -436,23 +436,13 @@
   > li > a {
     display: inline-flex;
     align-items: center;
+    gap: 0.35rem;
+    direction: rtl;
     min-block-size: 44px;
     padding: 0;
     background: transparent;
     text-decoration: underline;
     text-underline-offset: 0.2em;
-  }
-
-  .atlas-route-access-icon {
-    display: inline-grid;
-    place-items: center;
-    inline-size: 1.3rem;
-    block-size: 1.3rem;
-    margin-inline-start: 0.35rem;
-    flex: none;
-    color: #a51828;
-
-    svg { inline-size: 100%; block-size: 100%; }
   }
 
   .atlas-route-row-meta {
@@ -638,7 +628,7 @@
 }
 
 
-:root[saved-theme="dark"] .page #quartz-body .center .atlas-category .route-index .atlas-route-access-icon {
+:root[saved-theme="dark"] .atlas-route-access-icon {
   color: #ff8290;
 }
 
@@ -708,4 +698,24 @@
   }
 
   .atlas-visit-guide-icon { margin-inline-start: 0; }
+}
+
+.atlas-route-access-icon {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 1.3em;
+  block-size: 1.3em;
+  flex: none;
+  color: #a51828;
+
+  svg { inline-size: 100%; block-size: 100%; }
+}
+
+.atlas-route-title {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35em;
+
+  .atlas-route-access-icon { align-self: center; inline-size: 0.85em; block-size: 0.85em; }
+  span { min-inline-size: 0; }
 }

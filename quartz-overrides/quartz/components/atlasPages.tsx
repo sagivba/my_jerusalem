@@ -1,5 +1,5 @@
 import type { QuartzComponent } from "./types"
-import { atlasSlugs, isVisitGuide, routeIsPreview, routeStopCount } from "./atlasData"
+import { atlasSlugs, hasRouteAccessNotice, isWalkingTour, isVisitGuide, routeIsPreview, routeStopCount } from "./atlasData"
 import type { QuartzPluginData } from "../plugins/vfile"
 import type { FullSlug } from "../util/path"
 
@@ -20,7 +20,7 @@ export const AtlasPageHeading: QuartzComponent = ({ fileData }) => {
     "02-Day-Trips": "סביב ירושלים",
     "60-Nature": "טבע בירושלים",
     "70-People": "אנשים בירושלים",
-    "80-Routes": "מסלולי הליכה",
+    "80-Routes": "סיור הליכה",
   }
   const label = isVisitGuide(fileData)
     ? "מדריך ביקור"
@@ -57,6 +57,29 @@ export function VisitGuideIcon() {
   )
 }
 
+export function RouteAccessIcon() {
+  return (
+    <span class="atlas-route-access-icon" role="img"
+      aria-label="בדיקת גישה לפני היציאה" title="בדיקת גישה לפני היציאה">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+        stroke-linecap="round" aria-hidden="true" focusable="false">
+        <circle cx="12" cy="12" r="9.5" />
+        <path d="M12 7.5v5.25m0 3.3h.01" />
+      </svg>
+    </span>
+  )
+}
+
+export const AtlasRouteTitle: QuartzComponent = ({ fileData }) => {
+  if (!isAtlasRoute(fileData)) return null
+  return (
+    <h1 class="article-title atlas-route-title" dir="rtl">
+      {isWalkingTour(fileData) && hasRouteAccessNotice(fileData) && <RouteAccessIcon />}
+      <span>{fileData.frontmatter?.title}</span>
+    </h1>
+  )
+}
+
 export const AtlasRouteAccessNotice: QuartzComponent = ({ fileData }) => {
   if (!isAtlasRoute(fileData)) return null
   const notice = fileData.frontmatter?.route_access_notice
@@ -65,8 +88,10 @@ export const AtlasRouteAccessNotice: QuartzComponent = ({ fileData }) => {
   if (isVisitGuide(fileData)) {
     return (
       <aside class="atlas-route-access-notice atlas-visit-guide-notice" aria-labelledby="route-access-title">
-        <strong id="route-access-title"><VisitGuideIcon />מדריך ביקור ללא מסלול הליכה</strong>
+        <strong id="route-access-title"><VisitGuideIcon />מדריך ביקור ללא מסלול הליכה מאומת</strong>
         {hasSpecificNotice && <p>{notice}</p>}
+        {(fileData.frontmatter?.route_map as { preview?: boolean } | undefined)?.preview === true &&
+          <p>המפה והתוואי המוצגים בהמשך הם גרסה מוקדמת לתכנון בלבד, ולא מסלול הליכה מאומת.</p>}
       </aside>
     )
   }

@@ -1,4 +1,5 @@
 import Content from "./pages/Content"
+import FolderContent from "./pages/FolderContent"
 import RouteIndex from "./RouteIndex"
 import { isAtlasCategory } from "./atlasPages"
 import type { QuartzComponent, QuartzComponentProps } from "./types"
@@ -9,6 +10,7 @@ import styles from "./styles/editorialContent.scss"
 
 const OriginalContent = Content()
 const NumberedRoutes = RouteIndex()
+const OriginalFolderContent = FolderContent()
 const numberFormat = new Intl.NumberFormat("he-IL")
 const featuredRouteSlugs = ["80-Routes/JWR-12", "80-Routes/JWR-14", "80-Routes/JWR-01"]
 
@@ -50,18 +52,19 @@ function EditorialHome({ allFiles }: QuartzComponentProps) {
   const metrics = [
     { key: "knowledge", title: "ערכי ידע", count: data.knowledge.length, url: href(atlasSlugs.knowledge) },
     { key: "places", title: "מקומות ואתרים", count: data.places.length, url: href(atlasSlugs.places) },
-    { key: "routes", title: "מסלולי הליכה", count: data.routes.length, url: href(atlasSlugs.routes) },
+    { key: "routes", title: "סיורי הליכה", count: data.walkingTours.length, url: href(atlasSlugs.routes) + "#walking-tours" },
+    { key: "visit-guides", title: "מדריכי ביקור", count: data.visitGuides.length, url: href(atlasSlugs.routes) + "#visit-guides" },
     { key: "nature", title: "ערכי טבע", count: data.nature.length, url: href(atlasSlugs.nature) },
   ]
   const gateways = [
     { title: "מקומות ושכונות", copy: "מהסמטאות והחצרות ועד למבני הציבור והשערים.", url: href(atlasSlugs.places) },
-    { title: "מסלולי הליכה", copy: "סיורים עצמאיים, סדר תחנות והקשר לכל מקום.", url: href(atlasSlugs.routes) },
+    { title: "סיורי הליכה ומדריכי ביקור", copy: "מסלולים מאומתים ומדריכים לביקור עצמאי.", url: href(atlasSlugs.routes) },
     { title: "היסטוריה וארכאולוגיה", copy: "שרידים ומערכות מים עתיקות.", url: placeSection(themes.archaeology) },
     { title: "אדריכלות ושיטות בנייה", copy: "אבן, קשתות, חצרות ושיטות בנייה.", url: href(atlasSlugs.architecture) },
     { title: "טבע בירושלים", copy: "צמחייה, בעלי חיים ונופי ההר.", url: href(atlasSlugs.nature) },
     { title: "מוזיאונים ותרבות", copy: "אוספים, אמנות ומוסדות ציבור.", url: placeSection(themes.museums) },
   ]
-  const publicRoutes = new Map(data.routes.map((route) => [route.slug, route]))
+  const publicRoutes = new Map(data.walkingTours.map((route) => [route.slug, route]))
   const featured = featuredRouteSlugs.flatMap((slug) => {
     const route = publicRoutes.get(slug as FullSlug)
     return route ? [route] : []
@@ -77,7 +80,7 @@ function EditorialHome({ allFiles }: QuartzComponentProps) {
           <h1 id="atlas-home-title">ירושלים,<br />שכבה אחר שכבה</h1>
           <p>מדריך להיכרות עם העיר דרך רחובותיה, סיפורי המקום, האדריכלות והטבע שלה.</p>
           <div class="atlas-actions">
-            <a class="atlas-button" href={href(atlasSlugs.routes)}>בחרו מסלול הליכה</a>
+            <a class="atlas-button" href={href(atlasSlugs.routes)}>בחרו סיור הליכה או מדריך ביקור</a>
             <a class="atlas-button atlas-button-alt" href={href(atlasSlugs.places)}>גלו מקומות ושכונות</a>
             <a class="atlas-button atlas-button-alt" href={href(jerusalemMap.slug)}>{jerusalemMap.title}</a>
             <a class="atlas-button atlas-button-alt" href="./static/guides/vitruvius-jerusalem.html" data-router-ignore="true">ירושלים בעיניו של ויטרוביוס</a>
@@ -116,7 +119,7 @@ function EditorialHome({ allFiles }: QuartzComponentProps) {
         <section class="atlas-section" aria-labelledby="atlas-featured-routes">
           <div class="atlas-section-heading">
             <h2 id="atlas-featured-routes">מסלולים שכדאי להכיר</h2>
-            <a href={href(atlasSlugs.routes)}>לכל מסלולי ההליכה</a>
+            <a href={href(atlasSlugs.routes)}>לכל סיורי ההליכה</a>
           </div>
           <div class="atlas-featured-routes">
             {featured.map((route) => {
@@ -200,17 +203,22 @@ function KnowledgeCatalog(props: QuartzComponentProps) {
 
 function AtlasCategory(props: QuartzComponentProps) {
   const sections = props.fileData.toc?.filter(({ depth }) => depth === 0) ?? []
+  const routeIndex = props.fileData.slug === atlasSlugs.routes
   return (
     <div class="atlas-category">
-      {sections.length > 0 && (
+      {(routeIndex || sections.length > 0) && (
         <nav aria-label="מדורים בדף">
           <ul class="atlas-topics">
-            {sections.map(({ text, slug }) => <li><a href={`#${encodeURIComponent(slug)}`}>{text}</a></li>)}
+            {routeIndex && <>
+              <li><a href="#walking-tours">סיורי הליכה</a></li>
+              <li><a href="#visit-guides">מדריכי ביקור</a></li>
+            </>}
+            {!routeIndex && sections.map(({ text, slug }) => <li><a href={`#${encodeURIComponent(slug)}`}>{text}</a></li>)}
           </ul>
         </nav>
       )}
+      {routeIndex && <NumberedRoutes {...props} />}
       <OriginalContent {...props} />
-      <NumberedRoutes {...props} />
     </div>
   )
 }
@@ -223,7 +231,7 @@ function PlaceContent(props: QuartzComponentProps) {
       <OriginalContent {...props} />
       {routes.length > 0 && (
         <section class="place-walking-routes" aria-labelledby="place-walking-routes-title" dir="rtl">
-          <h2 id="place-walking-routes-title">מסלולי הליכה שעוברים כאן</h2>
+          <h2 id="place-walking-routes-title">סיורי הליכה שעוברים כאן</h2>
           <ul>
             {routes.map((route) => (
               <li key={route.slug}><a class="internal" href={resolveRelative(slug, route.slug)}>{noteTitle(route)}</a></li>
@@ -249,3 +257,9 @@ export const EditorialContent: QuartzComponent = (props) => {
   }
 }
 EditorialContent.css = styles
+
+export const EditorialFolderContent: QuartzComponent = (props) =>
+  props.fileData.slug === "80-Routes/index"
+    ? <div class="atlas-category"><NumberedRoutes {...props} /></div>
+    : <OriginalFolderContent {...props} />
+Object.assign(EditorialFolderContent, OriginalFolderContent)
