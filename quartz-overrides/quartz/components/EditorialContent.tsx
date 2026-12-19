@@ -94,7 +94,7 @@ function EditorialHome({ allFiles }: QuartzComponentProps) {
             <a class="atlas-button atlas-button-alt" href={href(atlasSlugs.places)}>גלו מקומות ושכונות</a>
             <a class="atlas-button atlas-button-alt" href={href(jerusalemMap.slug)}>{jerusalemMap.title}</a>
             <a class="atlas-button atlas-button-alt" href="./static/guides/vitruvius-jerusalem.html" data-router-ignore="true">ירושלים בעיניו של ויטרוביוס</a>
-            <a class="atlas-button atlas-button-alt" href="./history-timeline.html" data-router-ignore="true">ירושלים לאורך ההיסטוריה — מסע בין התקופות · Beta</a>
+            <a class="atlas-button atlas-button-alt" href="./history-timeline.html" data-router-ignore="true">ירושלים לאורך ההיסטוריה: מסע בין התקופות</a>
           </div>
         </div>
       </section>
@@ -152,7 +152,7 @@ function EditorialHome({ allFiles }: QuartzComponentProps) {
             <ArchArt className="atlas-feature-art" />
             <div>
               <p class="atlas-kicker">סיפור מתוך המאגר</p>
-              <h3><a href={href(feature.slug)}>{jaffaGate ? "שער יפו — שני פתחים ושני סיפורים" : noteTitle(feature)}</a></h3>
+              <h3><a href={href(feature.slug)}>{jaffaGate ? "שער יפו: שני פתחים ושני סיפורים" : noteTitle(feature)}</a></h3>
               {jaffaGate && <p>במקום שנראה היום כמו כניסה אחת נפגשות למעשה שתי כניסות שנוצרו בהפרש של מאות שנים.</p>}
             </div>
           </div>

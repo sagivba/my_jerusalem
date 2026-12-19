@@ -15,7 +15,7 @@ function PlaceDetails({ place, articleHref }: { place: CityMapPlace; articleHref
       <span class="city-map__point-label">{pointLabel}</span>
       {entranceDescription && <span class="city-map__entrance"><strong>הגעה וכניסה</strong> · {entranceDescription}</span>}
       <div class="city-map__actions">
-        <a href={googleMaps.href} target="_blank" rel="noopener">הצגה ב־Google Maps</a>
+        <a href={googleMaps.href} target="_blank" rel="noopener">הצגה ב-Google Maps</a>
         {navigation && <a href={navigation.href} target="_blank" rel="noopener">{navigation.label}</a>}
       </div>
     </div>
