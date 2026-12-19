@@ -2734,6 +2734,18 @@ images:
     image_bytes: 103998
     visual_species_match: true
 
+editorial_photographs:
+  - page: "00-Index/Home.md"
+    file: "assets/images/branding/jaffa-gate-two-entrances.webp"
+    source_url: "https://commons.wikimedia.org/wiki/File:Jaffa_Gate_and_1898_breach_in_the_wall.jpg"
+    creator: "Paul Arps"
+    license: "CC BY 2.0"
+    license_url: "https://creativecommons.org/licenses/by/2.0/"
+    verification_date: "2026-12-19"
+    description: "The original Jaffa Gate on the left and the adjacent 1898 opening in the middle."
+    modifications: "Used the existing Commons crop at 1280 pixels wide; converted to WebP without further cropping."
+    dimensions: [1280, 585]
+
 site_branding_illustrations:
   - purpose: "Editorial homepage banner"
     source_title: "ירושלים: חומות, רוח וגשרים"
