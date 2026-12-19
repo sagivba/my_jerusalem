@@ -34,7 +34,7 @@ const RouteIndex: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProp
               </span>
               {paragraphs.length > 0 && (
                 <details class="route-index-details">
-                  <summary aria-label={`${description} — ${title}`}>{description}</summary>
+                  <summary aria-label={`${description} - ${title}`}>{description}</summary>
                   <div class="route-index-summary">
                     {paragraphs.map((paragraph) => <p>{paragraph}</p>)}
                   </div>

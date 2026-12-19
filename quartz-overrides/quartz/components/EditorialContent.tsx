@@ -143,7 +143,7 @@ function EditorialHome({ allFiles }: QuartzComponentProps) {
             <ArchArt className="atlas-feature-art" />
             <div>
               <p class="atlas-kicker">סיפור מתוך המאגר</p>
-              <h3><a href={href(feature.slug)}>{jaffaGate ? "שער יפו — שני פתחים ושני סיפורים" : noteTitle(feature)}</a></h3>
+              <h3><a href={href(feature.slug)}>{jaffaGate ? "שער יפו: שני פתחים ושני סיפורים" : noteTitle(feature)}</a></h3>
               {jaffaGate && <p>במקום שנראה היום כמו כניסה אחת נפגשות למעשה שתי כניסות שנוצרו בהפרש של מאות שנים.</p>}
             </div>
           </div>
