@@ -12,7 +12,7 @@ tags: [index]
 
 **[[Jerusalem-Map|ירושלים על המפה]]**
 
-**[ירושלים לאורך ההיסטוריה — מסע בין התקופות](../history-timeline.html)** (Beta)
+**[ירושלים לאורך ההיסטוריה — מסע בין התקופות](../history-timeline.html)**
 
 - [ירושלים בעיניו של ויטרוביוס — מדריך מאויר](https://sagivba.github.io/my_jerusalem/static/guides/vitruvius-jerusalem.html)
 - [[Destination|ירושלים: מקומות ושכונות]]
