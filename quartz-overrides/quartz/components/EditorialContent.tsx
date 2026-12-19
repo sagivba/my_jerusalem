@@ -12,7 +12,7 @@ const OriginalContent = Content()
 const NumberedRoutes = RouteIndex()
 const OriginalFolderContent = FolderContent()
 const numberFormat = new Intl.NumberFormat("he-IL")
-const featuredRouteSlugs = ["80-Routes/JWR-12", "80-Routes/JWR-14", "80-Routes/JWR-01"]
+const featuredRouteSlugs = ["80-Routes/JWR-12", "80-Routes/JWR-30", "80-Routes/JWR-01"]
 
 const themes = {
   archaeology: "ארכאולוגיה ומערכות מים",
@@ -149,7 +149,22 @@ function EditorialHome({ allFiles }: QuartzComponentProps) {
         <h2 id="atlas-reading">לקרוא את העיר</h2>
         {feature && (
           <div class="atlas-feature">
-            <ArchArt className="atlas-feature-art" />
+            {jaffaGate ? (
+              <figure class="atlas-feature-photo">
+                <img
+                  src="./assets/images/branding/jaffa-gate-two-entrances.webp"
+                  alt="שער יפו המקושת משמאל והמעבר הרחב בין החומה למצודה במרכז"
+                  width="1280"
+                  height="585"
+                  loading="lazy"
+                />
+                <figcaption>
+                  צילום: <a href="https://commons.wikimedia.org/wiki/File:Jaffa_Gate_and_1898_breach_in_the_wall.jpg">Paul Arps</a>
+                  {" · "}<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>
+                  {" · גרסה מוקטנת בפורמט WebP"}
+                </figcaption>
+              </figure>
+            ) : <ArchArt className="atlas-feature-art" />}
             <div>
               <p class="atlas-kicker">סיפור מתוך המאגר</p>
               <h3><a href={href(feature.slug)}>{jaffaGate ? "שער יפו: שני פתחים ושני סיפורים" : noteTitle(feature)}</a></h3>
