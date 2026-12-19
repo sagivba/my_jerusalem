@@ -2735,6 +2735,14 @@ images:
     visual_species_match: true
 
 site_branding_illustrations:
+  - purpose: "Editorial homepage banner"
+    source_title: "ירושלים: חומות, רוח וגשרים"
+    file: "assets/images/branding/jerusalem-home-banner.webp"
+    creator: "Generated with ChatGPT for My Jerusalem"
+    permission: "Owner-supplied illustration; publication authorized by site owner"
+    description: "Symbolic composite of Jerusalem landmarks, not a photograph or a geographically accurate panorama"
+    modifications: "Converted to WebP without cropping or resizing."
+    dimensions: [1731, 909]
   - purpose: "favicon and app icons"
     source_file: "assets/branding/app-icon-source.png"
     generated_files:
