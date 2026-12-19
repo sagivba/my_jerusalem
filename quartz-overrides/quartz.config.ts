@@ -1,6 +1,6 @@
 import { QuartzConfig } from "./quartz/cfg"
 import * as Plugin from "./quartz/plugins"
-import { EditorialContent } from "./quartz/components/EditorialContent"
+import { EditorialContent, EditorialFolderContent } from "./quartz/components/EditorialContent"
 import { HistoryTimeline } from "./quartz/plugins/emitters/historyTimeline"
 import siteConfig from "./site.config.json"
 
@@ -70,7 +70,7 @@ const config: QuartzConfig = {
       Plugin.AliasRedirects(),
       Plugin.ComponentResources(),
       Plugin.ContentPage({ pageBody: EditorialContent }),
-      Plugin.FolderPage(),
+      Plugin.FolderPage({ pageBody: EditorialFolderContent }),
       Plugin.TagPage(),
       Plugin.ContentIndex({ enableSiteMap: true, enableRSS: true }),
       Plugin.Assets(),

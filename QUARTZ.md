@@ -47,3 +47,14 @@ the written directions explicitly pass through without marking a stop, add its
 note slug to the route's optional `route_passes_places` list. Use the full
 vault slug if a basename is ambiguous. Do not add nearby places or references
 that are merely mentioned. Do not maintain a second list on individual place pages.
+
+
+### Walking tours and visit guides
+
+The public route index, homepage metrics, folder index and place-to-route links
+use the same classification in `atlasData.ts`. Published route notes (`draft: false`)
+are walking tours only with R3/R4 readiness, `route_map.verified: true`, no preview
+flag and no explicit visit-guide mode. All other published route notes are visit
+guides; drafts remain excluded. An access notice does not change this classification.
+Map rendering uses the original explicit map-mode flags, so a preliminary or
+orientation map is not altered by the reader-facing label.
