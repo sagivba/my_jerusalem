@@ -75,6 +75,16 @@ function EditorialHome({ allFiles }: QuartzComponentProps) {
   return (
     <div class="atlas-home popover-hint">
       <section class="atlas-hero" aria-labelledby="atlas-home-title">
+        <figure class="atlas-hero-banner">
+          <img
+            src="./assets/images/branding/jerusalem-home-banner.webp"
+            alt="איור של ירושלים עם חומות העיר העתיקה, טחנת הרוח של מונטיפיורי וגשר המיתרים"
+            width="1731"
+            height="909"
+            fetchPriority="high"
+          />
+          <figcaption>איור בהשראת ירושלים, נוצר באמצעות בינה מלאכותית.</figcaption>
+        </figure>
         <div class="atlas-hero-copy">
           <p class="atlas-kicker">מדריך תרבות וטיולים עצמאי</p>
           <h1 id="atlas-home-title">ירושלים,<br />שכבה אחר שכבה</h1>
@@ -87,7 +97,6 @@ function EditorialHome({ allFiles }: QuartzComponentProps) {
             <a class="atlas-button atlas-button-alt" href="./history-timeline.html" data-router-ignore="true">ירושלים לאורך ההיסטוריה — מסע בין התקופות · Beta</a>
           </div>
         </div>
-        <ArchArt className="atlas-hero-art" />
       </section>
       <section class="atlas-section" aria-labelledby="atlas-metrics">
         <h2 id="atlas-metrics">העיר במספרים</h2>

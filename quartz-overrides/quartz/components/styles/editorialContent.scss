@@ -45,10 +45,7 @@
 .atlas-home {
   .atlas-hero {
     display: grid;
-    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
-    min-block-size: 20rem;
-    border-radius: 10px;
-    overflow: hidden;
+    grid-template-columns: minmax(0, 1fr);
     background: var(--atlas-brand);
   }
 
@@ -70,7 +67,24 @@
     > p:not(.atlas-kicker) { font-size: 1.125rem; }
   }
 
-  .atlas-hero-art,
+  .atlas-hero-banner {
+    margin: 0;
+    color: var(--atlas-on-brand);
+
+    > img {
+      display: block;
+      inline-size: 100%;
+      block-size: auto;
+      margin: 0;
+      border-radius: 0;
+    }
+
+    > figcaption {
+      padding: 0.4rem clamp(1.5rem, 5vw, 3rem) 0;
+      font-size: 0.8125rem;
+    }
+  }
+
   .atlas-feature-art {
     display: block;
     inline-size: 100%;
@@ -259,14 +273,11 @@
 
 @media (max-width: 800px) {
   .atlas-home {
-    .atlas-hero,
     .atlas-featured-routes,
     .atlas-feature {
       grid-template-columns: minmax(0, 1fr);
     }
 
-    .atlas-hero { min-block-size: 0; }
-    .atlas-hero-art { block-size: 6rem; }
     .atlas-feature-art { block-size: 8rem; }
     .atlas-metrics, .atlas-gateways { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .atlas-gateway-major { grid-column: auto; }
