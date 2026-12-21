@@ -16,6 +16,16 @@ tags: [architecture, stone]
 
 רשות העתיקות תיעדה בחנות ברובע היהודי קמרון חבית וקמרון צולב באותו חלל. בדוח אחר ציינה שקמרונות צולבים נמצאים בשוקי הבשמים והקצבים, אך לא כולם מן התקופה הצלבנית. לכן צורת הקירוי היא רמז לתולדות מבנה, לא תאריך עצמאי.
 
+![קמרון צלעות סמוך לקתוליקון בכנסיית הקבר, ובו צלעות אלכסוניות הנפגשות במרכז](../assets/images/architecture/holy-sepulchre-catholicon-vault.webp)
+
+בקמרון הצלעות סמוך לקתוליקון בכנסיית הקבר, ארבע הצלעות האלכסוניות נפגשות במרכז.
+צילום: Wknight94, [ויקישיתוף](https://commons.wikimedia.org/wiki/File:Vault_outside_Catholicon,_Holy_Sepulchre_2010_3.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). התמונה הוקטנה והומרה ל-WebP.
+
+![מבט מעלה אל קירוי האבן באזור גולגותא בכנסיית הקבר ואל קווי המפגש מעל הקשת](../assets/images/architecture/holy-sepulchre-golgotha-vault.webp)
+
+בקירוי שמעל אזור גולגותא בכנסיית הקבר אפשר לעקוב אחר קווי המפגש בתקרה.
+צילום: Wknight94, [ויקישיתוף](https://commons.wikimedia.org/wiki/File:Golgotha_vault,_Holy_Sepulchre_2010.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). התמונה הוקטנה והומרה ל-WebP.
+
 ## שימו לב:
 
 - תחת קמרון חבית חפשו תקרה קמורה רציפה שנמשכת בכיוון אחד.
