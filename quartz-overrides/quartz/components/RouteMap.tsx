@@ -15,20 +15,46 @@ type RouteMapData = {
   source?: string
 }
 
-const googleDirectionsUrl = (stops: MapPoint[]) => {
+type GooglePoint = MapPoint | string
+const googlePoint = (point: GooglePoint) => typeof point === "string" ? point : `${point.lat},${point.lon}`
+const googleDirectionsUrl = (stops: GooglePoint[]) => {
   const params = new URLSearchParams({
     api: "1",
-    origin: `${stops[0].lat},${stops[0].lon}`,
-    destination: `${stops.at(-1)!.lat},${stops.at(-1)!.lon}`,
+    origin: googlePoint(stops[0]),
+    destination: googlePoint(stops.at(-1)!),
     travelmode: "walking",
   })
   if (stops.length > 2) {
-    params.set("waypoints", stops.slice(1, -1).map(({ lat, lon }) => `${lat},${lon}`).join("|"))
+    params.set("waypoints", stops.slice(1, -1).map(googlePoint).join("|"))
   }
   return `https://www.google.com/maps/dir/?${params}`
 }
 
 const RouteMap: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps) => {
+  // A planned guide can provide only external Google Maps navigation without asserting
+  // verified geometry or loading the embedded map. Limit each link to three waypoints.
+  const googleOnly = fileData.frontmatter?.route_google as string[] | undefined
+  if (fileData.frontmatter?.type === "route" && Array.isArray(googleOnly) && googleOnly.length >= 2 &&
+      googleOnly.every((point) => typeof point === "string" && point.trim().length > 0)) {
+    const segments: string[][] = []
+    for (let start = 0; start < googleOnly.length - 1; start += 4) {
+      segments.push(googleOnly.slice(start, start + 5))
+    }
+    return (
+      <section class="route-map" aria-labelledby="route-map-title">
+        <h2 id="route-map-title">ניווט ב-Google Maps</h2>
+        <p class="route-map__intro">Google Maps מחשב מסלול הליכה מוצע; אין כאן תוואי מדוד. יש ללכת במעברים ציבוריים פתוחים בלבד.</p>
+        <div class="route-map__actions">
+          {segments.map((segment, index) => (
+            <a class="route-map__button" href={googleDirectionsUrl(segment)} target="_blank" rel="noopener">
+              {segments.length === 1 ? "פתיחת המסלול ב-Google Maps" : `פתיחת חלק ${index + 1} ב-Google Maps`}
+            </a>
+          ))}
+        </div>
+        {segments.length > 1 && <p class="route-map__note">המסלול פוצל כדי לשמור את כל תחנות הביניים גם בטלפון. פתחו כל חלק לפי הסדר; נקודת הסיום של כל חלק היא נקודת ההתחלה של החלק הבא.</p>}
+      </section>
+    )
+  }
   const map = fileData.frontmatter?.route_map as RouteMapData | undefined
   const visitMap = fileData.frontmatter?.visit_map as { points: MapStop[] } | undefined
   const orientation = hasVisitGuideMapMode(fileData)
