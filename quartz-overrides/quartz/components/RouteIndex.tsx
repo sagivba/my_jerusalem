@@ -57,7 +57,7 @@ const RouteIndex: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProp
             {featured.map((file) => (
               <li>
                 <a href={resolveRelative(slug, file.slug)} class="internal">{noteTitle(file)}</a>
-                <div class="atlas-route-row-meta"><strong>{file.frontmatter?.visit_status === "visited" ? "בוצע בשטח" : "מתוכנן לבדיקה בשטח"}</strong><span> · {isWalkingTour(file) ? "תוואי מאומת" : "תוואי טרם אומת"}</span></div>
+                <div class="atlas-route-row-meta"><strong>{file.frontmatter?.visit_status === "visited" ? "בוצע בשטח" : "מתוכנן לבדיקה בשטח"}</strong><span> · {isWalkingTour(file) ? "תוואי מאומת" : file.frontmatter?.tags?.includes("route-reconstructed") ? "תוואי משוחזר בקירוב" : "תוואי טרם אומת"}</span></div>
               </li>
             ))}
           </ul>
