@@ -2,13 +2,15 @@ import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } fro
 import { resolveRelative } from "../util/path"
 import { RouteAccessIcon, VisitGuideIcon } from "./atlasPages"
 
-import { hasRouteAccessNotice, noteTitle, publicAtlas, routeStopCount } from "./atlasData"
+import { hasRouteAccessNotice, isWalkingTour, noteTitle, publicAtlas, routeStopCount } from "./atlasData"
 
 const RouteIndex: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps) => {
   const slug = fileData.slug
   if (slug !== "00-Index/Routes" && slug !== "80-Routes/index") return null
 
   const { walkingTours, visitGuides } = publicAtlas(allFiles)
+
+  const featured = [...walkingTours, ...visitGuides].filter((file) => file.frontmatter?.tags?.includes("route-featured")).reverse()
 
   const renderList = (routes: typeof walkingTours, visitGuide: boolean) => (
     <ol class="route-index">
@@ -48,6 +50,19 @@ const RouteIndex: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProp
   )
   return (
     <>
+      {featured.length > 0 && (
+        <section aria-labelledby="featured-routes">
+          <h2 id="featured-routes">מסלולים חדשים</h2>
+          <ul class="route-index">
+            {featured.map((file) => (
+              <li>
+                <a href={resolveRelative(slug, file.slug)} class="internal">{noteTitle(file)}</a>
+                <div class="atlas-route-row-meta"><strong>{file.frontmatter?.visit_status === "visited" ? "בוצע בשטח" : "מתוכנן לבדיקה בשטח"}</strong><span> · {isWalkingTour(file) ? "תוואי מאומת" : "תוואי טרם אומת"}</span></div>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       <section aria-labelledby="walking-tours">
         <h2 id="walking-tours">סיורי הליכה</h2>
         <p>מסלולים רציפים ומאומתים לפי מצב האימות במאגר. יש לבדוק תנאי גישה לפני היציאה.</p>
