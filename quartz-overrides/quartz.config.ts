@@ -10,7 +10,10 @@ const config: QuartzConfig = {
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,
-    analytics: null,
+    analytics: {
+      provider: "google",
+      tagId: "G-XSL08JQMGB",
+    },
     locale: "he-IL",
     baseUrl: process.env.QUARTZ_BASE_URL ?? siteConfig.baseUrl,
     ignorePatterns: ["private", "Templates", ".obsidian"],
