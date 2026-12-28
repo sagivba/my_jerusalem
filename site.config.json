@@ -30,6 +30,10 @@
     {
       "label": "טבע",
       "slug": "00-Index/Nature"
+    },
+    {
+      "label": "אודות",
+      "slug": "00-Index/About"
     }
   ]
 }

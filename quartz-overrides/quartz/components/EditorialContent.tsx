@@ -88,7 +88,7 @@ function EditorialHome({ allFiles }: QuartzComponentProps) {
         <div class="atlas-hero-copy">
           <p class="atlas-kicker">מדריך תרבות וטיולים עצמאי</p>
           <h1 id="atlas-home-title">ירושלים,<br />שכבה אחר שכבה</h1>
-          <p>מדריך להיכרות עם העיר דרך רחובותיה, סיפורי המקום, האדריכלות והטבע שלה.</p>
+          <p>מדריך להיכרות עם העיר דרך רחובותיה, סיפורי המקום, האדריכלות והטבע שלה.{" "}<a class="internal" href={href("00-Index/About" as FullSlug)}>אודות האתר</a></p>
           <div class="atlas-actions">
             <a class="atlas-button" href={href(atlasSlugs.routes)}>בחרו סיור הליכה או מדריך ביקור</a>
             <a class="atlas-button atlas-button-alt" href={href(atlasSlugs.places)}>גלו מקומות ושכונות</a>
